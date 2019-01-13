@@ -2,13 +2,28 @@ Install required packages:
 
 ```
 sudo apt-get update &&\
-sudo apt-get install git build-essential cmake sox
+sudo apt-get install git build-essential cmake sox libfftw3-dev
 ```
 
 Install csdr from source:
 
-`git clone https://github.com/simonyiszk/csdr.git`
+```
+git clone https://github.com/simonyiszk/csdr.git
+cd csdr
+make
+sudo make install
+cd ..
+```
 
 Install digiham from source:
 
-`git clone https://github.com/jketterl/digiham.git`
+```
+git clone https://github.com/jketterl/digiham.git
+cd digiham
+mkdir build
+cd build
+cmake ..
+make
+sudo make install
+cd ../..
+```
