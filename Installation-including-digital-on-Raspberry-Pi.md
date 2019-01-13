@@ -15,6 +15,19 @@ sudo make install
 cd ..
 ```
 
+Install mbelib from source:
+
+```
+git clone https://github.com/szechyjs/mbelib.git
+cd mbelib
+mkdir build
+cd build
+cmake ..
+make
+sudo make install
+cd ../..
+```
+
 Install digiham from source:
 
 ```
