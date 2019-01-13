@@ -2,7 +2,7 @@ Install required packages:
 
 ```
 sudo apt-get update &&\
-sudo apt-get install git build-essential cmake sox libfftw3-dev python
+sudo apt-get install git build-essential cmake sox libfftw3-dev python rtl_sdr
 ```
 
 Install csdr from source:
