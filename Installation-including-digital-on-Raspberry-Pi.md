@@ -2,7 +2,7 @@ Install required packages:
 
 ```
 sudo apt-get update &&\
-sudo apt-get install git build-essential cmake sox libfftw3-dev python rtl-sdr nmap
+sudo apt-get install git build-essential cmake sox libfftw3-dev python rtl-sdr netcat
 ```
 
 Install csdr from source:
@@ -33,6 +33,19 @@ Install digiham from source:
 ```
 git clone https://github.com/jketterl/digiham.git
 cd digiham
+mkdir build
+cd build
+cmake ..
+make
+sudo make install
+cd ../..
+```
+
+Install dsd from source:
+
+```
+git clone https://github.com/szechyjs/dsd.git
+cd dsd
 mkdir build
 cd build
 cmake ..
