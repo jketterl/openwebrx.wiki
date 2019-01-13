@@ -2,7 +2,7 @@ Install required packages:
 
 ```
 sudo apt-get update &&\
-sudo apt-get install git build-essential cmake sox libfftw3-dev
+sudo apt-get install git build-essential cmake sox libfftw3-dev python
 ```
 
 Install csdr from source:
