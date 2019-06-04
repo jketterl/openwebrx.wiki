@@ -44,7 +44,7 @@ cd ../..
 Install dsd from source:
 
 ```
-git clone https://github.com/szechyjs/dsd.git
+git clone https://github.com/f4exb/dsd
 cd dsd
 mkdir build
 cd build
