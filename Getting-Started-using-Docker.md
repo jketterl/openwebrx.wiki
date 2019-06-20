@@ -2,7 +2,9 @@ One option to get your receiver up and running quickly is to pick one of the ava
 
 I am currently providing specialized images for each of the supported hardware types, and I also have a "full" variant that includes support for all hardwares.
 
-Check out my docker hub page for more information.
+Check out [my docker hub page](https://hub.docker.com/u/jketterl) for a list of all the available images.
+
+The docker images are build for both x86 and arm architectures, so you can use these on a Raspberry Pi! [Here](https://www.raspberrypi.org/blog/docker-comes-to-raspberry-pi/) is a quick introduction; to cut to the chase, all you need to do is run `curl -sSL https://get.docker.com | sh` to get started.
 
 In order to download and run the full image, simply use these commands:
 
