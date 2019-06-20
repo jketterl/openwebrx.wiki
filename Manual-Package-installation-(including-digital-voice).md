@@ -1,8 +1,12 @@
-Install required packages:
+This is a quick rundown of the packages (including optional ones) that openwebrx works with. The base system used for these instructions was a Raspberry Pi running Raspbian, and the instructions should translate well to most Debian-based distributions.
+
+# Install required packages:
+
+Distribution packages:
 
 ```
 sudo apt-get update &&\
-sudo apt-get install git build-essential cmake sox libfftw3-dev python rtl-sdr netcat libitpp-dev libsndfile1-dev
+sudo apt-get install git build-essential cmake libfftw3-dev python rtl-sdr netcat libitpp-dev libsndfile1-dev
 ```
 
 Install csdr from source:
@@ -13,6 +17,14 @@ cd csdr
 make
 sudo make install
 cd ..
+```
+
+# Install optional packages for digital voice:
+
+Distribution packages:
+
+```
+sudo apt-get install sox
 ```
 
 Install mbelib from source:
