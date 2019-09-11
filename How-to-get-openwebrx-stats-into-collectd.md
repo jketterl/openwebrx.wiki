@@ -16,3 +16,9 @@ LoadPlugin curl
   </Page>
 </Plugin>
 ```
+
+Configure line for getting collectd 5.9.1 onto a Raspberry:
+
+```
+./configure -prefix=/usr --sysconfdir=/etc --mandir=/usr/share/man --localstatedir=/var --enable-all-plugins CPPFLAGS="-UCONFIGFILE -DCONFIGFILE='\"/etc/collectd/collectd.conf\"'"
+```
