@@ -52,3 +52,37 @@ Build and install:
 make
 sudo make install
 ```
+
+after that you can use the advanced configuration:
+
+pi@sdr10:~ $ cat /etc/collectd/collectd.conf.d/openwebrx.conf 
+LoadPlugin curl
+
+<Plugin curl>
+  <Page "openwebrx_stats">
+    URL "http://localhost:8073/status"
+    <Match>
+      Regex "users=([0-9]+)"
+      DSType "GaugeAverage"
+      type "users"
+      Instance "openwebrx_users"
+    </Match>
+  </Page>
+</Plugin>
+
+LoadPlugin curl_json
+
+<Plugin curl_json>
+  <URL "http://localhost:8073/metrics">
+    Plugin "openwebrx_decodes"
+    <Key "wsjt/decodes/*/*/count">
+      Type "counter"
+    </Key>
+    <Key "wsjt/queue/*/count">
+      Type "counter"
+    </Key>
+    <Key "wsjt/queue/length">
+      Type "gauge"
+    </Key>
+   </URL>
+</Plugin>
