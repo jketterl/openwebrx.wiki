@@ -21,6 +21,12 @@ LoadPlugin curl
 
 The version of collectd included in Raspbian Stretch does not support setting the "Plugin" directive, which leads to all data ending up in a rather generic "curl_json" measurement when used together with InfluxDB. This was fixed in collectd 5.9. Here's some quick instructions on how to build it:
 
+Install dependencies
+
+```
+sudo apt-get build-dep collectd
+```
+
 Check out the source from github
 
 Initialize the configure script:
