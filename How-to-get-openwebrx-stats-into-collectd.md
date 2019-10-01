@@ -55,6 +55,7 @@ sudo make install
 
 after that you can use the advanced configuration:
 
+```
 pi@sdr10:~ $ cat /etc/collectd/collectd.conf.d/openwebrx.conf 
 LoadPlugin curl
 
@@ -86,3 +87,4 @@ LoadPlugin curl_json
     </Key>
    </URL>
 </Plugin>
+```
