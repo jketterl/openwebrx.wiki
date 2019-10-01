@@ -17,8 +17,32 @@ LoadPlugin curl
 </Plugin>
 ```
 
-Configure line for getting collectd 5.9.1 onto a Raspberry:
+# Collectd 5.9
+
+The version of collectd included in Raspbian Stretch does not support setting the "Plugin" directive, which leads to all data ending up in a rather generic "curl_json" measurement when used together with InfluxDB. This was fixed in collectd 5.9. Here's some quick instructions on how to build it:
+
+Check out the source from github
+
+Initialize the configure script:
+
+```
+libtoolize --force
+aclocal
+autoheader
+automake --force-missing --add-missing
+autoconf
+./configure
+```
+
+Configure:
 
 ```
 ./configure -prefix=/usr --sysconfdir=/etc --mandir=/usr/share/man --localstatedir=/var --enable-all-plugins CPPFLAGS="-UCONFIGFILE -DCONFIGFILE='\"/etc/collectd/collectd.conf\"'"
+```
+
+Build and install:
+
+```
+make
+sudo make install
 ```
