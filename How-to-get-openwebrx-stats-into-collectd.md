@@ -85,6 +85,9 @@ LoadPlugin curl_json
     <Key "wsjt/queue/length">
       Type "gauge"
     </Key>
-   </URL>
+    <Key "pskreporter/*/count">
+      Type "gauge"
+    </Key>
+  </URL>
 </Plugin>
 ```
