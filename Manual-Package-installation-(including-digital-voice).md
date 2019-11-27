@@ -78,3 +78,30 @@ make
 sudo make install
 cd ../..
 ```
+
+# Install optional packages for Packet / APRS:
+
+```
+sudo apt-get install libasound2-dev
+```
+
+Install direwolf from source:
+
+```
+git clone https://github.com/wb2osz/direwolf.git
+cd direwolf
+git checkout 1.5
+make
+sudo make install
+cd ..
+```
+
+Install the aprs-symbols to be able to display APRS positions on the map:
+
+```
+sudo git clone https://github.com/hessu/aprs-symbols /opt/aprs-symbols
+```
+
+# Install optional packages for WSJT-X modes (FT8, FT4, WSPR, JT65, JT9)
+
+Please follow the installation instructions provided on the WSJT-X homepage.
