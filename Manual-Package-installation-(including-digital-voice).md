@@ -107,6 +107,9 @@ sudo git clone https://github.com/hessu/aprs-symbols /opt/aprs-symbols
 Please follow the installation instructions provided on the WSJT-X homepage, using a provided package for your distribution is preferred.
 
 ## Source compilation notes (for when there's no package available)
+
+Good Luck!
+
 ```
 sudo apt-get install asciidoc automake libtool texinfo gfortran libhamlib-dev qtbase5-dev qtmultimedia5-dev qttools5-dev asciidoctor libqt5serialport5-dev
 wget http://physics.princeton.edu/pulsar/k1jt/wsjtx-2.1.2.tgz
@@ -116,4 +119,5 @@ mkdir build
 cd build
 cmake ..
 make
+sudo make install
 ```
