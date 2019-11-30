@@ -88,6 +88,9 @@ LoadPlugin curl_json
     <Key "pskreporter/*/count">
       Type "gauge"
     </Key>
+    <Key "openwebrx/users">
+      Type "gauge"
+    </Key>
   </URL>
 </Plugin>
 ```
