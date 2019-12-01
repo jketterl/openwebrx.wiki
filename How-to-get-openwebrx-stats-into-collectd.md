@@ -79,7 +79,10 @@ LoadPlugin curl_json
     <Key "wsjt/decodes/*/*/count">
       Type "counter"
     </Key>
-    <Key "wsjt/queue/*/count">
+    <Key "aprs/decodes/*/*/count">
+      Type "counter"
+    </Key>
+     <Key "wsjt/queue/*/count">
       Type "counter"
     </Key>
     <Key "wsjt/queue/length">
