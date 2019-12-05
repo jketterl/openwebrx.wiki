@@ -14,7 +14,6 @@ Install csdr from source:
 ```
 git clone https://github.com/jketterl/csdr.git
 cd csdr
-git checkout 48khz_filter
 make
 sudo make install
 cd ..
