@@ -10,7 +10,7 @@ In order to download and run the full image, simply use these commands:
 
 ```
 docker volume create openwebrx-config
-docker run --device /dev/bus/usb -p 8073:8073 -v openwebrx-config:/config jketterl/openwebrx
+docker run --device /dev/bus/usb -p 8073:8073 -v openwebrx-config:/etc/openwebrx jketterl/openwebrx
 ```
 
 When using docker, the config will be stored inside a docker volume, so in order to edit the config you will need to find out the filesystem path that is used by docker:
