@@ -1,0 +1,32 @@
+Since OpenWebRX is capable of decoding many digital signals, it is very much suitable to be used as an automatic reporting stations.
+
+Right of the bench, your OpenWebRX is capable is able to decode all the WSJT-X modes, as well as Packet, but will only do so when a users is connected and actively listening to one of these modes. You can monitor the output on the built-in map, you should see colored squares for everything that outputs Maidenhead locators, and a pin or APRS symbol should show up for every service that produces a precise location.
+
+The first step towards automatic monitoring is enabling "services". Services are decoders that will run automatically in the background, as soon as they detect that their respective frequencies are available on any of the SDRs. For example, if you enable the service for FT8, and you have a user select the 40m band, the service will automatically start decoding FT8 on 7.074 MHz, while the user can listen to any other frequency or mode on the band.
+
+As soon as the user disconnects, the SDR will shut down, and the background decoder will stop decoding. If you wish to keep your receivers busy, you can set up a schedule for each one of them, that will not only make sure that the background decoders have something to do, they also allow you to specify which frequency range should be available to decoding during specific hours of the day.
+
+The background decoders as well as the schedulers are designed in a way to not interfere with any user interaction of the receiver. A user requesting a specific profile will always take precedence over the scheduler selection. The decoders themselves use low scheduling priority, so that the user demodulation should still be possible, even if the CPU is saturated.
+
+## Enabling services
+
+There's two simple settings in your `config_webrx.py` that control background services (this is the default that comes with the project:
+
+```
+services_enabled = False
+services_decoders = ["ft8", "ft4", "wspr", "packet"]
+```
+
+`services_enabled` controls whether or not background services are running at all. You should set it to `True` (uppercase `T` is necessary) if you want any background services to run.
+
+`services_decoder` controls which modes should be automatically decoded when their frequencies are available. This is a list, you can put as many modes as you wish in there. Currently, the following values are supported: `ft8`, `ft4`, `wspr`, `jt64`, `jt9`, `packet`.
+
+## General setup
+
+## pskreporter
+
+[pskreporter](https://pskreporter.info/)
+
+## APRS network
+
+[APRS-IS](https://aprs.fi/)
