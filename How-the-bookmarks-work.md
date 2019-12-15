@@ -10,6 +10,8 @@ They're the little colored "bubbles" that show up above the frequency bar on the
 
 * Client-side bookmarks in light blue, local for the current user only. These bookmarks can be created using the bookmark button on the receiver panel and are stored in the browser's localstorage. They are not sent back to the receiver and can be modified by the user.
 
+[[images/bookmark-button.png]]
+
 ## File location
 
 The location of each of the files mentioned varies with the type of setup. In most cases, they should be kept in `/etc/openwebrx/`. If you have setup your receiver from source, the files will be located in the checkout folder, but it is recommended that you copy them over to `/etc/openwebrx/` and maintain your changes there. You will probably need to create the directory initially.
