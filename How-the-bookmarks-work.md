@@ -1,5 +1,7 @@
 Bookmarks (sometimes also referred to as markers) have been introduced to allow quick tuning of predefined frequencies, and as a way to allow users to qickly identify transmissions without the need to be familiar with the receiver's location and HF circumstances.
 
+[[images/bookmarks.png]]
+
 They're the little colored "bubbles" that show up above the frequency bar on the top. They can come from three separate sources, which correspond to the color of the bookmark:
 
 * Bandplan frequencies (FT8 & co) in green, common amongst all users. Some specific modes have been tied in to specific frequencies, these are kept in the bandplan (`bands.json`) and are subject to little changes over time. The bandplan can be modified by the receiver operator.
