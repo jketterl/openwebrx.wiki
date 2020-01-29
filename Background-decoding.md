@@ -57,7 +57,7 @@ You can have as many schedule items as you wish, you can even leave "idle" times
 
 Please note: The schedule format is very specific. You can only specify start end end time in four digits each, separated by a `-`. You can not specify days, weekdays, or seconds.
 
-There is also a "daylight" scheduler available, that will calculate sunrise / sunset times and schedule your device accordingly. You can optionally also configure a "greyline" profile for the transition period (+/- 1 hour from sunset / sunrise). Here's a small example snippet on how to configure it:
+There is also a "daylight" scheduler available that will calculate sunrise / sunset times and schedule your device accordingly. You can optionally configure a "greyline" profile for the transition period (+/- 1 hour from sunset / sunrise). Here's a small example snippet on how to configure it:
 
 ```
 "scheduler": {
