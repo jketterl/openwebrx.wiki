@@ -6,7 +6,7 @@ OpenWebRX aims to support as many modulations and encodings as possible, while s
 
 Continue reading the [TODO] user documentation if you want to know more about how to use an OpenWebRX receiver.
 
-Continue reading the [TODO] setup guide if you want to know more about how to set up an OpenWebRX receiver yourself.
+Continue reading the [setup guide](https://github.com/jketterl/openwebrx/wiki/Setup-Guide) if you want to know more about how to set up an OpenWebRX receiver yourself.
 
 # Supported hardware
 
