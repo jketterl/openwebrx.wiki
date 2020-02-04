@@ -4,6 +4,10 @@ OpenWebRX is a multi-user SDR receiver that can be operated from any web browser
 
 OpenWebRX aims to support as many modulations and encodings as possible, while still focusing on an easy-to-use interface, so that even inexperienced users can explore the HF spectrum without the need to buy expensive radio equipment.
 
+Continue reading the [TODO] user documentation if you want to know more about how to use an OpenWebRX receiver.
+
+Continue reading the [TODO] setup guide if you want to know more about how to set up an OpenWebRX receiver yourself.
+
 # Supported hardware
 
 ## Computer
