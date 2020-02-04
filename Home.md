@@ -2,7 +2,7 @@ Welcome to OpenWebRX, your Swiss Army Knife for all your remote SDR needs.
 
 OpenWebRX is a multi-user SDR receiver that can be operated from any web browser without the need for any additional client software. It is the ideal solution to provide access to the HF spectrum at your location of choice to a wide audience. All you need is a computer, an SDR device and network access.
 
-OpenWebRX aims to support as many modulations and encodings as possible, while still focusing an easy-to-use interface, so that even inexperienced users can explore the HF spectrum without the need to buy expensive radio equipment.
+OpenWebRX aims to support as many modulations and encodings as possible, while still focusing on an easy-to-use interface, so that even inexperienced users can explore the HF spectrum without the need to buy expensive radio equipment.
 
 # Supported hardware
 
