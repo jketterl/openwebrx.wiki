@@ -8,7 +8,7 @@ OpenWebRX aims to support as many modulations and encodings as possible, while s
 
 ## Computer
 
-Pretty much any recent machine that runs Linux should do. Many SBCs (Single Board Computers) will work as well, if they do have some grund. OpenWebRX explicitly supports the Raspberry Pi, we even provide ready-to-go SD card images, see below.
+Pretty much any recent machine that runs Linux should do. Many SBCs (Single Board Computers) will work as well, if they do have some decent amount of CPU power. OpenWebRX explicitly supports the Raspberry Pi, we even provide ready-to-go SD card images, see below.
 
 ## SDR devices
 
