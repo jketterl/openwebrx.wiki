@@ -1,5 +1,3 @@
-# Supported hardware
-
 Before we dive into the installation itself, here's the basic requirements you'll need to have to set up a receiver.
 
 ## Computer
