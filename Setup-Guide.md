@@ -1,6 +1,6 @@
 Before you begin with the actual installation, please have a quick look at the [supported hardware page](https://github.com/jketterl/openwebrx/wiki/Supported-Hardware) to make sure you are good to go.
 
-There a few basic ways of setting up an OpenWebRX receiver:
+There are a few basic ways of setting up an OpenWebRX receiver:
 
 # Raspberry Pi SD card images
 
