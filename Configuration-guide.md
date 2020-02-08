@@ -19,6 +19,16 @@ Depending on your installation, the configuration files will be located in one o
 
 # Setting up the basics
 
+There's some basic configuration keys that will describe your receiver to users that visit it. It's recommended to set these if you share your receiver publicly. Also, some of these configs will be used later on.
+
+`receiver_name`: A commonly used name for your receiver or receiver location.
+`receiver_location`: Some verbal description of your receiver location (e.g. city, country, ...)
+`receiver_asl`: The height of your receivers' antenna above sea level.
+`receiver_admin`: The E-Mail where your users can contact you.
+`receiver_gps`: The exact location of the receiver (yes, this gets sent to the client. If you want to keep your receiver location a secret, do not fill this out. This will however impose limitations on other features.)
+`photo_title`: A short title for the receiver photo, if you set any.
+`photo_desc`: Verbose description of the receiver and its location. This can span multiple lines, it is initially displayed when the website is loaded, but will disappear automatically.
+
 # Setting up SDR devices and profiles
 
 # Other available options
