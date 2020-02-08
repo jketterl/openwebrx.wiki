@@ -24,10 +24,14 @@ Please see the [repository homepage](https://repo.openwebrx.de/) for more instru
 
 If you are familiar with Docker, this may be the easiest way to go for you. Images are built automatically and published to the docker hub, but it's up to you to pull the latest version.
 
-[Getting Started with docker](https://github.com/jketterl/openwebrx/wiki/Getting-Started-using-Docker)
+Limited to x86_64, armv7l and aarch64.
+
+Please check the [basic guide for docker](https://github.com/jketterl/openwebrx/wiki/Getting-Started-using-Docker) on how to get started.
 
 # Manual setup
 
-[Manual setup instructions](https://github.com/jketterl/openwebrx/wiki/Manual-Package-installation-(including-digital-voice))
+This is for advanced users only, since it includes compiling a bunch of packages from source. This method however gives you the most flexibility, plus you get to choose what components to install on your system.
 
-[TODO] add some pro / contra discussion to all of the options above
+Recommended only if you want to develop for OpenWebRX, or if none of the methods above work for you.
+
+[Manual setup instructions](https://github.com/jketterl/openwebrx/wiki/Manual-Package-installation-(including-digital-voice))
