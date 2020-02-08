@@ -88,7 +88,7 @@ pskreporter_callsign = "N0CALL"
 `pskreporter_enabled` tells the system whether or not to send the sports to the network. Set this to `True` (uppercase T) to share your spots.
 `pskreporter_callsign` is the callsign of your station. This should be fairly straightforward if you're a ham, if you're not I suppose it's time to get creative. `N0CALL` is commonly used in such situations.
 
-Please note that only decodes of the following modes are currently being sent to pskreporter: FT8, FT4, JT9 and JT65. This is just my personal perception of what's most appropriate, feel free to discuss.
+Please note that only decodes of the following modes are currently being sent to pskreporter: FT8, FT4, JT9 and JT65. This is just based on my personal perception of what's most appropriate, feel free to discuss.
 
 ## APRS network
 
