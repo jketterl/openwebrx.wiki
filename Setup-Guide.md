@@ -16,7 +16,7 @@ We are currently working on an OpenWebRX package repository for the Debian linux
 
 Limitations:
 * Still work-in-progress
-* Limited to Debian on x86_64, armv7l and aarch64
+* Limited to Debian on x86_64, armv7l and aarch64 (Yes, it will work on Raspbian)
 
 Please see the [repository homepage](https://repo.openwebrx.de/) for more instructions.
 
