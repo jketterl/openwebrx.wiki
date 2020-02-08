@@ -4,6 +4,8 @@ There are a few basic ways of setting up an OpenWebRX receiver:
 
 # Raspberry Pi SD card images
 
+You can browse the available images [here](https://s3.eu-central-1.amazonaws.com/de.dd5jfk.openwebrx/index.html)
+
 # Package installation (WIP)
 
 We are currently working on an official OpenWebRX package repository for the Debian operating System. Currently, only Debian Buster is supported. Please see the [repository homepage](https://repo.openwebrx.de/) for more instructions.
