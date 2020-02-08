@@ -38,5 +38,10 @@ There's some basic configuration keys that will describe your receiver to users 
 
 # Setting up SDR devices and profiles
 
+# Setting up bookmarks
+
+Please see the [bookmarks documentation].
+
 # Other available options
 
+If your receiver has some CPU to spare, you may be interested in activating [background decoding and spotting](https://github.com/jketterl/openwebrx/wiki/Background-decoding).
