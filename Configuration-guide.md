@@ -40,7 +40,7 @@ There's some basic configuration keys that will describe your receiver to users 
 
 # Setting up bookmarks
 
-Please see the [bookmarks documentation].
+Please see the [bookmarks documentation](https://github.com/jketterl/openwebrx/wiki/How-the-bookmarks-work).
 
 # Other available options
 
