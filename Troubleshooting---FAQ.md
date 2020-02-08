@@ -17,6 +17,6 @@ This is something that has occured to me when using SDRplay devices, and they se
 
 If the error remains, you can use the `"always-on": True` option on your sdr device to keep it running continuously. This, however, is just a workaround to avoid the error.
 
-# My error is not listed / i tried the suggestions and they didn't work
+# My error is not listed / I tried the suggestions and they didn't work
 
 Feel free to open an issue with a description of the problem you are having [right here](https://github.com/jketterl/openwebrx/issues/new).
