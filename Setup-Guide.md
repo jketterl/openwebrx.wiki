@@ -4,6 +4,8 @@ There are a few basic ways of setting up an OpenWebRX receiver which you can cho
 
 When you are done with the basic installation, feel free to continue to the [TODO] configuration guide.
 
+If you run into trouble, please check out the [FAQ / Troubleshooting section](https://github.com/jketterl/openwebrx/wiki/Troubleshooting---FAQ).
+
 # Raspberry Pi SD card images
 
 The most convenient way to set up a Raspberry Pi based system, all you need is a spare SD card. Major disadvantage: No update mechanism, you'll need to start from scratch.
