@@ -2,7 +2,7 @@ Before you begin with the actual installation, please have a quick look at the [
 
 There are a few basic ways of setting up an OpenWebRX receiver which you can choose from. The instructions are different for each method, so please stick to your choice. Picking steps from other instructions will probably not work or improve your results.
 
-When you are done with the basic installation, feel free to continue to the [TODO] configuration guide.
+When you are done with the basic installation, feel free to continue to the [configuration guide](https://github.com/jketterl/openwebrx/wiki/Configuration-guide).
 
 If you run into trouble, please check out the [FAQ / Troubleshooting section](https://github.com/jketterl/openwebrx/wiki/Troubleshooting---FAQ).
 
