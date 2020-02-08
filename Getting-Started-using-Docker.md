@@ -18,3 +18,5 @@ When using docker, the config will be stored inside a docker volume, so in order
 ```
 docker volume inspect openwebrx-config|grep Mountpoint
 ```
+
+If your host is running any kind of flash-based storage (e.g. SSDs or the SD-card of a Raspberry Pi) it is highly recommended to offload the temporary files to memory-based storage. you can do this by adding `--tmpfs=/tmp/openwebrx` to the docker commandline. Please also check that temporary_directory in your config points to `/tmp/openwebrx`.
