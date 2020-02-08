@@ -17,6 +17,13 @@ Depending on your installation, the configuration files will be located in one o
 * stored on a docker volume (if you followed the instructions here, it should be `/var/lib/docker/volumes/openwebrx-config/_data`)
 * in your checkout directory (manual installation; only if you didn't create config in `/etc/openwebrx`)
 
+There's three configuration files:
+* `config_webrx.py` is the central configuration file that contains most of the receiver settings
+* `bookmarks.json` contains the bookmarks (see the [bookmarks documentation](https://github.com/jketterl/openwebrx/wiki/How-the-bookmarks-work) for details)
+* `bands.json` contains the bandplan with amateur radio bands and frequencies
+
+Please note that not all configuration files are necessarily in the same location.
+
 # Setting up the basics
 
 There's some basic configuration keys that will describe your receiver to users that visit it. It's recommended to set these if you share your receiver publicly. Also, some of these configs will be used later on.
