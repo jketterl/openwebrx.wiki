@@ -8,11 +8,11 @@ When you are done with the basic installation, feel free to continue to the [TOD
 
 The most convenient way to set up a Raspberry Pi based system, all you need is a spare SD card. Major disadvantage: No update mechanism, you'll need to start from scratch.
 
-You can browse the available images [here](https://s3.eu-central-1.amazonaws.com/de.dd5jfk.openwebrx/index.html)
+You can browse the available images [here](https://s3.eu-central-1.amazonaws.com/de.dd5jfk.openwebrx/index.html).
 
 # Package installation (WIP)
 
-We are currently working on an official OpenWebRX package repository for the Debian operating System. There's also an experimental repository available which gives you access to the latest changes.
+We are currently working on an OpenWebRX package repository for the Debian linux distribution. There's also an experimental repository available which gives you access to the latest changes.
 
 Limitations:
 * Still work-in-progress
