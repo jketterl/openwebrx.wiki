@@ -6,8 +6,6 @@ sdrs = {
         "name": "Airspy",
         "type": "airspy",
         "ppm": 0,
-        #"bias_tee": True,
-        #"lfo_offset": 120000000,
         "profiles": {
             "70cm": {
                 "name": "70cm",
@@ -38,8 +36,8 @@ sdrs = {
         "name": "Airspy + Spyverter",
         "type": "airspy",
         "ppm": 0,
-        #"bias_tee": True,
-        #"lfo_offset": 120000000,
+        "bias_tee": True,
+        "lfo_offset": 120000000,
         "profiles": {
             "20m": {
                 "name": "20m",
