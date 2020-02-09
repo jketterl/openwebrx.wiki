@@ -4,7 +4,7 @@ Only the `sdrs` section is shown. Please keep the remaining parts of your config
 sdrs = {
     "airspydiscovery": {
         "name": "Airspy HF+ Discovery",
-        "type": "airspyhf_connector",
+        "type": "airspyhf",
         "ppm": 0,
         "profiles": {
             "20m": {
