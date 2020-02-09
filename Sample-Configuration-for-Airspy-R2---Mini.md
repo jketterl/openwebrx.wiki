@@ -3,8 +3,8 @@ This is a sample configuration for the basic usage with an Airspy R2 or Mini.
 ```
 sdrs = {
     "airspy": {
-        "name": "Airspy + Spyverter",
-        "type": "airspy_connector",
+        "name": "Airspy",
+        "type": "airspy",
         "ppm": 0,
         #"bias_tee": True,
         #"lfo_offset": 120000000,
@@ -36,7 +36,7 @@ If you are using a SpyVerter, here's a sample configuration including the setup 
 sdrs = {
     "airspy": {
         "name": "Airspy + Spyverter",
-        "type": "airspy_connector",
+        "type": "airspy",
         "ppm": 0,
         #"bias_tee": True,
         #"lfo_offset": 120000000,
