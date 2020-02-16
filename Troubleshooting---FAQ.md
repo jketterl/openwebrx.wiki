@@ -21,12 +21,12 @@ If the error remains, you can use the `"always-on": True` option on your sdr dev
 
 There's no universal solution to this, mostly due to the fact that OpenWebRX, like most SDR software, takes full control of the SDR devices in the configuration, and (at least to my knowledge) there's no proper protocol that allows device sharing / interoperability between SDR software.
 
-There is one feature in OpenWebRX that allows you to "tap" into the IQ stream in a format that is compatible with rtl_tcp. You will probably need to set up a dedicated `"port" = xxxx`, where xxxx is a port number that is available on your system, and you will need to enable compatibility by setting `"rtl_tcp_compat" = True` on the device.
+There is one feature in OpenWebRX that allows you to "tap" into the IQ stream in a format that is compatible with rtl_tcp. You will probably need to set up a dedicated `"port" = xxxx`, where xxxx is a port number that is available on your system, and you will need to enable compatibility by setting `"rtltcp_compat" = True` on the device.
 
 There is some downsides to this:
 * The connected software will not be able to control the SDR device, it will only receive IQ data.
 * When you switch profiles, the connected software will not be notified of the change (the rtl_tcp protocol does not support this).
-* If your SDR is able to provide more than 8 bits per sample, the IQ data will be converted down to 8 bits (again, a limitation of the rtl_sdr protocol).
+* If your SDR is able to provide more than 8 bits per sample, the IQ data will be converted down to 8 bits (again, a limitation of the rtl_tcp protocol).
 
 # My error is not listed / I tried the suggestions and they didn't work
 
