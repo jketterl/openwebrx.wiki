@@ -12,6 +12,12 @@ The most convenient way to set up a Raspberry Pi based system, all you need is a
 
 You can browse the available images [here](https://s3.eu-central-1.amazonaws.com/de.dd5jfk.openwebrx/index.html).
 
+A few notes about the images (all those apply to Raspbian, too):
+* The default user and password are user: pi, password: raspberry
+* The default keyboard layout is "gb", so keys might be in an unusual location (depending on what you're used to).
+* The ssh server is disabled by default. If you want to enable it, put a file named `ssh` (no content needed) on the "boot" volume after flashing the image.
+* You can use the official "raspi-config" tool to customize your system.
+
 # Package installation (WIP)
 
 We are currently working on an OpenWebRX package repository for the Debian linux distribution. There's also an experimental repository available which gives you access to the latest changes.
