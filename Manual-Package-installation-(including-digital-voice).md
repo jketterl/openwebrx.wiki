@@ -19,6 +19,25 @@ sudo make install
 cd ..
 ```
 
+Optional: Install SoapySDR
+
+Depending on the SDR hardware you intend to use, you may need to install SoapySDR. If you are unsure: Most SDRs except for RTL-SDR sticks will require SoapySDR to be installed. You can either use packages provided by your distribution, or compile it from source:
+
+```
+git clone https://github.com/pothosware/SoapySDR.git
+cd SoapySDR
+mkdir build
+cd build
+cmake ..
+make
+sudo make install
+cd ../..
+```
+
+You will also want to install the SoapySDR module for your SDR hardware. Please check the [SoapySDR wiki](https://github.com/pothosware/SoapySDR/wiki) for available modules. The installation usually follows the same pattern as SoapySDR itself.
+
+Note: if you wish to come back and install SoapySDR at a later point, please make sure you also recompile the owrx_connector.
+
 Install owrx_connector from source:
 ```
 git clone https://github.com/jketterl/owrx_connector.git
