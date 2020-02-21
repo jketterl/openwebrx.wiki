@@ -132,7 +132,7 @@ Please follow the installation instructions provided on the [WSJT-X homepage](ht
 
 ## Source compilation notes (for when there's no package available)
 
-This seems to be kind of a moving target, so the following is to be considered more of a guide.
+This seems to be kind of a moving target, so the following is provided rather as a known-good procedure. If you notice it has been updated, please let me know.
 
 ```
 sudo apt-get install asciidoc automake libtool texinfo gfortran libhamlib-dev qtbase5-dev qtmultimedia5-dev qttools5-dev asciidoctor libqt5serialport5-dev qttools5-dev-tools libudev-dev
