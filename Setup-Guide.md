@@ -8,7 +8,7 @@ If you run into trouble, please check out the [FAQ / Troubleshooting section](ht
 
 # Raspberry Pi SD card images
 
-The most convenient way to set up a Raspberry Pi based system, all you need is a spare SD card. Major disadvantage: No update mechanism, you'll need to start from scratch.
+The most convenient way to set up a Raspberry Pi based system, all you need is a spare SD card.
 
 You can browse the available images [here](https://s3.eu-central-1.amazonaws.com/de.dd5jfk.openwebrx/index.html).
 
