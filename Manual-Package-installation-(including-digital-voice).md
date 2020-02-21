@@ -25,6 +25,8 @@ Depending on the SDR hardware you intend to use, you may need to install SoapySD
 
 ```
 sudo apt-get install libsoapysdr0.6 libsoapysdr-dev soapysdr-tools
+# also install sdr-specific modules:
+sudo apt-get install soapysdr-module-all
 ```
 
 ... or compile it from source:
@@ -40,13 +42,7 @@ sudo make install
 cd ../..
 ```
 
-You will also want to install the SoapySDR module for your SDR hardware. Some of them are available as distribution packages. This command will install all of them:
-
-```
-sudo apt-get install soapysdr-module-ass
-```
-
-Listing compilation instructions for all of them is beyond this guide, but there is documentation available on the the [SoapySDR wiki](https://github.com/pothosware/SoapySDR/wiki). The installation usually follows the same pattern as SoapySDR itself. You may need to install additional dependencies, they are usually also listed on the module pages.
+You will also want to install the SoapySDR module for your SDR hardware. Listing compilation instructions for all of them is beyond this guide, but there is documentation available on the the [SoapySDR wiki](https://github.com/pothosware/SoapySDR/wiki). The installation usually follows the same pattern as SoapySDR itself. You may need to install additional dependencies, they are usually also listed on the module pages.
 
 Note: if you wish to come back and install SoapySDR at a later point, please make sure you also recompile the owrx_connector.
 
