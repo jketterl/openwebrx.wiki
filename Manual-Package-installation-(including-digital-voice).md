@@ -120,7 +120,7 @@ sudo make install
 cd ..
 ```
 
-Install the aprs-symbols to be able to display APRS positions on the map:
+Install the aprs-symbols to be able to display APRS positions on the map (you can change the destination, if you update the config accordingly):
 
 ```
 sudo git clone https://github.com/hessu/aprs-symbols /opt/aprs-symbols
