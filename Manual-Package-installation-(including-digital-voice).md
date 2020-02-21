@@ -128,7 +128,7 @@ sudo git clone https://github.com/hessu/aprs-symbols /opt/aprs-symbols
 
 # Install optional packages for WSJT-X modes (FT8, FT4, WSPR, JT65, JT9)
 
-Please follow the installation instructions provided on the WSJT-X homepage, using a provided package for your distribution is preferred.
+Please follow the installation instructions provided on the [WSJT-X homepage](https://physics.princeton.edu/pulsar/K1JT/wsjtx.html), using a provided package for your distribution is preferred.
 
 ## Source compilation notes (for when there's no package available)
 
