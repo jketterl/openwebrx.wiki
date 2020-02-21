@@ -42,7 +42,7 @@ sudo make install
 cd ../..
 ```
 
-You will also want to install the SoapySDR module for your SDR hardware. Listing compilation instructions for all of them is beyond this guide, but there is documentation available on the the [SoapySDR wiki](https://github.com/pothosware/SoapySDR/wiki). The installation usually follows the same pattern as SoapySDR itself. You may need to install additional dependencies, they are usually also listed on the module pages.
+If you compile from source, of if the module you require is not available as a package, you will need to compile the SoapySDR module for your SDR hardware. Listing compilation instructions for all of them is beyond this guide, but there is documentation available on the the [SoapySDR wiki](https://github.com/pothosware/SoapySDR/wiki). The installation usually follows the same pattern as SoapySDR itself. You may need to install additional dependencies, they are usually also listed on the module pages.
 
 Note: if you wish to come back and install SoapySDR at a later point, please make sure you also recompile the owrx_connector.
 
