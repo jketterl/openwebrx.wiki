@@ -25,6 +25,8 @@ We are currently working on an OpenWebRX package repository for the Debian linux
 Limitations:
 * Still work-in-progress
 * Limited to Debian Buster on x86_64, armv7l and aarch64 (Yes, it will work on Raspbian)
+* Not all SDR drivers are available packaged in a repository, so availability is limited.
+* The same applies to software, most notably WSJT-X, which is available in version 2.0 at this time. That means FT4 will not work until you replace it with the one that's available [on the WSJT-X homepage](https://physics.princeton.edu/pulsar/K1JT/wsjtx.html).
 
 Please see the [repository homepage](https://repo.openwebrx.de/) for more instructions.
 
