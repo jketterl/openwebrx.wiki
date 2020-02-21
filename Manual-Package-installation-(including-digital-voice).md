@@ -103,7 +103,13 @@ cd ../..
 sudo apt-get install libasound2-dev
 ```
 
-Install direwolf from source:
+Direwolf can be installed as a package on most systems:
+
+```
+sudo apt-get install direwolf
+```
+
+Or, if you wish to install from source:
 
 ```
 git clone https://github.com/wb2osz/direwolf.git
