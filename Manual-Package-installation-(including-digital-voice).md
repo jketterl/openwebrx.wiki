@@ -153,3 +153,24 @@ cmake ..
 make
 sudo make install
 ```
+
+# Running
+
+After cloning this repository and connecting an SDR device to your computer, you can run the server:
+
+```
+./openwebrx.py
+```
+	
+You can now open the GUI at <a href="http://localhost:8073">http://localhost:8073</a>.
+
+# Installing OpenWebRX as a systemd service
+
+If you want the receiver to start with your system, you can set it up as a systemd service unit. You can find a template unit file in the `systemd` folder. The file you will need to configure the `User`, `Group`, `ExecStart` and `Path` according to your environment. After installing the file into `/etc/systemd/system`, run `sudo systemctl daemon-reload`.
+
+The following commands are available:
+- `sudo systemctl enable openwebrx` enables automatic startup of the receiver at boot
+- `sudo systemctl disable openwebrx` disables it again
+- `sudo systemctl start openwebrx` starts the service manually
+- `sudo systemctl stop openwebrx` stops the service manually
+- `sudo systemctl restart openwebrx` restarts the service. This is very useful after changing configuration.
