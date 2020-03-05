@@ -166,7 +166,7 @@ You can now open the GUI at <a href="http://localhost:8073">http://localhost:807
 
 # Installing OpenWebRX as a systemd service
 
-If you want the receiver to start with your system, you can set it up as a systemd service unit. You can find a template unit file in the `systemd` folder. The file you will need to configure the `User`, `Group`, `ExecStart` and `Path` according to your environment. After installing the file into `/etc/systemd/system`, run `sudo systemctl daemon-reload`.
+If you want the receiver to start with your system, you can set it up as a systemd service unit. You can find a template unit file in the `systemd` folder. You will need to configure the `User`, `Group`, `ExecStart` and `Path` according to your environment. After installing the file into `/etc/systemd/system`, run `sudo systemctl daemon-reload`.
 
 The following commands are available:
 - `sudo systemctl enable openwebrx` enables automatic startup of the receiver at boot
