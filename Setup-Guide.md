@@ -18,6 +18,10 @@ A few notes about the images (all those apply to Raspbian, too):
 * The ssh server is disabled by default. If you want to enable it, put a file named `ssh` (no content needed) on the "boot" volume after flashing the image.
 * You can use the official "raspi-config" tool to customize your system.
 
+Once you have booted a Raspberry with the SD Card, it will appear in your network with the hostname "openwebrx", which should make it available as https://openwebrx/ on most networks. This may vary depending on your specific setup.
+
+For Digital voice, the minimum requirement right now seems to be a Rasbperry Pi 3B+. I would like to work on optimizing this for lower specs, but at this point I am not sure how much can be done. 
+
 # Package installation
 
 We are providing a package repository for the Debian Linux distribution that contains packages for OpenWebRX and most of its dependencies. There's also an experimental repository available which gives you access to the latest development updates.
