@@ -10,7 +10,7 @@ If you run into trouble, please check out the [FAQ / Troubleshooting section](ht
 
 The most convenient way to set up a Raspberry Pi based system, all you need is a spare SD card.
 
-You can browse the available images [here](https://s3.eu-central-1.amazonaws.com/de.dd5jfk.openwebrx/index.html).
+You can browse the available images [here](https://www.openwebrx.de/download/rpi.php).
 
 A few notes about the images (all those apply to Raspbian, too):
 * The default user and password are user: pi, password: raspberry
