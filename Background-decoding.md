@@ -12,7 +12,7 @@ The background decoders as well as the schedulers are designed in a way to not i
 
 ## Enabling services
 
-There's two simple settings in your `config_webrx.py` that control background services (this is the default that comes with the project:
+There's two simple settings in your `config_webrx.py` that control background services (this is the default that comes with the project):
 
 ```
 services_enabled = False
