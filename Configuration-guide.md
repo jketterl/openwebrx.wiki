@@ -13,7 +13,7 @@ It's best to think of this as an example. There's no need to stick to this confi
 # Where is the configuration located?
 
 Depending on your installation, the configuration files will be located in one of the following location:
-* `/etc/openwebrx` (this is the default on the RasPi images, and also works on manual installs)
+* `/etc/openwebrx` (this is the default location when installing from packages, on the RasPi images, and also works on manual installs)
 * stored on a docker volume (if you followed the instructions here, it should be `/var/lib/docker/volumes/openwebrx-config/_data`)
 * in your checkout directory (manual installation; only if you didn't create config in `/etc/openwebrx`)
 
