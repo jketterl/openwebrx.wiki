@@ -51,7 +51,7 @@ sdrs = {
 }
 ```
 
-This SDR device has been set up with a static scheduler to listen on the 80m profile from 9pm to 4am, on 20m from 9am to 3pm, and on 40m on the remaining slots inbetween.
+This SDR device has been set up with a static scheduler to listen on the 80m profile from 9pm to 4am, on 20m from 9am to 3pm, and on 40m on the remaining slots inbetween (All times are in UTC).
 
 You can have as many schedule items as you wish, you can even leave "idle" times inbetween in which the SDR is shut down (unless of course a user is using it). You can also set your receiver to be running on the same profile all day long if you set the scheduel item to `0000-0000`.
 
