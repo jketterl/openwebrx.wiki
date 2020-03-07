@@ -31,7 +31,7 @@ Limitations:
 * Not all SDR drivers are available packaged in a repository, so device support is limited. Drivers and modules can still be installed manually, of course.
 * The same applies to software, most notably WSJT-X, which is only available in version 2.0 on the Debian stable repository at this time. That means FT4 (which was added in 2.1) will not work until you replace it with the one that's available [on the WSJT-X homepage](https://physics.princeton.edu/pulsar/K1JT/wsjtx.html).
 
-Please see the [repository homepage](https://repo.openwebrx.de/) for more instructions.
+Please see the [repository homepage](https://www.openwebrx.de/download/debian.php) for more instructions.
 
 # Docker Images
 
