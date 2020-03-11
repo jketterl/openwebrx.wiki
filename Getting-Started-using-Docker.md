@@ -1,3 +1,5 @@
+# Docker setup
+
 One option to get your receiver up and running quickly is to pick one of the available docker images. They come preloaded with all the requirements and OpenWebRX itself, and if you already have a running docker setup, they should get you started very easily.
 
 I am currently providing specialized images for each of the supported hardware types, and I also have a "full" variant that includes support for all hardwares.
@@ -22,3 +24,12 @@ docker volume inspect openwebrx-config|grep Mountpoint
 ```
 
 If your host is running any kind of flash-based storage (e.g. SSDs or the SD-card of a Raspberry Pi) it is highly recommended to offload the temporary files to memory-based storage. you can do this by adding `--tmpfs=/tmp/openwebrx` to the docker commandline. Please also edit your configuration to make `temporary_directory` point to `/tmp/openwebrx`.
+
+# Known issues
+
+If you run into problems accessing your USB devices inside the docker container (e.g. `usb_claim_interface error -6`), please make sure to apply any relevant Linux kernel module blacklisting to the docker host. The following kernel modules should be blacklisted:
+
+| SDR device | kernel module(s) |
+| ---------- | ---------------- |
+| rtl_sdr    | dvb_usb_rtl28xxu |
+| SDRplay    | sdr_msi3101 msi001 msi2500|
