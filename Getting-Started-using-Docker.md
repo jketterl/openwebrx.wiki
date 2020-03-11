@@ -1,4 +1,4 @@
-One option to get your receiver up and running quickly is to pick one of the available docker images. They come preloaded with all the requirements and openwebrx itself, and if you already have a running docker setup, they should get you started very easily.
+One option to get your receiver up and running quickly is to pick one of the available docker images. They come preloaded with all the requirements and OpenWebRX itself, and if you already have a running docker setup, they should get you started very easily.
 
 I am currently providing specialized images for each of the supported hardware types, and I also have a "full" variant that includes support for all hardwares.
 
