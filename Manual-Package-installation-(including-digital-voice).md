@@ -1,5 +1,9 @@
 This is a quick rundown of the packages (including optional ones) that openwebrx works with. The base system used for these instructions was a Raspberry Pi running Raspbian, and the instructions should translate well to most Debian-based distributions.
 
+# Prerequisites
+
+OpenWebRX requires Python version 3.5 at the least. Please make sure that either your distribution has a sufficiently up-to-date version available, or install one from a different source.
+
 # Install required packages:
 
 Distribution packages:
