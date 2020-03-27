@@ -78,6 +78,4 @@ sdrs = {
 }
 ```
 
-[For more customization, concerning graphics, icons and so on, see the old Wiki.](https://github.com/ha7ilm/openwebrx/wiki/Customizing-OpenWebRX-for-your-station)
-
  
