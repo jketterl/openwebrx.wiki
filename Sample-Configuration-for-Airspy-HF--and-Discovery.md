@@ -1,5 +1,5 @@
 Only the `sdrs` section is shown. Please keep the remaining parts of your configuration intact.
-Use '"rf_gain": "auto"' for agc.
+Use > "rf_gain": "auto" for agc.
 
 ```
 sdrs = {
