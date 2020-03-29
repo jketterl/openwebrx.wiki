@@ -21,7 +21,7 @@ services_decoders = ["ft8", "ft4", "wspr", "packet"]
 
 `services_enabled` controls whether or not background services are running at all. You should set it to `True` (uppercase `T` is necessary) if you want any background services to run.
 
-`services_decoder` controls which modes should be automatically decoded when their frequencies are available. This is a list, you can put as many modes as you wish in there. Currently, the following values are supported: `ft8`, `ft4`, `wspr`, `jt64`, `jt9`, `packet`.
+`services_decoder` controls which modes should be automatically decoded when their frequencies are available. This is a list, you can put as many modes as you wish in there. Currently, the following values are supported: `ft8`, `ft4`, `wspr`, `jt65`, `jt9`, `packet`.
 
 ## Scheduler
 
