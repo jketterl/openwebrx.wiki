@@ -1,3 +1,4 @@
+```
 # -*- coding: utf-8 -*-
 version = 2
 
@@ -9,7 +10,7 @@ version = 2
 
 # ==== Server settings ====
 web_port = 8073							
-max_clients = 2								# *** reduce if audio underruns while CPU usage is 100%
+max_clients = 2					# *** reduce if audio underruns while CPU usage is 100%
 
 # ==== Web GUI configuration ====
 receiver_name = "N3FTU"
@@ -31,14 +32,14 @@ sdrhu_public_listing = False
 server_hostname = "localhost"
 
 # ==== DSP/RX settings ====
-fft_fps = 9									# *** reduce if audio underruns while CPU usage is 100%
-fft_size = 4096  							# *** power of 2 reduce if audio underruns while CPU usage is 100%
+fft_fps = 9					# *** reduce if audio underruns while CPU usage is 100%
+fft_size = 4096  				# *** power of 2 reduce if audio underruns while CPU usage is 100%
 fft_voverlap_factor = (
-    0.3  										# >0 multiple FFTs used for diagram lines
-)												# *** reduce if audio underruns while CPU usage is 100%
-audio_compression = "adpcm"  				# valid values: "adpcm", "none"
-fft_compression = "adpcm"  				# valid values: "adpcm", "none"
-digimodes_enable = True  					# Decoding digimodes come with higher CPU usage.
+    0.3  					# >0 multiple FFTs used for diagram lines
+)						# *** reduce if audio underruns while CPU usage is 100%
+audio_compression = "adpcm"  			# valid values: "adpcm", "none"
+fft_compression = "adpcm"  			# valid values: "adpcm", "none"
+digimodes_enable = True  			# Decoding digimodes come with higher CPU usage.
 digimodes_fft_size = 1024
 digital_voice_unvoiced_quality = 1		# quality, and thus the cpu usage, for the ambe codec
 digital_voice_dmr_id_lookup = True		# enables lookup of DMR ids using the radioid api
@@ -115,10 +116,10 @@ waterfall_colors = [0x000000FF, 0x0000FFFF, 0x00FFFFFF, 0x00FF00FF, 0xFFFF00FF, 
 waterfall_min_level = -88  # in dB
 waterfall_max_level = -20
 waterfall_auto_level_margin = {"min": 5, "max": 40}
-csdr_dynamic_bufsize = False  				# This allows you to change the buffering mode of csdr
-csdr_print_bufsizes = False  					# This prints the buffer sizes used for csdr processes
-csdr_through = False  							# True prints how much data is going into the DSP chains
-nmux_memory = 50  								# (MB) nmux circular buffer size
+csdr_dynamic_bufsize = False  			# This allows you to change the buffering mode of csdr
+csdr_print_bufsizes = False  			# This prints the buffer sizes used for csdr processes
+csdr_through = False  				# True prints how much data is going into the DSP chains
+nmux_memory = 50  				# (MB) nmux circular buffer size
 google_maps_api_key = ""
 map_position_retention_time = 2 * 60 * 60
 
@@ -134,8 +135,8 @@ services_decoders = ["ft8", "ft4", "wspr", "jt65", "jt9", "packet"]
 # if you want to share your APRS decodes with the aprs network, configure these settings accordingly
 aprs_callsign = "N3FTU"
 aprs_igate_enabled = True
-aprs_igate_server = "noam.aprs2.net"			# Worldwide Servers http://aprs2.net
-aprs_igate_password = "11909"					# Passwrd generator http://www.aprs-is.net/Connecting.aspx
+aprs_igate_server = "noam.aprs2.net"		# Worldwide Servers http://aprs2.net
+aprs_igate_password = "11909"			# Passwrd generator http://www.aprs-is.net/Connecting.aspx
 aprs_igate_beacon = False
 aprs_symbols_path = "/opt/aprs-symbols/png"
 
@@ -145,3 +146,4 @@ pskreporter_callsign = "N3FTU"
 
 # === Web admin settings ===
 webadmin_enabled = False
+```
