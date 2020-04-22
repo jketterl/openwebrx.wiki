@@ -136,7 +136,7 @@ services_decoders = ["ft8", "ft4", "wspr", "jt65", "jt9", "packet"]
 aprs_callsign = "N3FTU"
 aprs_igate_enabled = True
 aprs_igate_server = "noam.aprs2.net"		# Worldwide Servers http://aprs2.net
-aprs_igate_password = "11909"			# Passwrd generator http://www.aprs-is.net/Connecting.aspx
+aprs_igate_password = "xxxxx"			# Passwrd generator http://www.aprs-is.net/Connecting.aspx
 aprs_igate_beacon = False
 aprs_symbols_path = "/opt/aprs-symbols/png"
 
