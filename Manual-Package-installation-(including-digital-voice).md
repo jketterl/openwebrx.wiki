@@ -23,6 +23,15 @@ sudo make install
 cd ..
 ```
 
+Install js8py library from source:
+
+```
+git clone https://github.com/jketterl/js8py.git
+cd js8py
+sudo python3 setup.py install
+cd ..
+```
+
 Optional: Install SoapySDR
 
 Depending on the SDR hardware you intend to use, you may need to install SoapySDR. If you are unsure: Most SDRs except for RTL-SDR sticks will require SoapySDR to be installed. You can either use packages provided by your distribution...
