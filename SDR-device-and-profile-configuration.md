@@ -179,6 +179,12 @@ See also: [`port`](https://github.com/jketterl/openwebrx/wiki/SDR-device-and-pro
 
 Boolean option. Set to `True` or `False` (first letter uppercase is mandatory).
 
+## SoapySDR specific keys
+
+### `antenna`
+
+Allows to select between the SDR inputs, if available. Please consult `SoapySDRUtil --probe` to get a list of available options.
+
 ## Type specific keys
 
 Some device types support hardware specific options. You may need to check the device documentation to understand the meaning of these parameters.
