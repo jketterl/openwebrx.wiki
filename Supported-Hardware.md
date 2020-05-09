@@ -16,6 +16,8 @@ The amount of computing power needed will be determined by various factors: amou
 * PlutoSDR
 * FiFi SDR
 
+TODO: Expand documentation with types and information about when they were added
+
 TODO: link in documentation on how to add others
 
 ## Network / data line
