@@ -110,3 +110,7 @@ Mandatory key. Sets the initial frequency to tune when the website is loaded.
 ### `start_mod`
 
 Optional key. Sets the initial modulation to select when the website is loaded.
+
+### `rf_gain`
+
+Optional key. Set the device gain to the specified value. The exact interpretation is up to the driver, e.g. for devices working with the SoapySDR layer, you can set the individual gains by using the following format: `"RFGR=3,IFGR=20"`.
