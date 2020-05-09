@@ -82,3 +82,17 @@ Optional key. This can be used to select a specific device if there is more than
 
 * `rtl_sdr` devices can pass a serial number
 * all devices running on soapy-based implementations need to pass a soapy device identifier format, e.g. `"serial=1234"`
+
+## Profile options
+
+### `name`
+
+Mandatory key. This will appear in the in the OpenWebRX device / dropdown switching dropdown, along with the device name.
+
+### `center_freq`
+
+Mandatory key. Sets the middle frequency for the spectrum to be shown, in Hertz.
+
+### `samp_rate`
+
+Mandatory key. Sets the sampling rate to request from the device, and with that, the bandwidth of the spectrum to be shown. The value must be supported by the device, so please make sure to select one of the available sample rates of your device. You can usually get a list of supported rates using the tools provided with the device, e.g. `SoapySDRUtil --probe`.
