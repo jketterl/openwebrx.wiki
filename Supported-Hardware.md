@@ -52,7 +52,7 @@ Uses the SoapySDR abstraction layer.
 
 Avaible since: 0.18.0
 
-Note: The driver included in the Raspberry Pi images made available at the time of the Release (2020-02-20) have been reported as broken. This was fixed in a later build of the Raspberry Pi image (2020-03-21).
+Note: The driver included in the Raspberry Pi images made available at the time of the 0.18.0 Release (2020-02-20) have been reported as broken. This was fixed in a later build of the Raspberry Pi image (2020-03-21).
 
 ### PlutoSDR
 
