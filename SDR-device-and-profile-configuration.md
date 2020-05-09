@@ -87,6 +87,10 @@ Optional key. This can be used to select a specific device if there is more than
 
 Optional key. Can be used to offset miscalibrated or uncompensated oscillators, so that the frequency spectrum appears as it is.
 
+### `profiles`
+
+Mandatory key. A dictionary containing one or more profile configurations. See example at the top.
+
 ## Profile options
 
 ### `name`
@@ -119,16 +123,39 @@ Optional key. Sets the initial modulation to select when the website is loaded.
 
 Optional key. Set the device gain to the specified value. The exact interpretation is up to the driver, e.g. for devices working with the SoapySDR layer, you can set the individual gains by using the following format: `"RFGR=3,IFGR=20"`.
 
+Can be set to `"auto"` for those devices that support AGC.
+
 ### `lfo_offset`
-### `profiles`
+
+Optional key. Can be used to offset the received frequency from the displayed frequency, usually used when there is some kind of local oscillator or mixer in the receiver chain.
+
+The basic formula is: `center_freq` + `lfo_offset` = actual frequency on the sdr
+
+Can take negative values.
+
+If this value is set up correctly, all other frequencies in the configuration as well as the displayed frequency in the website are the actual frequencies received.
+
 ### `port`
+
+Optional key. This can be used to force the TCP port used to serve IQ data. This is helpful if you intend to use other, third-party software on the same SDR. See also: `rtltcp_compat`
+
 ### `always-on`
-### `start_freq`
-### `start_mod`
-### `waterfall_min_level`
-### `waterfall_max_level`
-### `initial_squelch`
+
+Optional key. Can be used to force continuous operation of the SDR device. Useful if the device startup is unreliable or unreproducible.
+
+### `waterfall_min_level` and `waterfall_max_level`
+
+Optional keys. These options are used to set up the dynamic range the waterfall should display.
+
+These values are currently best obtained using the browser developer tools after adjusting the waterfall manually. The same values exist as javascript variables in the frontend, they do not require any additional calculation.
+
+### `initial_squelch_level`
+
+Optional key. Can be used to set the squelch level of the demodulator on initial browser load.
+
 ### `schedule`
+
+Optional key. Used to set up a schedule for [background decoding](https://github.com/jketterl/openwebrx/wiki/Background-decoding).
 
 ## Connector source configuration keys
 
