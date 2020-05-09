@@ -137,7 +137,7 @@ If this value is set up correctly, all other frequencies in the configuration as
 
 ### `port`
 
-Optional key. This can be used to force the TCP port used to serve IQ data. This is helpful if you intend to use other, third-party software on the same SDR. See also: `rtltcp_compat`
+Optional key. This can be used to force the TCP port used to serve IQ data. This is helpful if you intend to use other, third-party software on the same SDR. See also: [`rtltcp_compat`](https://github.com/jketterl/openwebrx/wiki/SDR-device-and-profile-configuration#rtltcp_compat)
 
 ### `always-on`
 
