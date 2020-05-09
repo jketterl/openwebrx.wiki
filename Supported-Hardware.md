@@ -8,8 +8,20 @@ The amount of computing power needed will be determined by various factors: amou
 
 ## SDR devices
 
-* RTL-SDR USB Sticks
-* SDRPlay devices (RSP1, RSP2, RSPDuo)
+### RTL-SDR USB Sticks
+
+Use the `rtl_sdr` or `rtl_sdr_soapy` type.
+
+Available since: 0.18.0
+
+### SDRPlay devices (RSP1, RSP2, RSPDuo)
+
+Use the `sdrplay` type.
+
+The RSPDx is currently not supported, see: https://github.com/jketterl/openwebrx/issues/36
+
+The RSPDuo is supported, however only one tuner can be used at a time. See: https://github.com/jketterl/openwebrx/issues/36
+
 * Airspy devices (R2, Mini, HF+, Discovery)
 * HackRF
 * LimeSDR devices
