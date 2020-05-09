@@ -12,23 +12,91 @@ The amount of computing power needed will be determined by various factors: amou
 
 Use the `rtl_sdr` or `rtl_sdr_soapy` type.
 
+`rtl_sdr_soapy` uses the SoapySDR abstraction layer.
+
 Available since: 0.18.0
 
 ### SDRPlay devices (RSP1, RSP2, RSPDuo)
 
 Use the `sdrplay` type.
 
+Uses the SoapySDR abstraction layer.
+
+Available since: 0.18.0
+
 The RSPDx is currently not supported, see: https://github.com/jketterl/openwebrx/issues/36
 
 The RSPDuo is supported, however only one tuner can be used at a time. See: https://github.com/jketterl/openwebrx/issues/36
 
-* Airspy devices (R2, Mini, HF+, Discovery)
-* HackRF
-* LimeSDR devices
-* PlutoSDR
-* FiFi SDR
+### Airspy devices (R2, Mini, HF+, Discovery)
 
-TODO: Expand documentation with types and information about when they were added
+Use the `airspy` type for R2 and Mini.
+
+Use the `airspyhf` type for HF+ and Discovery.
+
+Uses the SoapySDR abstraction layer.
+
+Available since: 0.18.0
+
+### HackRF
+
+Use the `hackrf` type.
+
+Available since: 0.18.0
+
+### LimeSDR devices
+
+Use the `lime_sdr` type.
+
+Uses the SoapySDR abstraction layer.
+
+Avaible since: 0.18.0
+
+Note: The driver included in the Raspberry Pi images made available at the time of the Release (2020-02-20) have been reported as broken. This was fixed in a later build of the Raspberry Pi image (2020-03-21).
+
+### PlutoSDR
+
+Use the `pluto_sdr` type.
+
+Uses the SoapySDR abstraction layer.
+
+Available since: 0.18.0
+
+### FiFi SDR
+
+Use the `fifi_sdr` type.
+
+Available since: 0.18.0
+
+### SoapyRemote
+
+Use the `soapy_remote` type.
+
+Uses the SoapySDR abstraction layer.
+
+Available since: 0.18.0
+
+### Perseus
+
+Use the `perseussdr` type.
+
+Available since: pending next release.
+
+### Red Pitaya
+
+Use the `red_pitaya` type.
+
+Uses the SoapySDR abstraction layer.
+
+Available since: pending next release.
+
+### EttusResearch USRP
+
+Use the `uhd` type.
+
+Uses the SoapySDR abstraction layer.
+
+Available since: pending next release. 
 
 TODO: link in documentation on how to add others
 
