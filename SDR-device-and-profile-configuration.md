@@ -147,15 +147,34 @@ Available on `rtl_sdr`, `rtl_sdr_soapy`, `sdrplay`, `airspy`
 
 Boolean option to turn the Bias-Tee power supply on the device on. Set to `True` or `False` (first letter uppercase is mandatory).
 
+### `direct_sampling`
+
+Available on `rtl_sdr`, `rtl_sdr_soapy`
+
+This option controls the direct sampling mode available on RTL-SDR Blog v3 devices. Possible values:
+* `0`: disabled
+* `1`: direct sampling via I-input
+* `2`: direct sampling via Q-input
+
+### `tuner_freq`
+
+Available on `hackrf`, `perseussdr`
+
+### `rf_notch` and `dab_notch`
+
+Available on `sdrplay`
+
+Used to control the broadcast band filters available on SDRplay devices.
+
+### `if_mode`
+
+Available on `sdrplay`
+
 ### `bitpack`
 
 Available on `airspy`
 
 Boolean option to tell the driver to pack two 12-bit samples into 3 bytes to save USB bandwidth.
-
-### `tuner_freq`
-
-Available on `hackrf`, `perseussdr`
 
 ### `lna_gain`
 
@@ -180,3 +199,7 @@ Available on `perseussdr`
 ### `wideband`
 
 Available on `perseussdr`
+
+## `soapy_remote` type
+
+The `soapy_remote` type can be used to connect to SDR devices connect to remote hosts running the `SoapySDRServer` from the [SoapyRemote package](https://github.com/pothosware/SoapyRemote/wiki). It is configured using the `remote` and `remote_driver` options, where `remote` should be the hostname or IP address of the machine runnine SoapyRemote, and `remote_driver` is the driver to be used for the remotely connected SDR. All other options should work pretty much as expected.
