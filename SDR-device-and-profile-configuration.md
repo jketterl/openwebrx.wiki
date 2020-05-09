@@ -119,3 +119,64 @@ Optional key. Sets the initial modulation to select when the website is loaded.
 
 Optional key. Set the device gain to the specified value. The exact interpretation is up to the driver, e.g. for devices working with the SoapySDR layer, you can set the individual gains by using the following format: `"RFGR=3,IFGR=20"`.
 
+### `lfo_offset`
+### `profiles`
+### `port`
+### `always-on`
+### `start_freq`
+### `start_mod`
+### `waterfall_min_level`
+### `waterfall_max_level`
+### `initial_squelch`
+### `schedule`
+
+## Connector source configuration keys
+
+The following keys are available for sources using one of the connectors from the [owrx_connector package](https://github.com/jketterl/owrx_connector).
+
+### `iqsqap`
+### `rtltcp_compat`
+
+## Type specific keys
+
+Some device types support hardware specific options. You may need to check the device documentation to understand the meaning of these parameters.
+
+### `bias_tee`
+
+Available on `rtl_sdr`, `rtl_sdr_soapy`, `sdrplay`, `airspy`
+
+Boolean option to turn the Bias-Tee power supply on the device on. Set to `True` or `False` (first letter uppercase is mandatory).
+
+### `bitpack`
+
+Available on `airspy`
+
+Boolean option to tell the driver to pack two 12-bit samples into 3 bytes to save USB bandwidth.
+
+### `tuner_freq`
+
+Available on `hackrf`, `perseussdr`
+
+### `lna_gain`
+
+Available on `hackrf`
+
+### `rf_amp`
+
+Available on `hackrf`
+
+### `attenuator`
+
+Available on `perseussdr`
+
+### `adc_preamp`
+
+Available on `perseussdr`
+
+### `adc_dither`
+
+Available on `perseussdr`
+
+### `wideband`
+
+Available on `perseussdr`
