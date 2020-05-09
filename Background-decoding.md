@@ -2,9 +2,9 @@ OpenWebRX is capable of decoding many digital signal protocols making it useful 
 
 # Services
 
-Right of the bench, OpenWebRX can decode all WSJT-X modes, as well as Packet, but will only do so when a user is connected and actively listening to one of these modes. Decoded stations monitored can push to the built-in map.   Colored squares indicate Maidenhead GEOLOCS. Pins or symbols indicate APRS stations beaconing a location.
+Right of the bench, OpenWebRX can decode all WSJT-X modes, as well as Packet, but will only do so when a user is connected and actively listening to one of these modes. Decoded station locations will be pushed to the built-in map. Colored squares indicate Maidenhead Locators. Pins or symbols indicate stations beaconing a location via APRS or YSF.
 
-The first step towards automatic monitoring is enabling "services". Services are decoders that will run automatically in the background, as soon as they detect that their frequencies are available on any of the SDR passbands. For example, if you enable the service for FT8, and you have a user select the 40m band, the service will automatically start decoding FT8 on 7.074 MHz, while the user can listen to any other frequency or mode on the band.
+The first step towards automatic monitoring is enabling "services". Services are decoders that will run automatically in the background, as soon as they detect that their frequencies are available on any of the SDR devices. For example, if you enable the service for FT8, and you have a user select the 40m band, the service will automatically start decoding FT8 on 7.074 MHz, while the user can listen to any other frequency or mode on the band.
 
 As soon as the user disconnects, the SDR will shut down, and the background decoder will stop decoding. If you wish to keep your receivers busy, you can set up a schedule for each one of them, that will not only make sure that the background decoders have something to do, they also allow you to specify which frequency range should be available to decoding during specific hours of the day.
 
@@ -62,7 +62,7 @@ sdrs = {
 
 ### Daylight  
  
-To allow automated greyline following, sunrise and sunset schedules are calculated adding 1 hour to each side. Here's an example:
+The "daylight" scheduler will calculate sunrise / sunset times and schedule your device for day / night operation respectively. You can optionally configure a "greyline" profile for the transition period (+/- 1 hour from sunset / sunrise).
 
 ```
 "scheduler": {
