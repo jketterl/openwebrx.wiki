@@ -4,11 +4,11 @@ The most important part of the OpenWebRX configuration is the `sdrs` section, wh
 sdrs = {
     "device_id": {
         "name": "Device name",
-        # ... more device configuration here ...
+        # ... device options go here ...
         "profiles": {
             "profile_id": {
                 "name": "Profile name",
-                # ... more profile configuration here ...
+                # ... profile options go here ...
             },
         },
     },
@@ -21,29 +21,29 @@ It is of course possible to have multiple devices as well as multiple profiles p
 sdrs = {
     "device_id_a": {
         "name": "Device A",
-        # ... more device configuration here ...
+        # ... device options go here ...
         "profiles": {
             "profile_id_a": {
                 "name": "Profile A",
-                # ... more profile configuration here ...
+                # ... profile options go here ...
             },
             "profile_id_b": {
                 "name": "Profile B",
-                # ... more profile configuration here ...
+                # ... more profile options here ...
             },
         },
     },
     "device_id_b": {
         "name": "Device B",
-        # ... more device configuration here ...
+        # ... more device options here ...
         "profiles": {
             "profile_id_a": {
                 "name": "Profile A",
-                # ... more profile configuration here ...
+                # ... more profile options here ...
             },
             "profile_id_b": {
                 "name": "Profile B",
-                # ... more profile configuration here ...
+                # ... more profile options here ...
             },
         },
     },
@@ -56,7 +56,7 @@ sdrs = {
 
 ### `name`
 
-Mandatory key. Should be set to a simple, human-readable string that will appear in the OpenWebRX device / dropdown switching dropdown.
+Mandatory key. Should be set to a simple, human-readable string that will appear in the OpenWebRX device / profile switching dropdown.
 
 ### `type`
 
@@ -87,11 +87,17 @@ Optional key. This can be used to select a specific device if there is more than
 
 ### `name`
 
-Mandatory key. This will appear in the in the OpenWebRX device / dropdown switching dropdown, along with the device name.
+Mandatory key. This will appear in the in the OpenWebRX device / profile switching dropdown, along with the device name.
 
 ### `center_freq`
 
 Mandatory key. Sets the middle frequency for the spectrum to be shown, in Hertz.
+
+## Universal keys
+
+The keys that follow can be used both on the device and on the profile level, or even both. The profile level takes precedence over the device level, that way you can set a default value on the device, and only override it in the profiles when needed.
+
+Mandatory universal keys must be set at least on one level for every profile.
 
 ### `samp_rate`
 
