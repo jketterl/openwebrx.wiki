@@ -54,6 +54,10 @@ sdrs = {
 
 ## Device options
 
+### `name`
+
+Mandatory key. Should be set to a simple, human-readable string that will appear in the OpenWebRX device / dropdown switching dropdown.
+
 ### `type`
 
 Mandatory key. This tells OpenWebRX what driver to use to access the device. You can check the [supported hardware page](https://github.com/jketterl/openwebrx/wiki/Supported-Hardware) for a list of the supported devices. Possible values for this configuration:
@@ -71,3 +75,10 @@ Mandatory key. This tells OpenWebRX what driver to use to access the device. You
 * `red_pitaya`
 * `soapy_remote`
 * `uhd`
+
+### `device`
+
+Optional key. This can be used to select a specific device if there is more than one physical of a certain type connected. The format of this key varies depending on the type of device used.
+
+* `rtl_sdr` devices can pass a serial number
+* all devices running on soapy-based implementations need to pass a soapy device identifier format, e.g. `"serial=1234"`
