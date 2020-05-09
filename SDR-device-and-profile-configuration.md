@@ -49,3 +49,25 @@ sdrs = {
     },
 }
 ```
+
+# Configuration options
+
+## Device options
+
+### `type`
+
+Mandatory key. This tells OpenWebRX what driver to use to access the device. You can check the [supported hardware page](https://github.com/jketterl/openwebrx/wiki/Supported-Hardware) for a list of the supported devices. Possible values for this configuration:
+
+* `rtl_sdr`
+* `rtl_sdr_soapy`
+* `sdrplay`
+* `airspy`
+* `airspyhf`
+* `fifi_sdr`
+* `hackrf`
+* `lime_sdr`
+* `perseussdr`
+* `pluto_sdr`
+* `red_pitaya`
+* `soapy_remote`
+* `uhd`
