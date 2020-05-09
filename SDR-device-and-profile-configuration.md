@@ -163,7 +163,7 @@ Optional key. Used to set up a schedule for [background decoding](https://github
 
 The following keys are available for sources using one of the connectors from the [owrx_connector package](https://github.com/jketterl/owrx_connector).
 
-### `iqsqap`
+### `iqswap`
 
 Optional key. Can be used to swap I and Q samples, which results in a reversal of the frequency spectrum. Useful in combination with mirroring mixers / oscillators.
 
