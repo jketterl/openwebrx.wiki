@@ -145,6 +145,8 @@ See also: [`rtltcp_compat`](https://github.com/jketterl/openwebrx/wiki/SDR-devic
 
 Optional key. Can be used to force continuous operation of the SDR device. Useful if the device startup is unreliable or unreproducible.
 
+Boolean option. Set to `True` or `False` (first letter uppercase is mandatory).
+
 ### `waterfall_min_level` and `waterfall_max_level`
 
 Optional keys. These options are used to set up the dynamic range the waterfall should display.
@@ -167,11 +169,15 @@ The following keys are available for sources using one of the connectors from th
 
 Optional key. Can be used to swap I and Q samples, which results in a reversal of the frequency spectrum. Useful in combination with mirroring mixers / oscillators.
 
+Boolean option. Set to `True` or `False` (first letter uppercase is mandatory).
+
 ### `rtltcp_compat`
 
 Optional key. Used to tell the connector to detect incoming connections as `rtl_tcp` style connections and to downsample to 8bit samples, if necessary.
 
 See also: [`port`](https://github.com/jketterl/openwebrx/wiki/SDR-device-and-profile-configuration#port)
+
+Boolean option. Set to `True` or `False` (first letter uppercase is mandatory).
 
 ## Type specific keys
 
@@ -181,7 +187,9 @@ Some device types support hardware specific options. You may need to check the d
 
 Available on `rtl_sdr`, `rtl_sdr_soapy`, `sdrplay`, `airspy`
 
-Boolean option to turn the Bias-Tee power supply on the device on. Set to `True` or `False` (first letter uppercase is mandatory).
+Can be used to turn the Bias-Tee power supply on the device on. 
+
+Boolean option. Set to `True` or `False` (first letter uppercase is mandatory).
 
 ### `direct_sampling`
 
@@ -210,7 +218,9 @@ Available on `sdrplay`
 
 Available on `airspy`
 
-Boolean option to tell the driver to pack two 12-bit samples into 3 bytes to save USB bandwidth.
+Used to tell the driver to pack two 12-bit samples into 3 bytes to save USB bandwidth.
+
+Boolean option. Set to `True` or `False` (first letter uppercase is mandatory).
 
 ### `lna_gain`
 
