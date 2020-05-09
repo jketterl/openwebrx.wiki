@@ -1,4 +1,4 @@
-The most important part of the OpenWebRX configuration is the `sdrs` section, where the devices and profiles that OpenWebRX works on is set up. The basic structure is a python dictionary, where the device id is the key and the actual device configuration, another python dict, is the value. The profiles are another dictionary, contained as the `profile` key in the individual device configuration:
+The most important part of the OpenWebRX configuration is the `sdrs` section, where the devices and profiles that OpenWebRX works on is set up. The basic structure is a Python dictionary, where the device id is the key and the actual device configuration, another Python dictonary, is the value. The profiles are another dictionary, contained as the `profile` key in the individual device configuration:
 
 ```python
 sdrs = {
@@ -83,6 +83,10 @@ Optional key. This can be used to select a specific device if there is more than
 * `rtl_sdr` devices can pass a serial number
 * all devices running on soapy-based implementations need to pass a soapy device identifier format, e.g. `"serial=1234"`
 
+### `ppm`
+
+Optional key. Can be used to offset miscalibrated or uncompensated oscillators, so that the frequency spectrum appears as it is.
+
 ## Profile options
 
 ### `name`
@@ -114,3 +118,4 @@ Optional key. Sets the initial modulation to select when the website is loaded.
 ### `rf_gain`
 
 Optional key. Set the device gain to the specified value. The exact interpretation is up to the driver, e.g. for devices working with the SoapySDR layer, you can set the individual gains by using the following format: `"RFGR=3,IFGR=20"`.
+
