@@ -96,3 +96,11 @@ Mandatory key. Sets the middle frequency for the spectrum to be shown, in Hertz.
 ### `samp_rate`
 
 Mandatory key. Sets the sampling rate to request from the device, and with that, the bandwidth of the spectrum to be shown. The value must be supported by the device, so please make sure to select one of the available sample rates of your device. You can usually get a list of supported rates using the tools provided with the device, e.g. `SoapySDRUtil --probe`.
+
+### `start_freq`
+
+Mandatory key. Sets the initial frequency to tune when the website is loaded.
+
+### `start_mod`
+
+Optional key. Sets the initial modulation to select when the website is loaded.
