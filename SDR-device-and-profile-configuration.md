@@ -78,7 +78,7 @@ Mandatory key. This tells OpenWebRX what driver to use to access the device. You
 
 ### `device`
 
-Optional key. This can be used to select a specific device if there is more than one physical of a certain type connected. The format of this key varies depending on the type of device used.
+Optional key. This can be used to select a specific device if there is more than one physical device of a certain type connected. The format of this key varies depending on the type of device used.
 
 * `rtl_sdr` devices can pass a serial number
 * all devices running on soapy-based implementations need to pass a soapy device identifier format, e.g. `"serial=1234"`
