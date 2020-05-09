@@ -38,7 +38,7 @@ There's some basic configuration keys that will describe your receiver to users 
 
 # Setting up SDR devices and profiles
 
-TODO
+Please see [SDR device and profile configuration](https://github.com/jketterl/openwebrx/wiki/SDR-device-and-profile-configuration).
 
 # Setting up bookmarks
 
