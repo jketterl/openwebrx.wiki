@@ -16,7 +16,7 @@ Use the `rtl_sdr` or `rtl_sdr_soapy` type.
 
 Available since: 0.18.0
 
-### SDRPlay devices (RSP1, RSP2, RSPDuo)
+### SDRPlay devices (RSP1, RSP2, RSPDuo, RSPDx)
 
 Use the `sdrplay` type.
 
@@ -24,9 +24,9 @@ Uses the SoapySDR abstraction layer.
 
 Available since: 0.18.0
 
-The RSPDx is currently not supported, see: https://github.com/jketterl/openwebrx/issues/36
+State of dual-tuner support on the RSPduo is currently unknown.
 
-The RSPDuo is supported, however only one tuner can be used at a time. See: https://github.com/jketterl/openwebrx/issues/36
+The RSPDx requires the API driver version 3, along with the [SoapySDRPlay module from SDRPlay](https://github.com/SDRplay/SoapySDRPlay)
 
 ### Airspy devices (R2, Mini, HF+, Discovery)
 
