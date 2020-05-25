@@ -23,6 +23,7 @@ autoreconf -i
 make
 sudo make install
 cd ..
+sudo ldconfig
 ```
 
 Install js8py library from source:
