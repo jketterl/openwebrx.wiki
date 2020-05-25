@@ -18,6 +18,8 @@ Install csdr from source:
 ```
 git clone https://github.com/jketterl/csdr.git
 cd csdr
+autoreconf -i
+./configure
 make
 sudo make install
 cd ..
