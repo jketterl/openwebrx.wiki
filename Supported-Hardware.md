@@ -42,6 +42,8 @@ Available since: 0.18.0
 
 Use the `hackrf` type.
 
+From 2020-05-30 uses the SoapySDR abstraction layer. This change is in the develop branch right now and will make its way into the next release.
+
 Available since: 0.18.0
 
 ### LimeSDR devices
