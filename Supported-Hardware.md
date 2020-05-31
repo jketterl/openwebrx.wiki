@@ -42,7 +42,7 @@ Available since: 0.18.0
 
 Use the `hackrf` type.
 
-From 2020-05-30 uses the SoapySDR abstraction layer. This change is in the develop branch right now and will make its way into the next release.
+Starting with commit https://github.com/jketterl/openwebrx/commit/e90973bcd45b15c44b513de3f3d01d5a36fe9a14 (2020-05-30) uses the SoapySDR abstraction layer. This change is in the develop branch right now and will make its way into the next release.
 
 Available since: 0.18.0
 
