@@ -42,7 +42,7 @@ Available since: 0.18.0
 
 Use the `hackrf` type.
 
-Starting with commit [e90973bcd45b15c44b513de3f3d01d5a36fe9a14](https://github.com/jketterl/openwebrx/commit/e90973bcd45b15c44b513de3f3d01d5a36fe9a14) (2020-05-30) uses the SoapySDR abstraction layer. This change is in the develop branch right now and will make its way into the next release.
+Starting with 0.19.0 uses the SoapySDR abstraction layer. This change is in the develop branch right now and will make its way into the next release.
 
 Available since: 0.18.0
 
@@ -82,7 +82,7 @@ Available since: 0.18.0
 
 Use the `perseussdr` type.
 
-Available since: pending next release.
+Available since: 0.19.0
 
 ### Red Pitaya
 
@@ -90,7 +90,7 @@ Use the `red_pitaya` type.
 
 Uses the SoapySDR abstraction layer.
 
-Available since: pending next release.
+Available since: 0.19.0
 
 ### EttusResearch USRP
 
@@ -98,7 +98,7 @@ Use the `uhd` type.
 
 Uses the SoapySDR abstraction layer.
 
-Available since: pending next release. 
+Available since: 0.19.0
 
 TODO: link in documentation on how to add others
 
