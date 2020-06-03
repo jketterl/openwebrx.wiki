@@ -45,6 +45,8 @@ sudo apt-get install libsoapysdr0.6 libsoapysdr-dev soapysdr-tools
 sudo apt-get install soapysdr-module-all
 ```
 
+If installing on Ubuntu 20, you may need to replace "libsoapysdr0.6" with "libsoapysdr0.7".
+
 ... or compile it from source:
 
 ```
@@ -119,6 +121,11 @@ cmake ..
 make
 sudo make install
 cd ../..
+```
+You may need to install PortAudio before dsd:
+
+```
+sudo apt-get install portaudio19-dev
 ```
 
 # Install optional packages for Packet / APRS:
