@@ -2,20 +2,6 @@ Collectd is a nifty little tool; it collects various bits and pieces of informat
 
 ```
 pi@sdr10:~ $ cat /etc/collectd/collectd.conf.d/openwebrx.conf 
-LoadPlugin curl
-
-<Plugin curl>
-  <Page "openwebrx_stats">
-    URL "http://localhost:8073/status"
-    <Match>
-      Regex "users=([0-9]+)"
-      DSType "GaugeAverage"
-      type "users"
-      Instance "openwebrx_users"
-    </Match>
-  </Page>
-</Plugin>
-
 LoadPlugin curl_json
 
 <Plugin curl_json>
