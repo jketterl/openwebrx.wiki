@@ -113,7 +113,7 @@ cd ../..
 Install dsd from source:
 
 ```
-git clone https://github.com/f4exb/dsd
+git clone https://github.com/f4exb/dsd.git
 cd dsd
 mkdir build
 cd build
