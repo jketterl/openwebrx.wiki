@@ -13,10 +13,13 @@ LoadPlugin curl_json
     <Key "aprs/decodes/*/*/count">
       Type "counter"
     </Key>
-     <Key "wsjt/queue/*/count">
+    <Key "js8call/decodes/*/*/count">
       Type "counter"
     </Key>
-    <Key "wsjt/queue/length">
+    <Key "decoding/queue/*/count">
+      Type "counter"
+    </Key>
+    <Key "decoding/queue/length">
       Type "gauge"
     </Key>
     <Key "pskreporter/*/count">
