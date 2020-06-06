@@ -208,7 +208,7 @@ This option controls the direct sampling mode available on RTL-SDR Blog v3 devic
 
 ### `tuner_freq`
 
-Available on `hackrf`, `perseussdr`
+Available on `perseussdr`
 
 ### `rf_notch` and `dab_notch`
 
@@ -227,14 +227,6 @@ Available on `airspy`
 Used to tell the driver to pack two 12-bit samples into 3 bytes to save USB bandwidth.
 
 Boolean option. Set to `True` or `False` (first letter uppercase is mandatory).
-
-### `lna_gain`
-
-Available on `hackrf`
-
-### `rf_amp`
-
-Available on `hackrf`
 
 ### `attenuator`
 
