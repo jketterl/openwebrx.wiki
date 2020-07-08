@@ -166,7 +166,7 @@ Please follow the installation instructions provided on the [WSJT-X homepage](ht
 This seems to be kind of a moving target, so the following is provided rather as a known-good procedure. If you notice it has been updated, please let me know.
 
 ```
-sudo apt-get install asciidoc automake libtool texinfo gfortran libhamlib-dev qtbase5-dev qtmultimedia5-dev qttools5-dev asciidoctor libqt5serialport5-dev qttools5-dev-tools libudev-dev
+sudo apt-get install asciidoc automake libtool texinfo gfortran libhamlib-dev qtbase5-dev qtmultimedia5-dev qttools5-dev asciidoctor libqt5serialport5-dev qttools5-dev-tools libudev-dev xsltproc
 wget http://physics.princeton.edu/pulsar/k1jt/wsjtx-2.1.2.tgz
 tar xvfz wsjtx-2.1.2.tgz
 cd wsjtx-2.1.2
