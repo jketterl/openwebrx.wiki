@@ -195,7 +195,7 @@ Some device types support hardware specific options. You may need to check the d
 
 ### `bias_tee`
 
-Available on `rtl_sdr`, `rtl_sdr_soapy`, `sdrplay`, `airspy`
+Available on `rtl_sdr`, `rtl_sdr_soapy`, `sdrplay`, `airspy`, `hackrf`
 
 Can be used to turn the Bias-Tee power supply on the device on. 
 
