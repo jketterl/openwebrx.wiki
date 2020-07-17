@@ -1,5 +1,6 @@
 This is a sample configuration for the basic usage with an Airspy R2 or Mini.
 
+For the Airspy R2:
 ```
 sdrs = {
     "airspy": {
@@ -26,7 +27,35 @@ sdrs = {
         },
     },
 },
+
+
 ```
+For the Airspy Mini (at 3 MSPS)
+sdrs = {
+    "airspy": {
+        "name": "Airspy Mini",
+        "type": "airspy",
+        "ppm": 0,
+        "profiles": {
+            "70cm": {
+                "name": "70cm",
+                "center_freq": 438800000,
+                "rf_gain": 30,
+                "samp_rate": 3000000,
+                "start_freq": 439275000,
+                "start_mod": "nfm",
+            },
+            "2m": {
+                "name": "2m",
+                "center_freq": 145000000,
+                "rf_gain": 30,
+                "samp_rate": 3000000,
+                "start_freq": 145725000,
+                "start_mod": "nfm",
+            },
+        },
+    },
+},
 
 If you are using a SpyVerter, here's a sample configuration including the setup for the Bias-Tee and LFO Offset and some shortwave bands.
 
