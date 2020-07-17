@@ -93,6 +93,12 @@ Optional key. This can be used to force the TCP port used to serve IQ data. This
 
 See also: [`rtltcp_compat`](https://github.com/jketterl/openwebrx/wiki/SDR-device-and-profile-configuration#rtltcp_compat)
 
+### `always-on`
+
+Optional key. Can be used to force continuous operation of the SDR device. Useful if the device startup is unreliable or unreproducible.
+
+Boolean option. Set to `True` or `False` (first letter uppercase is mandatory).
+
 ### `rtltcp_compat`
 
 Optional key. Used to tell the connector to detect incoming connections as `rtl_tcp` style connections and to downsample to 8bit samples, if necessary.
@@ -152,12 +158,6 @@ The basic formula is: `center_freq` + `lfo_offset` = actual frequency on the sdr
 Can take negative values.
 
 If this value is set up correctly, all other frequencies in the configuration as well as the displayed frequency in the website are the actual frequencies received.
-
-### `always-on`
-
-Optional key. Can be used to force continuous operation of the SDR device. Useful if the device startup is unreliable or unreproducible.
-
-Boolean option. Set to `True` or `False` (first letter uppercase is mandatory).
 
 ### `waterfall_min_level` and `waterfall_max_level`
 
