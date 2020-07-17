@@ -31,6 +31,7 @@ sdrs = {
 
 ```
 For the Airspy Mini (at 3 MSPS)
+```
 sdrs = {
     "airspy": {
         "name": "Airspy Mini",
