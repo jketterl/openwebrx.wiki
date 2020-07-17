@@ -58,6 +58,7 @@ sdrs = {
     },
 },
 
+```
 If you are using a SpyVerter, here's a sample configuration including the setup for the Bias-Tee and LFO Offset and some shortwave bands.
 
 ```
