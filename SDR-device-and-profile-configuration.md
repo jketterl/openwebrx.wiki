@@ -99,6 +99,14 @@ Optional key. Can be used to force continuous operation of the SDR device. Usefu
 
 Boolean option. Set to `True` or `False` (first letter uppercase is mandatory).
 
+### `profiles`
+
+Mandatory key. A dictionary containing one or more profile configurations. See example at the top.
+
+## Device-level Connector source configuration keys
+
+The following keys are available for sources using one of the connectors from the [owrx_connector package](https://github.com/jketterl/owrx_connector).
+
 ### `rtltcp_compat`
 
 Optional key. Used to tell the connector to detect incoming connections as `rtl_tcp` style connections and to downsample to 8bit samples, if necessary.
@@ -106,10 +114,6 @@ Optional key. Used to tell the connector to detect incoming connections as `rtl_
 See also: [`port`](https://github.com/jketterl/openwebrx/wiki/SDR-device-and-profile-configuration#port)
 
 Boolean option. Set to `True` or `False` (first letter uppercase is mandatory).
-
-### `profiles`
-
-Mandatory key. A dictionary containing one or more profile configurations. See example at the top.
 
 ## Profile options
 
@@ -173,7 +177,7 @@ Optional key. Can be used to set the squelch level of the demodulator on initial
 
 Optional key. Used to set up a schedule for [background decoding](https://github.com/jketterl/openwebrx/wiki/Background-decoding).
 
-## Connector source configuration keys
+## Universal Connector source configuration keys
 
 The following keys are available for sources using one of the connectors from the [owrx_connector package](https://github.com/jketterl/owrx_connector).
 
