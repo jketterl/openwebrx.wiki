@@ -87,6 +87,20 @@ Optional key. This can be used to select a specific device if there is more than
 
 Optional key. Can be used to offset miscalibrated or uncompensated oscillators, so that the frequency spectrum appears as it is.
 
+### `port`
+
+Optional key. This can be used to force the TCP port used to serve IQ data. This is helpful if you intend to use other, third-party software on the same SDR.
+
+See also: [`rtltcp_compat`](https://github.com/jketterl/openwebrx/wiki/SDR-device-and-profile-configuration#rtltcp_compat)
+
+### `rtltcp_compat`
+
+Optional key. Used to tell the connector to detect incoming connections as `rtl_tcp` style connections and to downsample to 8bit samples, if necessary.
+
+See also: [`port`](https://github.com/jketterl/openwebrx/wiki/SDR-device-and-profile-configuration#port)
+
+Boolean option. Set to `True` or `False` (first letter uppercase is mandatory).
+
 ### `profiles`
 
 Mandatory key. A dictionary containing one or more profile configurations. See example at the top.
@@ -139,12 +153,6 @@ Can take negative values.
 
 If this value is set up correctly, all other frequencies in the configuration as well as the displayed frequency in the website are the actual frequencies received.
 
-### `port`
-
-Optional key. This can be used to force the TCP port used to serve IQ data. This is helpful if you intend to use other, third-party software on the same SDR.
-
-See also: [`rtltcp_compat`](https://github.com/jketterl/openwebrx/wiki/SDR-device-and-profile-configuration#rtltcp_compat)
-
 ### `always-on`
 
 Optional key. Can be used to force continuous operation of the SDR device. Useful if the device startup is unreliable or unreproducible.
@@ -172,14 +180,6 @@ The following keys are available for sources using one of the connectors from th
 ### `iqswap`
 
 Optional key. Can be used to swap I and Q samples, which results in a reversal of the frequency spectrum. Useful in combination with mirroring mixers / oscillators.
-
-Boolean option. Set to `True` or `False` (first letter uppercase is mandatory).
-
-### `rtltcp_compat`
-
-Optional key. Used to tell the connector to detect incoming connections as `rtl_tcp` style connections and to downsample to 8bit samples, if necessary.
-
-See also: [`port`](https://github.com/jketterl/openwebrx/wiki/SDR-device-and-profile-configuration#port)
 
 Boolean option. Set to `True` or `False` (first letter uppercase is mandatory).
 
