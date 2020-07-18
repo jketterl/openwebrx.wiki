@@ -254,4 +254,4 @@ Available on `perseussdr`
 
 ## `soapy_remote` type
 
-The `soapy_remote` type can be used to connect to SDR devices connect to remote hosts running the `SoapySDRServer` from the [SoapyRemote package](https://github.com/pothosware/SoapyRemote/wiki). It is configured using the `remote` and `remote_driver` options, where `remote` should be the hostname or IP address of the machine runnine SoapyRemote, and `remote_driver` is the driver to be used for the remotely connected SDR. All other options should work pretty much as expected.
+The `soapy_remote` type can be used to connect to SDR devices connect to remote hosts running the `SoapySDRServer` from the [SoapyRemote package](https://github.com/pothosware/SoapyRemote/wiki). It is configured using the `remote` and `remote_driver` options on the device level, where `remote` should be the hostname or IP address of the machine runnine SoapyRemote, and `remote_driver` is the driver to be used for the remotely connected SDR. All other options should work pretty much as expected.
