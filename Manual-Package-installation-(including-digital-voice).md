@@ -128,6 +128,21 @@ You may need to install PortAudio before dsd:
 sudo apt-get install portaudio19-dev
 ```
 
+Install codec2 from source:
+
+```
+git clone https://github.com/drowe67/codec2.git
+cd codec2
+mkdir build
+cd build
+cmake ..
+make
+make install
+# manually install freedv_rx since it's not part of the default install package
+install -m 0755 src/freedv_rx /usr/local/bin
+cd ../..
+```
+
 # Install optional packages for Packet / APRS:
 
 ```
