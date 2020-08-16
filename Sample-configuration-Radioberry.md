@@ -1,5 +1,7 @@
 Hereby a sample configuration for the Radioberry. 
 
+
+```
    "radioberry": {
         "name": "Radioberry",
         "type": "radioberry",
@@ -25,6 +27,8 @@ Hereby a sample configuration for the Radioberry.
             },
         },
     },
+
+```
 
 The radioberry supports currently only 48K sampling rate, using a SOAPY implementation.
 
