@@ -78,6 +78,7 @@ sdrs = {
     "airspy": {
         # ... other sdr options ...
         # ... removed for clarity ...
+        # copy from here ...
         "scheduler": {
             "type": "daylight",
             "schedule": {
@@ -86,6 +87,7 @@ sdrs = {
                 "greyline": "40m",
             },
         },
+        # ... to here.
     },
 }
 ```
