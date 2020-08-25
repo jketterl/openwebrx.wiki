@@ -40,7 +40,7 @@ Start and end times must be 4-digits each separated by `-` (hhmm-hhmm). You can 
 sdrs = {
     "airspy": {
         "name": "Airspy HF+",
-        "type": "airspyhf_connector",
+        "type": "airspyhf",
         # ... other sdr options ...
         # ... removed for clarity ...
         "profiles": {
