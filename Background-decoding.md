@@ -42,15 +42,16 @@ sdrs = {
         "name": "Airspy HF+",
         "type": "airspyhf_connector",
         # ... other sdr options ...
+        # ... removed for clarity ...
         "profiles": {
             "20m": {
-                 # ... removed for clarity ...
+                # ... removed for clarity ...
              },
              "40m": {
-                 # ... removed for clarity ...
+                # ... removed for clarity ...
              },
              "80m": {
-                 # ... removed for clarity ...
+                # ... removed for clarity ...
              },
         },
         "scheduler": {
@@ -71,14 +72,20 @@ sdrs = {
 The "daylight" scheduler will calculate sunrise / sunset times and schedule your device for day / night operation respectively. You can optionally configure a "greyline" profile for the transition period (+/- 1 hour from sunset / sunrise).
 
 ```
-"scheduler": {
-    "type": "daylight",
-    "schedule": {
-        "night": "80m",
-        "day": "20m",
-        "greyline": "40m",
+sdrs = {
+    "airspy": {
+        # ... other sdr options ...
+        # ... removed for clarity ...
+        "scheduler": {
+            "type": "daylight",
+            "schedule": {
+                "night": "80m",
+                "day": "20m",
+                "greyline": "40m",
+            },
+        },
     },
-},
+}
 ```
   
 **Please Note**: with the introduction of the daylight scheduler (January 2020), the config format has changed to allow for different scheduler types. The old config format is still supported for backwards compatibility, but at the same time deprecated. Please use the new format.
