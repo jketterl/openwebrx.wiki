@@ -41,11 +41,17 @@ sdrs = {
     "airspy": {
         "name": "Airspy HF+",
         "type": "airspyhf_connector",
-        ... other sdr options ...
+        # ... other sdr options ...
         "profiles": {
-            "20m": { ... removed for clarity ... },
-            "40m": { ... removed for clarity ... },
-            "80m": { ... removed for clarity ... },
+            "20m": {
+                 # ... removed for clarity ...
+             },
+             "40m": {
+                 # ... removed for clarity ...
+             },
+             "80m": {
+                 # ... removed for clarity ...
+             },
         },
         "scheduler": {
             "type": "static",
