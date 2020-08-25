@@ -14,7 +14,7 @@ The background decoders and schedulers are designed not to interfere with user i
 
 `config_webrx.py` holds background service settings (these are the default settings):
 
-```
+```python
 services_enabled = False
 services_decoders = ["ft8", "ft4", "wspr", "packet"]
 ```
@@ -36,7 +36,7 @@ The example below illustrate tuning the
   
 Start and end times must be 4-digits each separated by `-` (hhmm-hhmm). You can not set days, weekdays, or seconds. Any schedule may be set including SDR idle times - shut down unless a user is connected. Or, one profile may be scheduled all day long `0000-0000`.  
 
-```
+```python
 sdrs = {
     "airspy": {
         "name": "Airspy HF+",
@@ -71,7 +71,7 @@ sdrs = {
  
 The "daylight" scheduler will calculate sunrise / sunset times and schedule your device for day / night operation respectively. You can optionally configure a "greyline" profile for the transition period (+/- 1 hour from sunset / sunrise).
 
-```
+```python
 sdrs = {
     "airspy": {
         # ... other sdr options ...
@@ -98,7 +98,7 @@ Once your receiver is decoding any digital signals, you may as well share your s
 
 You can automatically upload your spots to [pskreporter](https://pskreporter.info/). Before you enable it, make sure you have set the `receiver_gps` to the correct latitude and longitude of the receiver's location. It is included in all the spots and will lead to irritating displays if it is not set up correctly.
 
-```
+```python
 pskreporter_enabled = False
 pskreporter_callsign = "N0CALL"
 ```
@@ -112,7 +112,7 @@ Please note that only decodes of the following modes are currently being sent to
 
 If your receiver is decoding any APRS signals, you can share them on the [APRS-IS](https://aprs.fi/) network. This is the default configuration:
 
-```
+```python
 aprs_callsign = "N0CALL"
 aprs_igate_enabled = False
 aprs_igate_server = "euro.aprs2.net"
