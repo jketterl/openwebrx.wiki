@@ -54,6 +54,7 @@ sdrs = {
                 # ... removed for clarity ...
              },
         },
+        # copy from here ...
         "scheduler": {
             "type": "static",
             "schedule": {
@@ -63,6 +64,7 @@ sdrs = {
                 "1500-2100": "40m",
             },
         },
+        # ... to here.
     },
 }
 ```
