@@ -137,9 +137,9 @@ mkdir build
 cd build
 cmake ..
 make
-make install
+sudo make install
 # manually install freedv_rx since it's not part of the default install package
-install -m 0755 src/freedv_rx /usr/local/bin
+sudo install -m 0755 src/freedv_rx /usr/local/bin
 cd ../..
 ```
 
