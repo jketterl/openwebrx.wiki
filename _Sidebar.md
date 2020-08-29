@@ -2,7 +2,7 @@
 * [Setup](https://github.com/jketterl/openwebrx/wiki/Setup-Guide)
 	* [RHEL](https://github.com/jketterl/openwebrx/wiki/Quirks-of-RHEL-based-distributions)
 	* [Docker](https://github.com/jketterl/openwebrx/wiki/Getting-Started-using-Docker)
-	* [Manual Package installation (including digital voice)](https://github.com/jketterl/openwebrx/wiki/Manual-Package-installation-(including-digital-voice))
+	* [Manual installation ](https://github.com/jketterl/openwebrx/wiki/Manual-Package-installation-(including-digital-voice))
 
 * [Configuration](https://github.com/jketterl/openwebrx/wiki/Configuration-guide)
 	* [Bookmarks](https://github.com/jketterl/openwebrx/wiki/How-the-bookmarks-work)
