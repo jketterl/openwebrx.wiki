@@ -13,6 +13,7 @@ Setup
 ---
 
 Configuration
+
 * [Configuration](https://github.com/jketterl/openwebrx/wiki/Configuration-guide)
 * [Bookmarks](https://github.com/jketterl/openwebrx/wiki/How-the-bookmarks-work)
 * [Background decoding](https://github.com/jketterl/openwebrx/wiki/Background-decoding)
