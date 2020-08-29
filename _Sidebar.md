@@ -4,7 +4,7 @@
 * [Configuration]
 	* [Configuration Guide](https://github.com/jketterl/openwebrx/wiki/Configuration-guide)
 	* [Bookmarks](https://github.com/jketterl/openwebrx/wiki/How-the-bookmarks-work)
-	* [SDR config]
+	* [SDR device and profile configuration](https://github.com/jketterl/openwebrx/wiki/SDR-device-and-profile-configuration)
 * [Supported Hardware](https://github.com/jketterl/openwebrx/wiki/Supported-Hardware)
 	* [Sample Configuration for Airspy HF and Discovery](https://github.com/jketterl/openwebrx/wiki/Sample-Configuration-for-Airspy-HF--and-Discovery)
 	* [Sample Configuration for Airspy R2 Mini](https://github.com/jketterl/openwebrx/wiki/Sample-Configuration-for-Airspy-R2---Mini)
