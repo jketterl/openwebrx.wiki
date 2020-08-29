@@ -1,4 +1,5 @@
- "hackrf": {
+``` 
+"hackrf": {
         "name": "Hack RF",
         "type": "hackrf",
         "ppm": 0,
@@ -118,3 +119,4 @@
         },
     },
 }
+```
