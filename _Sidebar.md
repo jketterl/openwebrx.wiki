@@ -1,6 +1,6 @@
 [Home](https://github.com/jketterl/openwebrx/wiki)
 ---
-Setup
+[Setup]
 
 * [Setup Guide](https://github.com/jketterl/openwebrx/wiki/Setup-Guide)
 
