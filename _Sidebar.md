@@ -1,5 +1,5 @@
 * [Home](https://github.com/jketterl/openwebrx/wiki)
-* [Setup](https://github.com/jketterl/openwebrx/wiki/Setup-Guide)
+* [Setup Guide](https://github.com/jketterl/openwebrx/wiki/Setup-Guide)
 	* [RHEL](https://github.com/jketterl/openwebrx/wiki/Quirks-of-RHEL-based-distributions)
 	* [Docker](https://github.com/jketterl/openwebrx/wiki/Getting-Started-using-Docker)
 	* [Manual installation ](https://github.com/jketterl/openwebrx/wiki/Manual-Package-installation-(including-digital-voice))
