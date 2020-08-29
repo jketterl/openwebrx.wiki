@@ -3,6 +3,7 @@
 	* [Docker](https://github.com/jketterl/openwebrx/wiki/Getting-Started-using-Docker)
 * [Configuration]
 	* [Configuration Guide](https://github.com/jketterl/openwebrx/wiki/Configuration-guide)
+	* [Bookmarks](https://github.com/jketterl/openwebrx/wiki/How-the-bookmarks-work)
 	* [SDR config]
 * [Supported Hardware](https://github.com/jketterl/openwebrx/wiki/Supported-Hardware)
 	* [Sample Configuration for Airspy HF and Discovery](https://github.com/jketterl/openwebrx/wiki/Sample-Configuration-for-Airspy-HF--and-Discovery)
@@ -12,4 +13,3 @@
 	* [Sample Configuration for RTL SDR](https://github.com/jketterl/openwebrx/wiki/Sample-Configuration-for-RTL-SDR)
 	* [Sample configuration Radioberry](https://github.com/jketterl/openwebrx/wiki/Sample-configuration-Radioberry)
 * [Usage]
-	* [Bookmarks](https://github.com/jketterl/openwebrx/wiki/How-the-bookmarks-work)
