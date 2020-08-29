@@ -1,8 +1,7 @@
 * [Setup](https://github.com/jketterl/openwebrx/wiki/Setup-Guide)
 	* [RHEL](https://github.com/jketterl/openwebrx/wiki/Quirks-of-RHEL-based-distributions)
 	* [Docker](https://github.com/jketterl/openwebrx/wiki/Getting-Started-using-Docker)
-* [Configuration]
-	* [Configuration Guide](https://github.com/jketterl/openwebrx/wiki/Configuration-guide)
+* [Configuration](https://github.com/jketterl/openwebrx/wiki/Configuration-guide)
 	* [Bookmarks](https://github.com/jketterl/openwebrx/wiki/How-the-bookmarks-work)
 	* [SDR device and profile configuration](https://github.com/jketterl/openwebrx/wiki/SDR-device-and-profile-configuration)
 * [Supported Hardware](https://github.com/jketterl/openwebrx/wiki/Supported-Hardware)
