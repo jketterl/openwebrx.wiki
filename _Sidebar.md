@@ -1,5 +1,6 @@
 * [Home](https://github.com/jketterl/openwebrx/wiki)
 * [Setup]
+---
         * [Setup Guide](https://github.com/jketterl/openwebrx/wiki/Setup-Guide)
 	* [RHEL](https://github.com/jketterl/openwebrx/wiki/Quirks-of-RHEL-based-distributions)
 	* [Docker](https://github.com/jketterl/openwebrx/wiki/Getting-Started-using-Docker)
