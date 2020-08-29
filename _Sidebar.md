@@ -1,5 +1,3 @@
-Home
-
 [Home](https://github.com/jketterl/openwebrx/wiki)
 ---
 Setup
