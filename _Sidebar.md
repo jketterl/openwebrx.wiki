@@ -13,4 +13,4 @@
 	* [Sample Configuration for RTL SDR](https://github.com/jketterl/openwebrx/wiki/Sample-Configuration-for-RTL-SDR)
 	* [Sample configuration Radioberry](https://github.com/jketterl/openwebrx/wiki/Sample-configuration-Radioberry)
 * [Usage]
-* [Troubleshooting FAQ]()
+* [Troubleshooting FAQ](https://github.com/jketterl/openwebrx/wiki/Troubleshooting---FAQ)
