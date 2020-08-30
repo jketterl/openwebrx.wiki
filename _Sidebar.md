@@ -1,6 +1,6 @@
 [Home](https://github.com/jketterl/openwebrx/wiki)
 ---
-Setup
+## Setup
 
 * [Setup Guide](https://github.com/jketterl/openwebrx/wiki/Setup-Guide)
 * [RHEL](https://github.com/jketterl/openwebrx/wiki/Quirks-of-RHEL-based-distributions)
@@ -9,7 +9,7 @@ Setup
 
 ---
 
-Configuration
+## Configuration
 
 * [Configuration](https://github.com/jketterl/openwebrx/wiki/Configuration-guide)
 * [Bookmarks](https://github.com/jketterl/openwebrx/wiki/How-the-bookmarks-work)
@@ -18,7 +18,7 @@ Configuration
 * [SDR device and profile configuration](https://github.com/jketterl/openwebrx/wiki/SDR-device-and-profile-configuration)
 ---
 
-Supported Hardware
+## Supported Hardware
 
 [Supported Hardware](https://github.com/jketterl/openwebrx/wiki/Supported-Hardware)
 
@@ -29,9 +29,11 @@ Sample Configuration
 * [Perseus HF receiver](https://github.com/jketterl/openwebrx/wiki/Sample-configuration-for-Perseus-HF-receiver)
 * [RTL SDR](https://github.com/jketterl/openwebrx/wiki/Sample-Configuration-for-RTL-SDR)
 * [Radioberry](https://github.com/jketterl/openwebrx/wiki/Sample-configuration-Radioberry)
+---
 
-Usage
+## Usage
 * [Usage]
 
-Troubleshooting FAQ
+---
+## Troubleshooting FAQ
 * [Troubleshooting FAQ](https://github.com/jketterl/openwebrx/wiki/Troubleshooting---FAQ)
