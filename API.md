@@ -18,3 +18,4 @@ your-url/ip:8073/metrics
 "80m": {"FT4": {"count": 4}, "FT8": {"count": 320}}, 
 "20m": {"FT8": {"count": 385}, "FT4": {"count": 21}}}}}
 ```
+
