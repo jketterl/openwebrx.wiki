@@ -18,8 +18,9 @@
 
 
 ## Supported Hardware
-[SDR device and profile configuration](https://github.com/jketterl/openwebrx/wiki/SDR-device-and-profile-configuration)
 [Supported Hardware](https://github.com/jketterl/openwebrx/wiki/Supported-Hardware)
+[SDR device and profile configuration](https://github.com/jketterl/openwebrx/wiki/SDR-device-and-profile-configuration)
+
 
 
 Sample Configuration
