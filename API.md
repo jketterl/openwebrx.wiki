@@ -1,6 +1,6 @@
 # API
 
-:8073/metrics
+your-url/ip:8073/metrics
 
 
 ```{"openwebrx": 
