@@ -33,7 +33,16 @@ http://your-url/ip:8073/features
 [{"name": "2m komplett", "center_freq": 145000000, "sample_rate": 2400000}, 
 ...
 }]
-{"name": "Hack RF", "type": "HackrfSource", "profiles": [{"name": "10m", "center_freq": 28800000, "sample_rate": 384000}, {"name": "12m", "center_freq": 24950000, "sample_rate": 384000}, {"name": "15m", "center_freq": 21250000, "sample_rate": 384000}, {"name": "17m", "center_freq": 18090000, "sample_rate": 384000}, {"name": "20m", "center_freq": 14150000, "sample_rate": 384000}, {"name": "30m", "center_freq": 10125000, "sample_rate": 192000}, {"name": "40m", "center_freq": 7100000, "sample_rate": 256000}, {"name": "60m", "center_freq": 5350000, "sample_rate": 256000}, {"name": "80m", "center_freq": 3650000, "sample_rate": 384000}, {"name": "160m", "center_freq": 1900000, "sample_rate": 384000}]}]}
+{"name": "Hack RF", "type": "HackrfSource", "profiles": [{"name": "10m", "center_freq": 28800000, "sample_rate": 384000}, 
+{"name": "12m", "center_freq": 24950000, "sample_rate": 384000}, 
+{"name": "15m", "center_freq": 21250000, "sample_rate": 384000}, 
+{"name": "17m", "center_freq": 18090000, "sample_rate": 384000}, 
+{"name": "20m", "center_freq": 14150000, "sample_rate": 384000}, 
+{"name": "30m", "center_freq": 10125000, "sample_rate": 192000}, 
+{"name": "40m", "center_freq": 7100000, "sample_rate": 256000}, 
+{"name": "60m", "center_freq": 5350000, "sample_rate": 256000}, 
+{"name": "80m", "center_freq": 3650000, "sample_rate": 384000}, 
+{"name": "160m", "center_freq": 1900000, "sample_rate": 384000}]}]}
 ```
 
 http://your-url/ip:8073/status.json
