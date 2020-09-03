@@ -1,3 +1,12 @@
+You could use Openwebrx:
+
+Listening:
+* AM
+* FM
+* LSB
+* USB
+
+
 ### Usage tips
 
 You can zoom the waterfall display by the mouse wheel. You can also drag the waterfall to pan across it.
