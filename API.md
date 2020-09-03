@@ -1,6 +1,7 @@
-# API
+Here are the API endpoints and the output:
 
-http://your-url/ip:8073/metrics
+
+## http://your-url/ip:8073/metrics
 
 
 ```{"openwebrx": 
@@ -18,11 +19,10 @@ http://your-url/ip:8073/metrics
 "80m": {"FT4": {"count": 4}, "FT8": {"count": 320}}, 
 "20m": {"FT8": {"count": 385}, "FT4": {"count": 21}}}}}
 ```
-An overview over all features and their availability could be find at:
-http://your-url/ip:8073/features
 
 
-http://your-url/ip:8073/status.json
+
+## http://your-url/ip:8073/status.json
 
 ```
 {"receiver": 
@@ -47,3 +47,5 @@ http://your-url/ip:8073/status.json
 {"name": "160m", "center_freq": 1900000, "sample_rate": 384000}]}]}
 ```
 
+An overview over all features and their availability could be find at:
+http://your-url/ip:8073/features
