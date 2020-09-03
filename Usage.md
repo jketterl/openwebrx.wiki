@@ -1,20 +1,22 @@
 You could use Openwebrx:
 
-Listening:
+### Listening:
 * AM
 * FM
 * LSB
 * USB
 
-APRS:<br>
+### APRS:
 You could see the received APRS signals in the area of your receiver. If you select a band where APRS activity is, it will show all heared stations on that band on the your-url/api:8073/map.
 
-DMR:
+### DMR:
 Decoding and playing voice form DMR.
 * DMR
 * DStar
 * NXDN
 * YSF
+
+### WSJT-X:
 
 ### Usage tips
 
