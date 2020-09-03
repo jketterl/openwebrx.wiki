@@ -9,6 +9,13 @@ Listening:
 APRS:<br>
 You could see the received APRS signals in the area of your receiver. If you select a band where APRS activity is, it will show all heared stations on that band on the your-url/api:8073/map.
 
+DMR:
+Decoding and playing voice form DMR.
+* DMR
+* DStar
+* NXDN
+* YSF
+
 ### Usage tips
 
 You can zoom the waterfall display by the mouse wheel. You can also drag the waterfall to pan across it.
