@@ -6,6 +6,8 @@ Listening:
 * LSB
 * USB
 
+APRS:
+You could see the received APRS signals in the area of your receiver. If you select a band where APRS activity is, it will show all heared stations on that band on the your-url/api:8073/map.
 
 ### Usage tips
 
