@@ -3,7 +3,7 @@
 :8073/metrics
 
 
-{"openwebrx": 
+```{"openwebrx": 
 {"users": 2}, 
 "aprs": 
 {"decodes": {"unknown": {"aprs": {"count": 0}}, 
@@ -17,3 +17,4 @@
 "2m": {"FT4": {"count": 16}, "FT8": {"count": 46}}, 
 "80m": {"FT4": {"count": 4}, "FT8": {"count": 320}}, 
 "20m": {"FT8": {"count": 385}, "FT4": {"count": 21}}}}}
+```
