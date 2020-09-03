@@ -6,8 +6,12 @@ You could use Openwebrx:
 * LSB
 * USB
 
-### APRS:
+### APRS/DATA:
 You could see the received APRS signals in the area of your receiver. If you select a band where APRS activity is, it will show all heared stations on that band on the your-url/api:8073/map.
+
+You could also decode:
+* PACKET
+* POCSAG
 
 ### DMR:
 Decoding and playing voice form DMR.
@@ -17,6 +21,14 @@ Decoding and playing voice form DMR.
 * YSF
 
 ### WSJT-X:
+* FT8
+* FT4 
+* WSPR
+* PSK31, 63
+* JT65
+* JT9
+* JS8Call
+
 
 ### Usage tips
 
