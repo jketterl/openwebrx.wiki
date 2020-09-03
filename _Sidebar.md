@@ -15,12 +15,12 @@
 * [Bookmarks](https://github.com/jketterl/openwebrx/wiki/How-the-bookmarks-work)
 * [Background decoding](https://github.com/jketterl/openwebrx/wiki/Background-decoding)
 * [How to get openwebrx stats into collectd](https://github.com/jketterl/openwebrx/wiki/How-to-get-openwebrx-stats-into-collectd)
-* [SDR device and profile configuration](https://github.com/jketterl/openwebrx/wiki/SDR-device-and-profile-configuration)
 
 
 ## Supported Hardware
 
 [Supported Hardware](https://github.com/jketterl/openwebrx/wiki/Supported-Hardware)
+* [SDR device and profile configuration](https://github.com/jketterl/openwebrx/wiki/SDR-device-and-profile-configuration)
 
 Sample Configuration
 * [Airspy HF and Discovery](https://github.com/jketterl/openwebrx/wiki/Sample-Configuration-for-Airspy-HF--and-Discovery)
