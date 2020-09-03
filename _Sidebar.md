@@ -34,8 +34,8 @@ Sample Configuration
 
 
 ## Usage
-* [Usage]
-
+* [Usage](https://github.com/jketterl/openwebrx/wiki/Usage)
+* [API](https://github.com/jketterl/openwebrx/wiki/API)
 
 ## Troubleshooting FAQ
 * [Troubleshooting FAQ](https://github.com/jketterl/openwebrx/wiki/Troubleshooting---FAQ)
