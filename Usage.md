@@ -21,6 +21,7 @@ Decoding and playing voice form DMR.
 * YSF
 
 ### WSJT-X:
+Depending on your configuration file and the activated decoding features, you could decode following signals. While you choose on of that modes, there open 2 new boxes in the ui. On that is showing a zoom in the waterfall for with the right bandwidth of the mode. And a second where you can see the decoded messages. If a signal is decoded and containing a locator, that will be marked in the map part of openwebrx as a grid. 
 * FT8
 * FT4 
 * WSPR
