@@ -47,6 +47,8 @@ Here are the API endpoints and the output:
 {"name": "160m", "center_freq": 1900000, "sample_rate": 384000}]}]}
 ```
 
+## http://your-url/ip:8073/api/features
+
 An overview over all features and their availability could be find at:
 
 http://your-url/ip:8073/features<br>
