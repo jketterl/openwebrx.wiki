@@ -49,7 +49,7 @@ Here are the API endpoints and the output:
 
 ## http://your-url/ip:8073/api/features
 
-An overview over all features and their availability could be find at:
+An overview over all features and their availability could be find at, it also include the necessary software components for that:
 
 http://your-url/ip:8073/features<br>
 http://your-url/ip:8073/api/features
