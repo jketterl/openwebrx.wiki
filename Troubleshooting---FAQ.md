@@ -39,4 +39,4 @@ Supported gain values (14): -1.0 1.5 4.0 6.5 9.0 11.5 14.0 16.5 19.0 21.5 24.0 2
 
 # My error is not listed / I tried the suggestions and they didn't work
 
-Feel free to open an issue with a description of the problem you are having [right here](https://github.com/jketterl/openwebrx/issues/new).
+Feel free to open an issue with a description of the problem you are having [right here](https://github.com/jketterl/openwebrx/issues/new/choose).
