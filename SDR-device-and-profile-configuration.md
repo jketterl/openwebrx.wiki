@@ -99,6 +99,12 @@ Optional key. Can be used to force continuous operation of the SDR device. Usefu
 
 Boolean option. Set to `True` or `False` (first letter uppercase is mandatory).
 
+### `services`
+
+Optional key. Can be used to exclude a device from background decoding services. Defaults to `True`, so must be set to `False` to disable decoding on a give device.
+
+Boolean option. Set to `True` or `False` (first letter uppercase is mandatory).
+
 ### `profiles`
 
 Mandatory key. A dictionary containing one or more profile configurations. See example at the top.
