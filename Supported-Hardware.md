@@ -10,6 +10,8 @@ The amount of computing power needed will be determined by various factors: amou
 
 In most cases, you'll want to make your receiver available to the public, or at least to a certain audience. You will need about 200kbps of bandwidth per active user on your receiver, or about double that if you intend to remove compression.## SDR devices
 
+## SDR devices
+
 ### RTL-SDR USB Sticks
 
 Use the `rtl_sdr` or `rtl_sdr_soapy` type.
@@ -104,7 +106,7 @@ Available since: 0.19.0
 
 TODO: link in documentation on how to add others
 
-## SDR device matrix (WIP)
+## SDR device availability
 
 | Device             | `type` string   | uses SoapySDR | since version | RPi images         | Packages           | Docker images      |
 | ------------------ | --------------- | ------------- | ------------- | ------------------ | ------------------ | ------------------ |
