@@ -6,7 +6,9 @@ Pretty much any recent machine that runs Linux should do. Many SBCs (Single Boar
 
 The amount of computing power needed will be determined by various factors: amount of users, bandwidth to be displayed, which modes will typically be used and if background decoding will be enabled. A Raspberry Pi 4 will handle somewhere between 2 and 5 users, whereas an Intel Core i5 will easily handle 20 and more.
 
-## SDR devices
+## Network / data line
+
+In most cases, you'll want to make your receiver available to the public, or at least to a certain audience. You will need about 200kbps of bandwidth per active user on your receiver, or about double that if you intend to remove compression.## SDR devices
 
 ### RTL-SDR USB Sticks
 
@@ -101,7 +103,3 @@ Uses the SoapySDR abstraction layer.
 Available since: 0.19.0
 
 TODO: link in documentation on how to add others
-
-## Network / data line
-
-In most cases, you'll want to make your receiver available to the public, or at least to a certain audience. You will need about 200kbps of bandwidth per active user on your receiver, or about double that if you intend to remove compression.
