@@ -108,5 +108,6 @@ TODO: link in documentation on how to add others
 
 | Device             | `type` string   | uses SoapySDR | since version | RPi images         | Packages           | Docker images      |
 | ------------------ | --------------- | ------------- | ------------- | ------------------ | ------------------ | ------------------ |
-| RTL-SDR USB sticks | `rtl-sdr`       | no            | 0.18          | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| RTL-SDR USB sticks | `rtl_sdr_soapy` | yes           | 0.18          | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| RTL-SDR USB sticks | `rtl-sdr`       | no            | 0.18.0        | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| RTL-SDR USB sticks | `rtl_sdr_soapy` | yes           | 0.18.0        | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| SDRPlay devices (RSP1, RSP2, RSPDuo, RSPDx) | `sdrplay` | yes | 0.18.0 | :heavy_check_mark: | :x: | :heavy_check_mark: |
