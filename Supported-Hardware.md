@@ -121,6 +121,7 @@ TODO: link in documentation on how to add others
 | Perseus            | `perseussdr`    | no            | 0.19.0        | :heavy_check_mark: | :x:                | :heavy_check_mark: |
 | Red Pitaya         | `red_pitaya`    | yes           | 0.19.0        | :heavy_check_mark: | :heavy_check_mark: | [:heavy_check_mark:](https://hub.docker.com/r/jketterl/openwebrx-redpitaya) |
 | EttusResearch USRP | `uhd`           | yes           | 0.19.0        | :heavy_check_mark: | :heavy_check_mark: | [:heavy_check_mark:](https://hub.docker.com/r/jketterl/openwebrx-uhd) |
+| RadioBerry         | `radioberry`    | yes           | 0.19.0        | :heavy_check_mark: | :x:                | [:heavy_check_mark:](https://hub.docker.com/r/jketterl/openwebrx-radioberry) |
 | FunCube Dongle Pro+ | `fcdpp`        | yes           | 0.20.0 [2]    | :heavy_check_mark: | :x:                | :heavy_check_mark: |
 | RTL-SDR devices via `rtl_tcp` | `rtl_tcp` | no       | 0.20.0 [2]    | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
