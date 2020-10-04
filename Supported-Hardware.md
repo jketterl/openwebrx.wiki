@@ -106,7 +106,7 @@ TODO: link in documentation on how to add others
 
 ## SDR device matrix (WIP)
 
-| Device             | `type` string   | uses SoapySDR | supported (since version) | Rasperry Pi images | Packages | Docker images |
-| ------------------ | --------------- | ------------- | ------------------------- | ------------------ | -------- | ------------- |
-| RTL-SDR USB sticks | `rtl-sdr`       | no            | 0.18                      | yes                | yes      | yes           |
-| RTL-SDR USB sticks | `rtl_sdr_soapy` | yes           | 0.18                      | yes                | yes      | yes           |
+| Device             | `type` string   | uses SoapySDR | since version | RPi images | Packages | Docker images |
+| ------------------ | --------------- | ------------- | ------------- | ---------- | -------- | ------------- |
+| RTL-SDR USB sticks | `rtl-sdr`       | no            | 0.18          | yes        | yes      | yes           |
+| RTL-SDR USB sticks | `rtl_sdr_soapy` | yes           | 0.18          | yes        | yes      | yes           |
