@@ -103,3 +103,9 @@ Uses the SoapySDR abstraction layer.
 Available since: 0.19.0
 
 TODO: link in documentation on how to add others
+
+## SDR device matrix (WIP)
+
+| Device | `type` string | supported (since version) | Rasperry Pi images | Packages | Docker images |
+| ------ | ------------- | ------------------------- | ------------------ | -------- | ------------- |
+| RTL-SDR USB sticks | `rtl-sdr` | 0.18 | yes | yes | yes |
