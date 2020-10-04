@@ -110,7 +110,7 @@ TODO: link in documentation on how to add others
 | ------------------ | --------------- | ------------- | ------------- | ------------------ | ------------------ | ------------------ |
 | RTL-SDR USB sticks | `rtl_sdr`       | no            | 0.18.0        | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | RTL-SDR USB sticks | `rtl_sdr_soapy` | yes           | 0.18.0        | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| SDRPlay devices (RSP1, RSP2, RSPDuo, RSPDx) | `sdrplay` | yes | 0.18.0 | :heavy_check_mark: | :x: | :heavy_check_mark: |
+| SDRPlay devices (RSP1, RSP2, RSPDuo, RSPDx) | `sdrplay` | yes | 0.18.0 | :heavy_check_mark: | :x:              | :heavy_check_mark: |
 | Airspy R2, Mini    | `airspy`        | yes           | 0.18.0        | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | Airspy HF+, Discovery| `airspyhf`    | yes           | 0.18.0        | :heavy_check_mark: | :x:                | :heavy_check_mark: |
 | HackRF             | `hackrf`        | yes           | 0.18.0        | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
@@ -121,7 +121,7 @@ TODO: link in documentation on how to add others
 | Perseus            | `perseussdr`    | no            | 0.19.0        | :heavy_check_mark: | :x:                | :heavy_check_mark: |
 | Red Pitaya         | `red_pitaya`    | yes           | 0.19.0        | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | EttusResearch USRP | `uhd`           | yes           | 0.19.0        | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| FunCube Dongle Pro + | `fcdpp`       | yes           | 0.20.0 [2]    | :heavy_check_mark: | :x:                | :heavy_check_mark: |
+| FunCube Dongle Pro+ | `fcdpp`        | yes           | 0.20.0 [2]    | :heavy_check_mark: | :x:                | :heavy_check_mark: |
 | RTL-SDR devices via `rtl_tcp` | `rtl_tcp` | no       | 0.20.0 [2]    | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
 [1]: included but reported broken.
