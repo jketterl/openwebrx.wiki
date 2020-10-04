@@ -125,7 +125,7 @@ TODO: link in documentation on how to add others
 | EttusResearch USRP | `uhd`           | yes           | 0.19.0        | :heavy_check_mark: | :heavy_check_mark: | [:heavy_check_mark:](https://hub.docker.com/r/jketterl/openwebrx-uhd) |
 | [RadioBerry](https://github.com/pa3gsb/Radioberry-2.x) | `radioberry` | yes | 0.19.0 | :heavy_check_mark: | :x: | [:heavy_check_mark:](https://hub.docker.com/r/jketterl/openwebrx-radioberry) |
 | FunCube Dongle Pro+ | `fcdpp`        | yes           | 0.20.0 [2]    | :heavy_check_mark: | :x:                | [:heavy_check_mark:](https://hub.docker.com/r/jketterl/openwebrx-fcdpp) |
-| RTL-SDR devices via `rtl_tcp` | `rtl_tcp` | no       | 0.20.0 [2]    | :heavy_check_mark: | :heavy_check_mark: | :x: |
+| RTL-SDR devices via `rtl_tcp` | `rtl_tcp` | no       | 0.20.0 [2]    | :heavy_check_mark: | :heavy_check_mark: | [:heavy_check_mark:](https://hub.docker.com/r/jketterl/openwebrx-rtltcp) |
 
 [1]: included but reported broken.
 [2]: upcoming release, currently in development
