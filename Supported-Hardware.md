@@ -114,6 +114,8 @@ TODO: link in documentation on how to add others
 | Airspy R2, Mini    | `airspy`        | yes           | 0.18.0        | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | Airspy HF+, Discovery| `airspyhf`    | yes           | 0.18.0        | :heavy_check_mark: | :x:                | :heavy_check_mark: |
 | HackRF             | `hackrf`        | yes           | 0.18.0        | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| LimeSDR devices    | `lime_sdr`      | yes           | 0.18.0        | :heavy_check_mark: | :x: [1]            | :heavy_check_mark: |
+| LimeSDR devices    | `lime_sdr`      | yes           | 0.18.0        | :heavy_check_mark: | :x: [^1]            | :heavy_check_mark: |
 | PlutoSDR           | `pluto_sdr`     | yes           | 0.18.0        | :heavy_check_mark: | :x:                | :heavy_check_mark: |
 | FiFi SDR           | `fifi_sdr`      | no            | 0.18.0        | :x:                | :x:                | :x:                |
+
+[^1]: included but reported broken.
