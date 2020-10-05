@@ -17,7 +17,7 @@ The table below lists all currently supported SDR hardware, along with some addi
 * The "notes" column contains links to additional information about the device and its setup
 * The latter three columns indicate which devices are initially supported when installing with the respective method
   * :heavy_check_mark: Drivers are provided and the device should work right away
-  * :pencil2: not included in default configuration, configuration needs to be edited.
+  * :pencil2: not included in default configuration, configuration needs to be edited
   * :hammer_and_wrench: Not all parts of the software are provided, but can be installed manually
   * :x: not available
 * The symbols in the "Docker images" column are linked to the corresponding images on the Docker Hub
