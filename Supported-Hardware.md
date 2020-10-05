@@ -16,13 +16,17 @@ The table below lists all currently supported SDR hardware, along with some addi
 * The `type` string is the string that is to be used in the configuration. See also: https://github.com/jketterl/openwebrx/wiki/SDR-device-and-profile-configuration#type
 * The "notes" column contains links to additional information about the device and its setup
 * The latter three columns indicate which devices are initially supported when installing with the respective method
+  * :heavy_check_mark: Drivers are provided and the device should work right away
+  * :pencil2: not included in default configuration, configuration needs to be edited.
+  * :hammer_and_wrench: Not all parts of the software are provided, but can be installed manually
+  * :x: not available
 * The symbols in the "Docker images" column are linked to the corresponding images on the Docker Hub
 
 | Device                                                 | `type` string   | notes                                                                               | uses SoapySDR | since version | RPi images         | Packages           | Docker images                                                                  |
 | ------------------------------------------------------ | --------------- | ----------------------------------------------------------------------------------- | ------------- | ------------- | ------------------ | ------------------ | ------------------------------------------------------------------------------ |
 | RTL-SDR USB sticks                                     | `rtl_sdr`       |                                                                                     | no            | 0.18.0        | :heavy_check_mark: | :heavy_check_mark: | [:heavy_check_mark:](https://hub.docker.com/r/jketterl/openwebrx-rtlsdr)       |
 | RTL-SDR USB sticks                                     | `rtl_sdr_soapy` |                                                                                     | yes           | 0.18.0        | :heavy_check_mark: | :heavy_check_mark: | [:heavy_check_mark:](https://hub.docker.com/r/jketterl/openwebrx-rtlsdr-soapy) |
-| SDRPlay devices (RSP1, RSP2, RSPDuo, RSPDx)            | `sdrplay`       | [:page_facing_up:](https://github.com/jketterl/openwebrx/wiki/SDRPlay-device-notes) | yes           | 0.18.0        | :heavy_check_mark: | :x:                | [:heavy_check_mark:](https://hub.docker.com/r/jketterl/openwebrx-sdrplay)      |
+| SDRPlay devices (RSP1, RSP2, RSPDuo, RSPDx)            | `sdrplay`       | [:page_facing_up:](https://github.com/jketterl/openwebrx/wiki/SDRPlay-device-notes) | yes           | 0.18.0        | :heavy_check_mark: | :hammer_and_wrench:                   | [:heavy_check_mark:](https://hub.docker.com/r/jketterl/openwebrx-sdrplay)      |
 | Airspy R2, Mini                                        | `airspy`        |                                                                                     | yes           | 0.18.0        | :heavy_check_mark: | :heavy_check_mark: | [:heavy_check_mark:](https://hub.docker.com/r/jketterl/openwebrx-airspy)       |
 | Airspy HF+, Discovery                                  | `airspyhf`      |                                                                                     | yes           | 0.18.0        | :heavy_check_mark: | :x:                | [:heavy_check_mark:](https://hub.docker.com/r/jketterl/openwebrx-airspy)       |
 | HackRF                                                 | `hackrf`        |                                                                                     | yes           | 0.18.0        | :heavy_check_mark: | :heavy_check_mark: | [:heavy_check_mark:](https://hub.docker.com/r/jketterl/openwebrx-hackrf)       |
