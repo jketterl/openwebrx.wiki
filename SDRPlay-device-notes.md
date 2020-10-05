@@ -8,8 +8,8 @@ Only the OpenWebRX Raspberry Pi images and the OpenWebRX docker images come with
 
 There is multiple versions of the SoapySDRPlay module available, depending on the SDRPlay API version the following ones are recommended:
 
-* For API version 2, please use [https://github.com/pothosware/SoapySDRPlay]
-* For API version 3, please use [https://github.com/SDRplay/SoapySDRPlay]
+* For API version 2, please use (https://github.com/pothosware/SoapySDRPlay)
+* For API version 3, please use (https://github.com/SDRplay/SoapySDRPlay)
 
 # Gain
 
