@@ -12,102 +12,6 @@ In most cases, you'll want to make your receiver available to the public, or at 
 
 ## SDR devices
 
-### RTL-SDR USB Sticks
-
-Use the `rtl_sdr` or `rtl_sdr_soapy` type.
-
-`rtl_sdr_soapy` uses the SoapySDR abstraction layer.
-
-Available since: 0.18.0
-
-### SDRPlay devices (RSP1, RSP2, RSPDuo, RSPDx)
-
-Use the `sdrplay` type.
-
-Uses the SoapySDR abstraction layer.
-
-Available since: 0.18.0
-
-State of dual-tuner support on the RSPduo is currently unknown.
-
-The RSPDx requires the API driver version 3, along with the [SoapySDRPlay module from SDRPlay](https://github.com/SDRplay/SoapySDRPlay)
-
-### Airspy devices (R2, Mini, HF+, Discovery)
-
-Use the `airspy` type for R2 and Mini.
-
-Use the `airspyhf` type for HF+ and Discovery.
-
-Uses the SoapySDR abstraction layer.
-
-Available since: 0.18.0
-
-### HackRF
-
-Use the `hackrf` type.
-
-Starting with 0.19.0 uses the SoapySDR abstraction layer. This change is in the develop branch right now and will make its way into the next release.
-
-Available since: 0.18.0
-
-### LimeSDR devices
-
-Use the `lime_sdr` type.
-
-Uses the SoapySDR abstraction layer.
-
-Avaible since: 0.18.0
-
-Note: The driver included in the Raspberry Pi images made available at the time of the 0.18.0 Release (2020-02-20) have been reported as broken. This was fixed in a later build of the Raspberry Pi image (2020-03-21).
-
-### PlutoSDR
-
-Use the `pluto_sdr` type.
-
-Uses the SoapySDR abstraction layer.
-
-Available since: 0.18.0
-
-### FiFi SDR
-
-Use the `fifi_sdr` type.
-
-Available since: 0.18.0
-
-### SoapyRemote
-
-Use the `soapy_remote` type.
-
-Uses the SoapySDR abstraction layer.
-
-Available since: 0.18.0
-
-### Perseus
-
-Use the `perseussdr` type.
-
-Available since: 0.19.0
-
-### Red Pitaya
-
-Use the `red_pitaya` type.
-
-Uses the SoapySDR abstraction layer.
-
-Available since: 0.19.0
-
-### EttusResearch USRP
-
-Use the `uhd` type.
-
-Uses the SoapySDR abstraction layer.
-
-Available since: 0.19.0
-
-TODO: link in documentation on how to add others
-
-## SDR device availability
-
 | Device                                                 | `type` string   | notes                                                                               | uses SoapySDR | since version | RPi images         | Packages           | Docker images                                                                  |
 | ------------------------------------------------------ | --------------- | ----------------------------------------------------------------------------------- | ------------- | ------------- | ------------------ | ------------------ | ------------------------------------------------------------------------------ |
 | RTL-SDR USB sticks                                     | `rtl_sdr`       |                                                                                     | no            | 0.18.0        | :heavy_check_mark: | :heavy_check_mark: | [:heavy_check_mark:](https://hub.docker.com/r/jketterl/openwebrx-rtlsdr)       |
@@ -129,3 +33,5 @@ TODO: link in documentation on how to add others
 
 [1]: included but reported broken.
 [2]: upcoming release, currently in development
+
+TODO: link in documentation on how to add others
