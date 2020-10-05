@@ -112,7 +112,7 @@ TODO: link in documentation on how to add others
 | ------------------ | --------------- | ----- | ------------- | ------------- | ------------------ | ------------------ | ------------------ |
 | RTL-SDR USB sticks | `rtl_sdr`       |       | no            | 0.18.0        | :heavy_check_mark: | :heavy_check_mark: | [:heavy_check_mark:](https://hub.docker.com/r/jketterl/openwebrx-rtlsdr) |
 | RTL-SDR USB sticks | `rtl_sdr_soapy` |       | yes           | 0.18.0        | :heavy_check_mark: | :heavy_check_mark: | [:heavy_check_mark:](https://hub.docker.com/r/jketterl/openwebrx-rtlsdr-soapy) |
-| SDRPlay devices (RSP1, RSP2, RSPDuo, RSPDx) | `sdrplay` | | yes | 0.18.0     | :heavy_check_mark: | :x:                | [:heavy_check_mark:](https://hub.docker.com/r/jketterl/openwebrx-sdrplay) |
+| SDRPlay devices (RSP1, RSP2, RSPDuo, RSPDx) | `sdrplay` | [:page_facing_up:|(https://github.com/jketterl/openwebrx/wiki/SDRPlay-device-notes) | yes | 0.18.0     | :heavy_check_mark: | :x:                | [:heavy_check_mark:](https://hub.docker.com/r/jketterl/openwebrx-sdrplay) |
 | Airspy R2, Mini    | `airspy`        |      | yes           | 0.18.0        | :heavy_check_mark: | :heavy_check_mark: | [:heavy_check_mark:](https://hub.docker.com/r/jketterl/openwebrx-airspy) |
 | Airspy HF+, Discovery| `airspyhf`    |      | yes           | 0.18.0        | :heavy_check_mark: | :x:                | [:heavy_check_mark:](https://hub.docker.com/r/jketterl/openwebrx-airspy) |
 | HackRF             | `hackrf`        |      | yes           | 0.18.0        | :heavy_check_mark: | :heavy_check_mark: | [:heavy_check_mark:](https://hub.docker.com/r/jketterl/openwebrx-hackrf) |
