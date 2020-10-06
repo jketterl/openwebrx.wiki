@@ -14,7 +14,7 @@ In most cases, you'll want to make your receiver available to the public, or at 
 
 The table below lists all currently supported SDR hardware, along with some additional information.
 * The `type` string is the string that is to be used in the configuration. See also: https://github.com/jketterl/openwebrx/wiki/SDR-device-and-profile-configuration#type
-* The "notes" column contains links to additional information about the device and its setup
+* The "notes" column contains links to additional information about the device, its setup or sample configuration, if available
 * The latter three columns indicate which devices are initially supported when installing with the respective method
   * :heavy_check_mark: Drivers are provided and the device should work right away
   * :pencil2: not included in default configuration, configuration needs to be edited
