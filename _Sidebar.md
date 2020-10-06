@@ -16,7 +16,7 @@
 
 ### Sample Configuration
 [Airspy HF+ and Discovery](https://github.com/jketterl/openwebrx/wiki/Airspy-HF--and-Discovery-device-notes)<br>
-[Airspy R2 Mini](https://github.com/jketterl/openwebrx/wiki/Sample-Configuration-for-Airspy-R2---Mini)<br>
+[Airspy R2 Mini](https://github.com/jketterl/openwebrx/wiki/Airspy-R2-or-Mini-device-notes)<br>
 [Hack RF One](https://github.com/jketterl/openwebrx/wiki/Sample-configuration-for-Hack-RF-One)<br>
 [Perseus HF receiver](https://github.com/jketterl/openwebrx/wiki/Sample-configuration-for-Perseus-HF-receiver)<br>
 [RTL SDR](https://github.com/jketterl/openwebrx/wiki/Sample-Configuration-for-RTL-SDR)<br>
