@@ -81,7 +81,7 @@ sdrs = {
                 "rf_gain": 10,
                 "samp_rate": 2000000,
                 "start_freq": 9000000,
-                "start_mod": "FM",
+                "start_mod": "wfm",
             },
             "20m": {
                 "name": "20m",
