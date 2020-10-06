@@ -1,22 +1,24 @@
+# Setup
+
 To use a Microtelecom Perseus HF receiver, compile and install the libperseus-sdr:
 ```
-         sudo apt install libusb-1.0-0-dev
-         cd /tmp
-         wget https://github.com/Microtelecom/libperseus-sdr/releases/download/v0.8.2/libperseus_sdr-0.8.2.tar.gz
-         tar -zxvf libperseus_sdr-0.8.2.tar.gz
-         cd libperseus_sdr-0.8.2/
-         ./configure
-         make
-         sudo make install
-         sudo ldconfig
-         perseustest
+sudo apt install libusb-1.0-0-dev
+cd /tmp
+wget https://github.com/Microtelecom/libperseus-sdr/releases/download/v0.8.2/libperseus_sdr-0.8.2.tar.gz
+tar -zxvf libperseus_sdr-0.8.2.tar.gz
+cd libperseus_sdr-0.8.2/
+./configure
+make
+sudo make install
+sudo ldconfig
+perseustest
 ```
+
+# Sample configuration
 
 Next, add the following lines into config_webrx.py, replacing the previous ones:
 ```
 sdrs = {
-
-
     "perseussdr": {
         "name": "Microtelecom Perseus HF receiver",
         "type": "perseussdr",
@@ -74,7 +76,6 @@ sdrs = {
             },
         },
     },
-
 }
 ```
 
