@@ -31,3 +31,11 @@ AGC is supported, to enable set `"rf_gain": "auto"`
 # RSPDuo: Using both tuners simultaneously
 
 This should be possible using the API version 3, but I haven't been able to get it to work yet.
+
+# SDRPlay API service (API version 3 only)
+
+The API version 3 comes with a dedicated SDRPlay API service that manages interaction with the hardware. It is installed as a systemd unit.
+
+The process `sdrplay_apiService` has been seen consuming vast amounts of CPU (especially on SBCs like the Raspberry Pi) during normal operation, so please don't be alarmed if it does.
+
+If your device stops working and cannot be detected, the API service may have stopped working. You can restart it using the command `sudo systemctl restart sdrplay`.
