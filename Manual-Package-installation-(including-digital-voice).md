@@ -143,6 +143,21 @@ sudo install -m 0755 src/freedv_rx /usr/local/bin
 cd ../..
 ```
 
+# Install optional dependencies for DRM:
+
+This snippet uses the older version 2.1.1 of dream on purpose. The lastest version 2.2 unfortunately has some issues, and reportedly does not work properly with OpenWebRX. It's recommended to stick with 2.1.1.
+
+```
+sudo apt-get install qt5-default libpulse0 libfaad2 libopus0 libpulse-dev libfaad-dev libopus-dev libfftw3-dev
+wget https://downloads.sourceforge.net/project/drm/dream/2.1.1/dream-2.1.1-svn808.tar.gz
+tar xvfz dream-2.1.1-svn808.tar.gz
+cd dream
+qmake CONFIG+=console
+make
+sudo make install
+cd ..
+```
+
 # Install optional packages for Packet / APRS:
 
 ```
@@ -197,6 +212,8 @@ sudo make install
 After cloning this repository and connecting an SDR device to your computer, you can run the server:
 
 ```
+git clone https://github.com/jketterl/openwebrx.git
+cd openwebrx
 ./openwebrx.py
 ```
 	
