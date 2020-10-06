@@ -1,3 +1,5 @@
+# Sample configuration
+
 This config shows some more advanced use of an RTL-SDR device, including the `direct_sampling` mode which allows to tune to shortwave frequencies. Please note that direct sampling is not available on al RTL-SDR devices.
 
 ```
