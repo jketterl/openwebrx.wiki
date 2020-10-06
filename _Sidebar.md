@@ -20,7 +20,7 @@
 [HackRF](https://github.com/jketterl/openwebrx/wiki/HackRF-device-notes)<br>
 [Perseus HF receiver](https://github.com/jketterl/openwebrx/wiki/Perseus-HF-receiver-device-notes)<br>
 [RTL-SDR](https://github.com/jketterl/openwebrx/wiki/RTL-SDR-device-notes)<br>
-[Radioberry](https://github.com/jketterl/openwebrx/wiki/Sample-configuration-Radioberry)<br>
+[Radioberry](https://github.com/jketterl/openwebrx/wiki/Radioberry-device-notes)<br>
 [SDRPlay](https://github.com/jketterl/openwebrx/wiki/SDRPlay-device-notes)<br>
 
 ## Usage
