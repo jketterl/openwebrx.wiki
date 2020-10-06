@@ -1,4 +1,4 @@
-This is a sample configuration for the basic usage with an Airspy R2 or Mini.
+# Sample configuration
 
 For the Airspy R2:
 ```
