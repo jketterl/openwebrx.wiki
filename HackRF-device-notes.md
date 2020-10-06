@@ -1,5 +1,8 @@
+# Sample configuration
+
 ``` 
-"hackrf": {
+sdrs = {
+    "hackrf": {
         "name": "Hack RF",
         "type": "hackrf",
         "ppm": 0,
@@ -115,7 +118,7 @@
                 "samp_rate": 384000,
                 "start_freq": 1800000,
                 "start_mod": "lsb",
-           },
+            },
         },
     },
 }
