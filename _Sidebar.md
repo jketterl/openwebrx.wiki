@@ -21,6 +21,7 @@
 [Perseus HF receiver](https://github.com/jketterl/openwebrx/wiki/Sample-configuration-for-Perseus-HF-receiver)<br>
 [RTL SDR](https://github.com/jketterl/openwebrx/wiki/Sample-Configuration-for-RTL-SDR)<br>
 [Radioberry](https://github.com/jketterl/openwebrx/wiki/Sample-configuration-Radioberry)<br>
+[SDRPlay](https://github.com/jketterl/openwebrx/wiki/SDRPlay-device-notes)<br>
 
 ## Usage
 [Usage](https://github.com/jketterl/openwebrx/wiki/Usage)<br>
