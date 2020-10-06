@@ -16,8 +16,8 @@
 
 ### Device specific notes
 [Airspy HF+ and Discovery](https://github.com/jketterl/openwebrx/wiki/Airspy-HF--and-Discovery-device-notes)<br>
-[Airspy R2 Mini](https://github.com/jketterl/openwebrx/wiki/Airspy-R2-or-Mini-device-notes)<br>
-[Hack RF One](https://github.com/jketterl/openwebrx/wiki/HackRF-device-notes)<br>
+[Airspy R2 / Mini](https://github.com/jketterl/openwebrx/wiki/Airspy-R2-or-Mini-device-notes)<br>
+[HackRF](https://github.com/jketterl/openwebrx/wiki/HackRF-device-notes)<br>
 [Perseus HF receiver](https://github.com/jketterl/openwebrx/wiki/Sample-configuration-for-Perseus-HF-receiver)<br>
 [RTL SDR](https://github.com/jketterl/openwebrx/wiki/Sample-Configuration-for-RTL-SDR)<br>
 [Radioberry](https://github.com/jketterl/openwebrx/wiki/Sample-configuration-Radioberry)<br>
