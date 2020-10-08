@@ -30,7 +30,9 @@ AGC is supported, to enable set `"rf_gain": "auto"`
 
 # Common issues
 
-There has been various reports of SDRPlay devices "failing" out of the blue on certain setups, without any obvious problems. Typically, the problem can be resolved temporarily by a restart of OpenWebRX, but will re-appear at a later point. The analysis shows that for reasons unknown to us, the startup of SDRPlay devices seems is somewhat unpredictably unreliable, and since OpenWebRX will shut down SDR devices when they are not in use, this can occur pretty much at any time.
+## Failing devices
+
+There has been various reports of SDRPlay devices "failing" out of the blue on certain setups, without any obvious problems. Typically, the problem can be resolved temporarily by a restart of OpenWebRX, but will re-appear at a later point. The analysis shows that for reasons unknown to us, the startup of SDRPlay devices seems to be somewhat unpredictably unreliable, and since OpenWebRX will shut down SDR devices when they are not in use, this can occur pretty much at any time.
 
 The workaround to this issue is to set the `always-on` config option to `True` the device level:
 ```
@@ -38,6 +40,12 @@ The workaround to this issue is to set the `always-on` config option to `True` t
 ```
 
 Please refer to the ["Configuration" section](https://github.com/jketterl/openwebrx/wiki/SDR-device-and-profile-configuration#always-on) for further details.
+
+## No SDR devices available when running in docker
+
+SDRPlay devices seem to re-initialize their USB connection upon first initialization, which in turns results in the kernel creating new USB device files in the `/dev/bus/usb` filesystem. Docker does not currently handle these changes, so the new device does not show up in the running container.
+
+There is currently no solution available to this problem. The only workaround is to restart the OpenWebRX container after the initial setup of the device has occured.
 
 # RSPDuo: Using both tuners simultaneously
 
