@@ -80,7 +80,7 @@ Mandatory key. This tells OpenWebRX what driver to use to access the device. You
 
 Optional key. This can be used to select a specific device if there is more than one physical device of a certain type connected. The format of this key varies depending on the type of device used.
 
-* `rtl_sdr` devices can pass a serial number
+* `rtl_sdr` devices can pass a serial number (Multiple devices can have the same serial number) you can retrieve the serial number by invoking the 'rtl_eeprom' command for example 'rtl_eeprom -d 0' will give you the first device. If all the devices have the same serial number then you need to set each one to have a unique one again using the 'rtl_eeprom' command, example: 'rtl_eeprom -s 2' This will set the first device with serial number 2, you'll need to unplug the device and plug it back in to see the changes to it. If you want to set a unique one for each device as it's a string, you will need to plug the devices in one at a time with no other device inserted. 
 * all devices running on soapy-based implementations need to pass a soapy device identifier format, e.g. `"serial=1234"`
 
 ### `ppm`
