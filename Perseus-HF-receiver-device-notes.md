@@ -79,4 +79,8 @@ sdrs = {
 }
 ```
 
+# Known issues
+
+* WSJT-X decoding does not return any results even if signals are clearly visible.
+  * This may be caused when the input level for the Perseus is pretty low (check the squelch level; anything < -100dB should be considered low). The SSB demodulator for the WSJT-X modes runs without any AGC, but the signal level is too low to be represented in the 16-bit wave files that are passed to the demodoulator (dynamic range for 16 bits should be about 98dB). The wave files do not contain any signals but only silence.
  
