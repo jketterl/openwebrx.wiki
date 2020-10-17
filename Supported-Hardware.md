@@ -8,7 +8,7 @@ The amount of computing power needed will be determined by various factors: amou
 
 ## Network / data line
 
-In most cases, you'll want to make your receiver available to the public, or at least to a certain audience. You will need about 200kbps of bandwidth per active user on your receiver, or about double that if you intend to remove compression.## SDR devices
+In most cases, you'll want to make your receiver available to the public, or at least to a certain audience. You will need about 200kbps of bandwidth per active user on your receiver, or about double that if you intend to remove compression.
 
 ## SDR devices
 
