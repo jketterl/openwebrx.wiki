@@ -14,7 +14,7 @@ git clone https://github.com/airspy/airspyhf.git
 cd airspyhf
 mkdir build
 cd build
-cmake ..
+cmake -DINSTALL_UDEV_RULES=ON ..
 make
 sudo make install
 cd ../..
