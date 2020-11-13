@@ -11,8 +11,7 @@ Support for HPSDR receivers uses the HPSDR connector at https://github.com/janco
 5. Test your installation by running `hpsdrconnector -h`. You should see a usage message.
 
 # Usage
-In order to use hpsdrconnector with OpenWebRX you will need a version of OpenWebRX that supports it. Right now, that means installing from source from this branch: https://github.com/jancona/openwebrx/tree/hpsdr_connector
-Once this code is merged into OpenWebRX and released, a normal installation will suffice.
+In order to use hpsdrconnector with OpenWebRX you will need a version of OpenWebRX that supports it. Until OpenWebRX 0.21.0 is released, you will need to follow the [manual installation instructions](https://github.com/jketterl/openwebrx/wiki/Manual-Package-installation-(including-digital-voice)). Once there is a new release, a normal installation will suffice.
 
 You will also need to update `config_webrx.py`. Here is a sample SDR definition:
 ```python
