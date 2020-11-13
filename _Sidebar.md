@@ -22,6 +22,7 @@
 [RTL-SDR](https://github.com/jketterl/openwebrx/wiki/RTL-SDR-device-notes)<br>
 [Radioberry](https://github.com/jketterl/openwebrx/wiki/Radioberry-device-notes)<br>
 [SDRPlay](https://github.com/jketterl/openwebrx/wiki/SDRPlay-device-notes)<br>
+[HPSDR / Hermes-Lite 2](https://github.com/jketterl/openwebrx/wiki/HPSDR-(including-Hermes-Lite-2)-device-notes)<br>
 
 ## Usage
 [Usage](https://github.com/jketterl/openwebrx/wiki/Usage)<br>
