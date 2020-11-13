@@ -1,6 +1,6 @@
 # Setup
 
-Support for HPSDR receivers uses the HPSDR connector at https://github.com/jancona/hpsdrconnector
+Support for HPSDR receivers (including the [Hermes-Lite 2](https://github.com/softerhardware/Hermes-Lite2/wiki)) uses the HPSDR connector at https://github.com/jancona/hpsdrconnector
 
 ## Building the connector
 1. Download Go from https://golang.org/dl/
