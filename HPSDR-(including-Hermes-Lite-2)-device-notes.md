@@ -12,10 +12,10 @@ There are now released binaries, so you no longer have to install Go to build fr
 
 | Operating System | Executable Name |
 | ---------------- | --------------- |
-| Windows | [hpsdrconnector.exe](/jancona/hpsdrconnector/releases/latest/download/hpsdrconnector.exe)
-| Desktop Linux | [hpsdrconnector_linux_amd64](/jancona/hpsdrconnector/releases/latest/download/hpsdrconnector_linux_amd64) |
-| Raspberry Pi (and other Arm) Linux | [hpsdrconnector_linux_arm](/jancona/hpsdrconnector/releases/latest/download/hpsdrconnector_linux_arm) |
-| MacOS amd64 | [hpsdrconnector_macos_amd64](/jancona/hpsdrconnector/releases/latest/download/hpsdrconnector_macos_amd64) |
+| Windows | [hpsdrconnector.exe](https://github.com/jancona/hpsdrconnector/releases/latest/download/hpsdrconnector.exe)
+| Desktop Linux | [hpsdrconnector_linux_amd64](https://github.com/jancona/hpsdrconnector/releases/latest/download/hpsdrconnector_linux_amd64) |
+| Raspberry Pi (and other Arm) Linux | [hpsdrconnector_linux_arm](https://github.com/jancona/hpsdrconnector/releases/latest/download/hpsdrconnector_linux_arm) |
+| MacOS amd64 | [hpsdrconnector_macos_amd64](https://github.com/jancona/hpsdrconnector/releases/latest/download/hpsdrconnector_macos_amd64) |
 
 ## Usage
 In order to use hpsdrconnector with OpenWebRX you will need a version of OpenWebRX that supports it. Until OpenWebRX 0.21.0 is released, you will need to follow the [manual installation instructions](https://github.com/jketterl/openwebrx/wiki/Manual-Package-installation-(including-digital-voice)). Once there is a new release, a normal installation will suffice.
