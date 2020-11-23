@@ -93,6 +93,8 @@ Optional key. This can be used to force the TCP port used to serve IQ data. This
 
 See also: [`rtltcp_compat`](https://github.com/jketterl/openwebrx/wiki/SDR-device-and-profile-configuration#rtltcp_compat)
 
+This setting will be removed in version 0.21, while the `rtltcp_compat` setting will receive the corresponding port number for `rtl_tcp` style setups.
+
 ### `always-on`
 
 Optional key. Can be used to force continuous operation of the SDR device. Useful if the device startup is unreliable or unreproducible.
@@ -120,6 +122,8 @@ Optional key. Used to tell the connector to detect incoming connections as `rtl_
 See also: [`port`](https://github.com/jketterl/openwebrx/wiki/SDR-device-and-profile-configuration#port)
 
 Boolean option. Set to `True` or `False` (first letter uppercase is mandatory).
+
+Starting with version 0.21, this setting will receive the port number on which you would expect `rtl_tcp` data instead of the current boolean setting.
 
 ## Profile options
 
