@@ -6,13 +6,12 @@ Support for HPSDR receivers (including the [Hermes-Lite 2](https://github.com/so
 There are now released binaries, so you no longer have to install Go to build from source. (If you wish to build from source see [the instructions](https://github.com/jancona/hpsdrconnector#building) in the Github README.)
 
 1. Download the proper binary for your OS and architecture from the list below.
-2. Place it in your `PATH`.
-3. For the Linux and MacOS binaries, you will need to rename the binary to `hpsdrconnector` and make it executable (`chmod +x hpsdrconnector`).
+2. Rename the binary to `hpsdrconnector` and make it executable (`chmod +x hpsdrconnector`).
+3. Place it in a directory in your `PATH` (e.g. `/usr/local/bin`).
 4. Test your installation by running `hpsdrconnector -h`. You should see a usage message.
 
 | Operating System | Executable Name |
 | ---------------- | --------------- |
-| Windows | [hpsdrconnector.exe](https://github.com/jancona/hpsdrconnector/releases/latest/download/hpsdrconnector.exe)
 | Desktop Linux | [hpsdrconnector_linux_amd64](https://github.com/jancona/hpsdrconnector/releases/latest/download/hpsdrconnector_linux_amd64) |
 | Raspberry Pi (and other Arm) Linux | [hpsdrconnector_linux_arm](https://github.com/jancona/hpsdrconnector/releases/latest/download/hpsdrconnector_linux_arm) |
 | MacOS amd64 | [hpsdrconnector_macos_amd64](https://github.com/jancona/hpsdrconnector/releases/latest/download/hpsdrconnector_macos_amd64) |
