@@ -17,6 +17,7 @@ A few notes about the images (all those apply to Raspbian, too):
 * The default keyboard layout is "gb", so keys might be in an unusual location (depending on what you're used to).
 * The ssh server is disabled by default. If you want to enable it, put a file named `ssh` (no content needed) on the "boot" volume after flashing the image.
 * You can use the official "raspi-config" tool to customize your system.
+* WiFi is initially disabled until you set your WiFi location under `Localisation Options > Change WLAN Country` 
 
 Once you have booted a Raspberry with the SD Card, it will appear in your network with the hostname "openwebrx", which should make it available as https://openwebrx/ on most networks. This may vary depending on your specific setup.
 
