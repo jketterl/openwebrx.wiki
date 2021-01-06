@@ -13,7 +13,7 @@
 [Bookmarks](https://github.com/jketterl/openwebrx/wiki/How-the-bookmarks-work)<br>
 [Background decoding](https://github.com/jketterl/openwebrx/wiki/Background-decoding)<br>
 [How to get openwebrx stats into collectd](https://github.com/jketterl/openwebrx/wiki/How-to-get-openwebrx-stats-into-collectd)<br>
-[Customization UI] https://github.com/jketterl/openwebrx/wiki/Customization
+[Customization UI](https://github.com/jketterl/openwebrx/wiki/Customization)<br>
 
 ### Device specific notes
 [Airspy HF+ and Discovery](https://github.com/jketterl/openwebrx/wiki/Airspy-HF--and-Discovery-device-notes)<br>
