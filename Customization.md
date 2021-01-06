@@ -1,4 +1,4 @@
-# Logo and Backrounds
+## Logo and Backrounds
 
 Logos and Background Images are located in your installation at:
 
