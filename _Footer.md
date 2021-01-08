@@ -1,0 +1,1 @@
+https://github.com/jketterl/openwebrx/wiki/How-to-update-openwebrx
