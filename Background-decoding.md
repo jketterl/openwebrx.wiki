@@ -121,8 +121,36 @@ aprs_callsign = "N0CALL"
 aprs_igate_enabled = False
 aprs_igate_server = "euro.aprs2.net"
 aprs_igate_password = ""
+
 # beacon uses the receiver_gps setting, so if you enable this, make sure the location is correct there
 aprs_igate_beacon = False
+
+# path to the aprs symbols repository (get it here: https://github.com/hessu/aprs-symbols)
+aprs_symbols_path = "/usr/share/aprs-symbols/png"
+
+# Uncomment the following to customize gateway beacon details reported to the aprs network
+#   Plese see Dire Wolf's documentation on PBEACON configuration for complete details:
+#   https://github.com/wb2osz/direwolf/raw/master/doc/User-Guide.pdf 
+
+# Symbol in its two-character form as specified by the APRS spec at http://www.aprs.org/symbols/symbols-new.txt
+#   Default: Receive only IGate (do not send msgs back to RF)  
+# aprs_igate_symbol = "R&"
+
+# Custom comment about igate 
+#   Default: OpenWebRX APRS gateway
+# aprs_igate_comment = "OpenWebRX APRS gateway"
+
+# Antenna Height and Gain details
+#   Unspecified by default
+
+# Antenna height above average terrain (HAAT) in meters 
+# aprs_igate_height = "5"
+
+# Antenna gain in dBi
+# aprs_igate_gain = "0"
+
+# Antenna direction (N, NE, E, SE, S, SW, W, NW).  Omnidirectional by default
+# aprs_igate_dir = "NE"
 ```
 
 `aprs_callsign` is the callsign you'd like your spots to be sent with. Differently than on pskreporter though, this callsign may be used by the network if your message is re-broadcast by other igate stations. Since this cannot be controlled by the reporting station, I suppose this is a feature only to be used by hams.
@@ -134,6 +162,25 @@ aprs_igate_beacon = False
 `aprs_igate_password` is the password that, in combination with the callsign, identifies you on the network. Depending on the server software in use on the other side, this may or may not be optional. It can be generated [here](https://apps.magicbug.co.uk/passcode/index.php) using valid Amateur Radio call signs.  
 
 `aprs_igate_beacon` tells the receiver to publish its own location on the network in intervals. Before enabling this, please make sure that the `receiver_gps` is set to the correct location of the receiver.
+
+`aprs_symbols_path` location where to find the APRS symbols that are shown in the browsers decoding window.
+
+`aprs_igate_symbol (optional)` APRS symbol for your IGate that should be visible on the APRS map. You can use any of the symbols specified in the [APRS Symbol documentation](http://www.aprs.org/symbols/symbols-new.txt). Common Gateway symbols are:
+* /& = HF Gateway  <= the original primary table definition
+* I& = Igate Generic (please use more specific overlay)
+* R& = Receive only IGate (do not send msgs back to RF) __(default)__
+* P& = PSKmail node
+* T& = TX igate with path set to 1 hop only)
+* W& = WIRES-X as opposed to W0 for WiresII
+* 2& = TX igate with path set to 2 hops (not generally good idea)
+
+`aprs_igate_comment (optional)` comment that should be visible on the APRS map. By default this is "OpenWebRX APRS gateway".
+
+`aprs_igate_height (optinal)` Antenna height above average terrain (HAAT) in meters.
+
+`aprs_igate_gain (optional)` Antenna gain in dBi.
+
+`aprs_igate_dir (optional)` Antenna direction (N, NE, E, SE, S, SW, W, NW). Omnidirectional by default.
 
 Please note: APRS data is forwarded to the network straight from the decoding software (direwolf).
 
