@@ -1,4 +1,4 @@
-You could use Openwebrx:
+You could use OpenWebRx:
 
 ### Listening:
 * AM
@@ -7,7 +7,7 @@ You could use Openwebrx:
 * USB
 
 ### APRS/DATA:
-You could see the received APRS signals in the area of your receiver. If you select a band where APRS activity is, it will show all heared stations on that band on the your-url/api:8073/map.
+You could see the received APRS signals in the area of your receiver. If you select a band where APRS activity is, it will show all heard stations on that band on the your-url/api:8073/map.
 
 You could also decode:
 * PACKET
@@ -21,7 +21,7 @@ Decoding and playing voice form DMR.
 * YSF
 
 ### WSJT-X:
-Depending on your configuration file and the activated decoding features, you could decode following signals. When you choose one of these modes, there open 2 new boxes in the Gui. One that is showing a zoom in the waterfall for the right bandwidth of the mode. And a second where you can see the decoded messages. If a signal is decoded and containing a locator, that will be marked in the map part of Openwebrx as a grid. 
+Depending on your configuration file and the activated decoding features, you could decode following signals. When you choose one of these modes, there open 2 new boxes in the GUI. One that is showing a zoom in the waterfall for the right bandwidth of the mode. And a second where you can see the decoded messages. If a signal is decoded and containing a locator, that will be marked in the map part of OpenWebRx as a grid. 
 * FT8
 * FT4 
 * WSPR
