@@ -3,7 +3,7 @@
 Support for HPSDR receivers (including the [Hermes-Lite 2](https://github.com/softerhardware/Hermes-Lite2/wiki)) uses the HPSDR connector at https://github.com/jancona/hpsdrconnector
 
 ## Installing the connector
-There are now released binaries, so you no longer have to install Go to build from source. (If you wish to build from source see [the instructions](https://github.com/jancona/hpsdrconnector#building) in the Github README.)
+There are now released binaries, so you no longer have to build from source. (If you wish to build from source see [the instructions](https://github.com/jancona/hpsdrconnector#building) in the Github README.)
 
 1. Download the proper binary for your OS and architecture from the list below.
 2. Rename the binary to `hpsdrconnector` and make it executable (`chmod +x hpsdrconnector`).
