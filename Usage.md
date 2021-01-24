@@ -1,4 +1,4 @@
-You could use OpenWebRx:
+You could use OpenWebRX:
 
 ### Listening:
 * AM
@@ -21,7 +21,7 @@ Decoding and playing voice form DMR.
 * YSF
 
 ### WSJT-X:
-Depending on your configuration file and the activated decoding features, you could decode following signals. When you choose one of these modes, there open 2 new boxes in the GUI. One that is showing a zoom in the waterfall for the right bandwidth of the mode. And a second where you can see the decoded messages. If a signal is decoded and containing a locator, that will be marked in the map part of OpenWebRx as a grid. 
+Depending on your configuration file and the activated decoding features, you could decode following signals. When you choose one of these modes, there open 2 new boxes in the GUI. One that is showing a zoom in the waterfall for the right bandwidth of the mode. And a second where you can see the decoded messages. If a signal is decoded and containing a locator, that will be marked in the map part of OpenWebRX as a grid. 
 * FT8
 * FT4 
 * WSPR
