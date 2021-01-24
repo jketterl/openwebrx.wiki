@@ -37,7 +37,7 @@ cd ..
 
 Optional: Install SoapySDR
 
-Depending on the SDR hardware you intend to use, you may need to install SoapySDR. If you are unsure: Most SDRs except for RTL-SDR sticks will require SoapySDR to be installed. You can either use packages provided by your distribution...
+Depending on the SDR hardware you intend to use, you may need to install SoapySDR. If you are unsure: most SDRs except for RTL-SDR sticks will require SoapySDR to be installed. You can either use packages provided by your distribution...
 
 ```
 sudo apt-get install libsoapysdr0.6 libsoapysdr-dev soapysdr-tools
@@ -145,7 +145,7 @@ cd ../..
 
 # Install optional dependencies for DRM:
 
-This snippet uses the older version 2.1.1 of dream on purpose. The lastest version 2.2 unfortunately has some issues, and reportedly does not work properly with OpenWebRX. It's recommended to stick with 2.1.1.
+This snippet uses the older version 2.1.1 of dream on purpose. The latest version 2.2 unfortunately has some issues, and reportedly does not work properly with OpenWebRX. It's recommended to stick with 2.1.1.
 
 ```
 sudo apt-get install qt5-default libpulse0 libfaad2 libopus0 libpulse-dev libfaad-dev libopus-dev libfftw3-dev
