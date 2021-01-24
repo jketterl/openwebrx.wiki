@@ -25,7 +25,7 @@ For Digital voice, the minimum requirement right now seems to be a Rasbperry Pi 
 
 # Package installation
 
-We are providing a package repository for the Debian and Ubuntu Linux distributions that contain packages for OpenWebRX and most of its dependencies. There's also an experimental repository available which gives you access to the latest development updates.
+We are providing package repositories for the Debian and Ubuntu Linux distributions that contain packages for OpenWebRX and most of its dependencies. There's also an experimental repository available which gives you access to the latest development updates.
 
 Limitations:
 * Limited to Debian Buster or Ubuntu Focal Fossa on x86_64, armv7l and aarch64 (Yes, it will work on Raspbian)
