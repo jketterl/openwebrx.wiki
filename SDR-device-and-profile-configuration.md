@@ -177,7 +177,7 @@ If this value is set up correctly, all other frequencies in the configuration as
 
 Optional keys. These options are used to set up the dynamic range the waterfall should display.
 
-These values are currently best obtained using the browser developer tools after adjusting the waterfall manually. The same values exist as javascript variables in the frontend, they do not require any additional calculation.
+The best way to set these values is to adjust the waterfall sliders to your liking in a running session, and then hover over the sliders with the mouse pointer to get the corresponding values.
 
 ### `initial_squelch_level`
 
