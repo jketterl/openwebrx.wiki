@@ -74,6 +74,7 @@ cmake ..
 make
 sudo make install
 cd ../..
+sudo ldconfig
 ```
 
 # Install optional packages for digital voice:
