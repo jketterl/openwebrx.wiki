@@ -194,6 +194,12 @@ sudo git clone https://github.com/hessu/aprs-symbols /usr/share/aprs-symbols
 
 Please follow the installation instructions provided on the [WSJT-X homepage](https://physics.princeton.edu/pulsar/K1JT/wsjtx.html), using a provided package for your distribution is preferred.
 
+Distribution packages:
+
+```
+sudo apt-get install sox
+```
+
 ## Source compilation notes (for when there's no package available)
 
 This seems to be kind of a moving target, so the following is provided rather as a known-good procedure. If you notice it has been updated, please let me know.
