@@ -5,12 +5,12 @@ pi@sdr10:~ $ cat /etc/collectd/collectd.conf.d/openwebrx.conf
 LoadPlugin curl_json
 
 <Plugin curl_json>
-  <URL "http://localhost:8073/metrics">
+  <URL "http://localhost:8073/metrics.json">
     Plugin "openwebrx_decodes"
     <Key "wsjt/decodes/*/*/count">
       Type "counter"
     </Key>
-    <Key "aprs/decodes/*/*/count">
+    <Key "aprs/decodes/*/*/*/count">
       Type "counter"
     </Key>
     <Key "js8call/decodes/*/*/count">
@@ -25,12 +25,17 @@ LoadPlugin curl_json
     <Key "pskreporter/*/count">
       Type "gauge"
     </Key>
+    <Key "wsprnet/*/count">
+      Type "gauge"
+    </Key>
     <Key "openwebrx/users">
       Type "gauge"
     </Key>
   </URL>
 </Plugin>
 ```
+
+Note: This snippet has been updated to work with OpenWebRX 0.21.
 
 # Collectd 5.9
 
