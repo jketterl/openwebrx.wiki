@@ -262,6 +262,20 @@ Available on `perseussdr`
 
 Available on `perseussdr`
 
-## `soapy_remote` type
+### `remote`
 
-The `soapy_remote` type can be used to connect to SDR devices connect to remote hosts running the `SoapySDRServer` from the [SoapyRemote package](https://github.com/pothosware/SoapyRemote/wiki). It is configured using the `remote` and `remote_driver` options on the device level, where `remote` should be the hostname or IP address of the machine runnine SoapyRemote, and `remote_driver` is the driver to be used for the remotely connected SDR. All other options should work pretty much as expected.
+Available on `soapy_remote`, `rtl_tcp` and `runds`.
+
+Specifies how to connect to the receiver over the network. Format is `host:port`, where host can be any resolve name or IP address. The individual implementations have different behavior when either host or port is left out, but host typically defaults to localhost, port typically defaults to the default port of the protocol (e.g. 1234 for rtl_tcp, 5555 for runds)
+
+### `remote_driver`
+
+Available on `soapy_remote`.
+
+Optional key. Specifies the driver to be used by the remote instance of the SoapySDRServer.
+
+### `protocol`
+
+Available on `runds`
+
+Optional key. Specifies which protocol implementation should be used. Supported values are `eb200` and `ammos`. Defaults to `eb200`.
