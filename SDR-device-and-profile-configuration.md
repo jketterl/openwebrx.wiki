@@ -279,3 +279,11 @@ Optional key. Specifies the driver to be used by the remote instance of the Soap
 Available on `runds`
 
 Optional key. Specifies which protocol implementation should be used. Supported values are `eb200` and `ammos`. Defaults to `eb200`.
+
+### `long`
+
+Available on `runds`
+
+Optional key. Switches the connection to 32-bit "long" samples (default is 16-bit).
+
+Boolean option. Set to `True` or `False` (first letter uppercase is mandatory).
