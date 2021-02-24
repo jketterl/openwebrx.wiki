@@ -224,10 +224,6 @@ This option controls the direct sampling mode available on RTL-SDR Blog v3 devic
 * `1`: direct sampling via I-input
 * `2`: direct sampling via Q-input
 
-### `tuner_freq`
-
-Available on `perseussdr`
-
 ### `rf_notch` and `dab_notch`
 
 Available on `sdrplay`
