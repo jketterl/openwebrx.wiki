@@ -12,25 +12,25 @@ The most convenient way is to set up a Raspberry Pi based system, all you need i
 
 You can browse the available images [here](https://www.openwebrx.de/download/rpi.php).
 
-A few notes about the images (all those apply to Raspbian, too):
+A few notes about the images (all those apply to Raspberry Pi OS, too):
 * The default user and password are user: pi, password: raspberry
 * The default keyboard layout is "gb", so keys might be in an unusual location (depending on what you're used to).
 * The ssh server is disabled by default. If you want to enable it, put a file named `ssh` (no content needed) on the "boot" volume after flashing the image.
 * You can use the official "raspi-config" tool to customize your system.
-* WiFi is initially disabled until you set your WiFi location in `raspi-config` under `Localisation Options > Change WLAN Country` 
+* Wi-Fi is initially disabled until you set your Wi-Fi location in `raspi-config` under `Localisation Options > Change WLAN Country` 
 
 Once you have booted a Raspberry with the SD Card, it will appear in your network with the hostname "openwebrx", which should make it available as https://openwebrx/ on most networks. This may vary depending on your specific setup.
 
-For Digital voice, the minimum requirement right now seems to be a Rasbperry Pi 3B+. I would like to work on optimizing this for lower specs, but at this point I am not sure how much can be done. 
+For Digital voice, the minimum requirement right now seems to be a Raspberry Pi 3B+. I would like to work on optimizing this for lower specs, but at this point I am not sure how much can be done. 
 
 # Package installation
 
 We are providing package repositories for the Debian and Ubuntu Linux distributions that contain packages for OpenWebRX and most of its dependencies. There's also an experimental repository available which gives you access to the latest development updates.
 
 Limitations:
-* Limited to Debian Buster or Ubuntu Focal Fossa on x86_64, armv7l and aarch64 (Yes, it will work on Raspbian)
-* Not all SDR drivers are available packaged in a repository, so device support is limited. Drivers and modules can still be installed manually, of course.
-* The same applies to software, most notably WSJT-X, which is only available in version 2.0 on the Debian stable repository at this time. That means FT4 (which was added in 2.1) will not work until you replace it with the one that's available [on the WSJT-X homepage](https://physics.princeton.edu/pulsar/K1JT/wsjtx.html).
+* Limited to Debian Buster or Ubuntu Hirsute Hippo on x86_64, armv7l and aarch64 (Yes, it will work on Raspberry Pi OS)
+* Not all SDR drivers are available packaged in a repository, so device support is limited (see [this table](https://github.com/jketterl/openwebrx/wiki/Supported-Hardware#sdr-devices) for details). Drivers and modules can still be installed manually, of course.
+* The same applies to software, most notably WSJT-X, which is only available in version 2.0 on the Debian stable repository at this time. That means FT4 (which was added in 2.1) will not work until you replace it with a newer version [from the WSJT-X homepage](https://physics.princeton.edu/pulsar/K1JT/wsjtx.html).
 
 Please see the [Debian](https://www.openwebrx.de/download/debian.php) or the [Ubuntu](https://www.openwebrx.de/download/ubuntu.php) repository pages for more instructions.
 
