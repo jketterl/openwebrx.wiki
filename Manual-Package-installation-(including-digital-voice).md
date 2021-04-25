@@ -217,6 +217,29 @@ sudo make install
 cd ../..
 ```
 
+# Data storage
+
+OpenWebRX needs a directory to store dynamic data from the web configuration interface. The default path for this
+directory is `/var/lib/openwebrx` but this can be changed in `openwebrx.conf` if necessary.
+
+In this step, you will need to create the directory and set its permissions accordingly. Please replace
+`[openwebrx-user]` with the name of the user that OpenWebRX will run as. Make sure to include the period (`.`) after the
+username as that will also change the group ownership of the file:
+
+```
+sudo mkdir /var/lib/openwebrx
+sudo chown [openwebrx-user]. /var/lib/openwebrx
+```
+
+The next step initializes an empty user storage. This step will overwrite an existing user database without any further
+warning, so if you want to keep your existing user database, skip this step:
+
+```
+sudo sh -c "echo [] > /var/lib/openwebrx/users.json"
+sudo chown [openwebrx-user]. /var/lib/openwebrx/users.json
+sudo chmod 0600 /var/lib/openwebrx/users.json
+```
+
 # Running
 
 After cloning this repository and connecting an SDR device to your computer, you can run the server:
@@ -227,7 +250,13 @@ cd openwebrx
 ./openwebrx.py
 ```
 	
-You can now open the GUI at <a href="http://localhost:8073">http://localhost:8073</a>.
+You can now open the GUI at [http://localhost:8073](http://localhost:8073).
+
+# Creating an initial user for the web configuration interface
+
+See the [user management documentation](https://github.com/jketterl/openwebrx/wiki/User-Management) for more details.
+
+`./openwebrx.py admin adduser [username]`
 
 # Installing OpenWebRX as a systemd service
 
