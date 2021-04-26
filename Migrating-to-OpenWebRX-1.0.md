@@ -65,7 +65,8 @@ and `openwebrx.conf`. If you don't have any modifications to these files, you sh
 ## Explicit migration
 
 If you want to migrate your configuration right away, or want to make sure that all settings have been transferred to
-the new configuration system, you can run an explicit migration using the command `openwebrx config migrate`.
+the new configuration system, you can run an explicit migration using the command `openwebrx config migrate`. OpenWebRX
+should not be running during this step.
 
 # Red Pitaya support
 
