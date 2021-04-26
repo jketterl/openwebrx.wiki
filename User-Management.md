@@ -45,6 +45,15 @@ therefore be as restrictive as possible.
 Recommended setup: The file should be owned by the user and group that OpenWebRX runs as, and only this user should have
 read and write permissions to the file (`chmod 0600 ...`).
 
+# Special information for installations using a package repository
+
+The Debian packages include a setup step that can create an initial user during the installation. This step will ask for
+a password only, the name of the user will always be "admin". You can skip this step by leaving the password blank, and
+create your own user(s) using the tools described above.
+
+You can also create the "admin" user at a later time, or reset its password, by running the command
+`dpkg-reconfigure openwebrx`.
+
 # Special information for docker users
 
 There's three basic methods to create admin users when running OpenWebRX inside a docker container:
