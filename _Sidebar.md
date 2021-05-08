@@ -3,6 +3,7 @@
 ## Setup
 [Supported Hardware](https://github.com/jketterl/openwebrx/wiki/Supported-Hardware)<br>
 [Setup Guide](https://github.com/jketterl/openwebrx/wiki/Setup-Guide)<br>
+[Migrating to OpenWebRX 1.0 ](https://github.com/jketterl/openwebrx/wiki/Migrating-to-OpenWebRX-1.0)<br>
 [Docker](https://github.com/jketterl/openwebrx/wiki/Getting-Started-using-Docker)<br>
 [Manual installation ](https://github.com/jketterl/openwebrx/wiki/Manual-Package-installation-(including-digital-voice))<br>
 [RHEL specific notes](https://github.com/jketterl/openwebrx/wiki/Quirks-of-RHEL-based-distributions)<br>
