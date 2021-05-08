@@ -54,6 +54,9 @@ read by OpenWebRX for migration purposes. See [Migrating to OpenWebRX 1.0](https
 
 * `config_webrx.py`
 * `bookmarks.json`
+* `users.json`
+
+Note: this only applies to files found in the storage locations described above. The new configuration storage system uses files with the same name internally.
 
 # Setting up the basics
 
