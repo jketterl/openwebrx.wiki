@@ -48,30 +48,3 @@ rockprog -l
 ```
 sudo reboot
 ```
-
-# Sample configuration
-
-config_webrx.py should contain:
-
-```
-sdrs = {
-    "fifi": {
-        "name": "FiFi SDR",
-        "type": "fifi_sdr",
-        "device": "hw:FiFiSDR,DEV=0",
-        "profiles": {
-                "20m": {
-                "name": "20m",
-                "center_freq": 14150000,
-                "rf_gain": 0,
-                "samp_rate": 192000,
-                "start_freq": 14074000,
-                "start_mod": "usb",
-            },
-            "30m": {
-                "name": "30m", ...... etc
-```
-
-
-
-
