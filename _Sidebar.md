@@ -9,7 +9,6 @@
 
 ## Configuration
 [Configuration](https://github.com/jketterl/openwebrx/wiki/Configuration-guide)<br>
-[SDR device and profile configuration](https://github.com/jketterl/openwebrx/wiki/SDR-device-and-profile-configuration)<br>
 [Bookmarks](https://github.com/jketterl/openwebrx/wiki/How-the-bookmarks-work)<br>
 [Background decoding](https://github.com/jketterl/openwebrx/wiki/Background-decoding)<br>
 [How to get openwebrx stats into collectd](https://github.com/jketterl/openwebrx/wiki/How-to-get-openwebrx-stats-into-collectd)<br>
