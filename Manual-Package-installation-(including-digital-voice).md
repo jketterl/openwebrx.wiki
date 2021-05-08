@@ -184,7 +184,7 @@ cd ..
 
 Install the aprs-symbols to be able to display APRS positions on the map (you can change the destination, if you update the config accordingly):
 
-Note: The default location has changed from `/opt/aprs-symbols` to `/usr/share/aprs-symbols` with version 0.21. If you want to continue using your existing copy, please either move it to the new location, or update your configuration accordingly.
+Note: The default location has changed from `/opt/aprs-symbols` to `/usr/share/aprs-symbols` with version 1.0. If you want to continue using your existing copy, please either move it to the new location, or update your configuration accordingly.
 
 ```
 sudo git clone https://github.com/hessu/aprs-symbols /usr/share/aprs-symbols
