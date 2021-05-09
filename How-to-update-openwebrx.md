@@ -1,6 +1,8 @@
 The steps to update an existing installation of OpenWebRX depend on the method of installation that was used for the
 initial installation.
 
+You may encounter problems with the client frontend immediately after an update. This is typically caused by caching, so please clear your browser cache in that case. This also applies to any intermediate caches, for example reverse proxies. The problems should clear itself, too, as the cache contents expire over the course of a few hours.
+
 # Installations using the OpenWebRX repositories (including Raspberry Pi images)
 
 When using the OpenWebRX repository, the update procedure is the same as for other software packages on the system.
