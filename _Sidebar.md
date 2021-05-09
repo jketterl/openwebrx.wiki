@@ -10,6 +10,7 @@
 [RHEL specific notes](https://github.com/jketterl/openwebrx/wiki/Quirks-of-RHEL-based-distributions)<br>
 
 ## Configuration
+[User Management](https://github.com/jketterl/openwebrx/wiki/User-Management)<br>
 [Configuration](https://github.com/jketterl/openwebrx/wiki/Configuration-guide)<br>
 [Bookmarks](https://github.com/jketterl/openwebrx/wiki/How-the-bookmarks-work)<br>
 [Background decoding](https://github.com/jketterl/openwebrx/wiki/Background-decoding)<br>
