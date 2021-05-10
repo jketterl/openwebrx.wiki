@@ -3,7 +3,7 @@ Once you have successfully set up your receiver, you will probably want to confi
 # Where is the configuration located?
 
 Starting with OpenWebRX 1.0, most configuration options are available in the new web configuration, which is accessible
-directly from your browser by clicking the "Settings" icon on the top right of the receiver window.
+directly from your browser by clicking the "Settings" icon on the top right of the receiver window. You can also access the Settings page by appending `/settings` to the receiver URL.
 
 You will need to create a user account in order to be able to log into the web configuration. Please see the
 [user management documentation](https://github.com/jketterl/openwebrx/wiki/User-Management) for details on this step.
