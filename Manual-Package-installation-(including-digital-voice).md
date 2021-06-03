@@ -85,6 +85,28 @@ Distribution packages:
 sudo apt-get install sox
 ```
 
+Install codecserver from source:
+
+```
+git clone https://github.com/jketterl/codecserver.git
+cd digiham
+mkdir build
+cd build
+cmake ..
+make
+sudo make install
+cd ../..
+sudo ldconfig
+```
+
+If necessary, configure and make sure it's running:
+
+```
+sudo nano /usr/local/etc/codecserver/codecserver.conf
+sudo systemctl daemon-reload
+sudo systemctl restart codecserver
+```
+
 Install digiham from source:
 
 ```
