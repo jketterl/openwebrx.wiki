@@ -82,7 +82,7 @@ sudo ldconfig
 Distribution packages:
 
 ```
-sudo apt-get install sox
+sudo apt-get install sox libprotobuf-dev protobuf-compiler
 ```
 
 Install codecserver from source:
