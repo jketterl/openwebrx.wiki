@@ -89,7 +89,7 @@ Install codecserver from source:
 
 ```
 git clone https://github.com/jketterl/codecserver.git
-cd digiham
+cd codecserver
 mkdir build
 cd build
 cmake ..
