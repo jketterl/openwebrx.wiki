@@ -167,7 +167,7 @@ Or, if you wish to install from source:
 ```
 git clone https://github.com/wb2osz/direwolf.git
 cd direwolf
-git checkout 1.5
+git checkout 1.6
 make
 sudo make install
 cd ..
