@@ -152,10 +152,6 @@ cd ..
 
 # Install optional packages for Packet / APRS:
 
-```
-sudo apt-get install libasound2-dev
-```
-
 Direwolf can be installed as a package on most systems:
 
 ```
@@ -165,12 +161,16 @@ sudo apt-get install direwolf
 Or, if you wish to install from source:
 
 ```
+sudo apt-get install libasound2-dev
 git clone https://github.com/wb2osz/direwolf.git
 cd direwolf
 git checkout 1.6
+mkdir build
+cd build
+cmake ..
 make
 sudo make install
-cd ..
+cd ../..
 ```
 
 Install the aprs-symbols to be able to display APRS positions on the map (you can change the destination, if you update the config accordingly):
