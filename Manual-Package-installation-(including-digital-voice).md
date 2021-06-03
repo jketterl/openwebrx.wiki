@@ -10,7 +10,7 @@ Distribution packages:
 
 ```
 sudo apt-get update &&\
-sudo apt-get install git build-essential cmake libfftw3-dev python3 python3-setuptools rtl-sdr netcat libitpp-dev libsndfile-dev librtlsdr-dev automake autoconf libtool pkg-config
+sudo apt-get install git build-essential cmake libfftw3-dev python3 python3-setuptools rtl-sdr netcat libsndfile-dev librtlsdr-dev automake autoconf libtool pkg-config
 ```
 
 Install csdr from source:
@@ -85,19 +85,6 @@ Distribution packages:
 sudo apt-get install sox
 ```
 
-Install mbelib from source:
-
-```
-git clone https://github.com/szechyjs/mbelib.git
-cd mbelib
-mkdir build
-cd build
-cmake ..
-make
-sudo make install
-cd ../..
-```
-
 Install digiham from source:
 
 ```
@@ -109,24 +96,6 @@ cmake ..
 make
 sudo make install
 cd ../..
-```
-
-Install dsd from source:
-
-```
-git clone https://github.com/f4exb/dsd.git
-cd dsd
-mkdir build
-cd build
-cmake ..
-make
-sudo make install
-cd ../..
-```
-You may need to install PortAudio before dsd:
-
-```
-sudo apt-get install portaudio19-dev
 ```
 
 Install codec2 from source:
