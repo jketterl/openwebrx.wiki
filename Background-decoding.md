@@ -39,7 +39,7 @@ The example below illustrate tuning the
  
 The "daylight" scheduler will calculate sunrise / sunset times and schedule your device for day / night operation respectively. You can optionally configure a "greyline" profile for the transition period (+/- 1 hour from sunset / sunrise).
 
-[[images-daylight-scheduler-example.png]]
+[[images/daylight-scheduler-example.png]]
   
 # Reporting
 
