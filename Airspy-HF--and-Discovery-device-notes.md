@@ -23,14 +23,6 @@ sudo ldconfig
 
 ## SoapyAirspyHF
 
-If you wish to build this module for the SoapySDR installation provided by your OS repositories, you may need to install the corresponding development headers first. For example, on Debian or Ubuntu run this command:
-
-```
-sudo apt-get install libsoapysdr-dev
-```
-
-Installation of SoapyAirspyHF:
-
 ```
 git clone https://github.com/pothosware/SoapyAirspyHF.git
 cd SoapyAirspyHF
