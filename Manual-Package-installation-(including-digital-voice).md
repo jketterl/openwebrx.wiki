@@ -110,7 +110,7 @@ sudo systemctl restart codecserver
 Install digiham from source:
 
 ```
-git clone https://github.com/jketterl/digiham.git
+git clone -b master https://github.com/jketterl/digiham.git
 cd digiham
 mkdir build
 cd build
