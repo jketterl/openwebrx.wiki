@@ -16,7 +16,7 @@ sudo apt-get install git build-essential cmake libfftw3-dev python3 python3-setu
 Install csdr from source:
 
 ```
-git clone https://github.com/jketterl/csdr.git
+git clone -b master https://github.com/jketterl/csdr.git
 cd csdr
 autoreconf -i
 ./configure
