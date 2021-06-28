@@ -66,7 +66,7 @@ Note: if you wish to come back and install SoapySDR at a later point, please mak
 
 Install owrx_connector from source:
 ```
-git clone https://github.com/jketterl/owrx_connector.git
+git clone -b master https://github.com/jketterl/owrx_connector.git
 cd owrx_connector
 mkdir build
 cd build
