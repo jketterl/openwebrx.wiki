@@ -29,7 +29,7 @@ sudo ldconfig
 Install js8py library from source:
 
 ```
-git clone https://github.com/jketterl/js8py.git
+git clone -b master https://github.com/jketterl/js8py.git
 cd js8py
 sudo python3 setup.py install
 cd ..
