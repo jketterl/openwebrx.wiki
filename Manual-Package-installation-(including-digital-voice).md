@@ -99,6 +99,15 @@ cd ../..
 sudo ldconfig
 ```
 
+Create codecserver user and set permissions for serial devices, if necessary:
+
+```
+adduser --system --group --no-create-home --home /nonexistent --quiet codecserver
+usermod -aG dialout codecserver
+```
+
+The username "codecserver" is used for the systemd service unit, so if you want to chose another user to run codecserver as, please adapt accordingly.
+
 If necessary, configure and make sure it's running:
 
 ```
