@@ -17,6 +17,10 @@ sudo apt-get install openwebrx
 Other options, such as `apt-get upgrade` or `apt-get dist-upgrade` should work as well. Please consult your package
 manager documentation for details and differences.
 
+Please note that recommended packages will not be automatically installed when upgrading an existing installation, so if you are missing optional functionality after an update, please install the corresponding packages accordingly.
+
+With OpenWebRX 1.1.0, this affects the newly-introduced `codecserver` package, as well as the `digiham` package that was not installable for some time.
+
 # Installations using Docker
 
 The typical update procedure for a docker container is to pull the new image from the Docker hub and then re-creating
