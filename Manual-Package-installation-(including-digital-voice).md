@@ -142,6 +142,20 @@ sudo make install
 # manually install freedv_rx since it's not part of the default install package
 sudo install -m 0755 src/freedv_rx /usr/local/bin
 cd ../..
+sudo ldconfig
+```
+
+Install m17-cxx-demod:
+```
+sudo apt-get install libboost-program-options-dev
+git clone https://github.com/mobilinkd/m17-cxx-demod.git
+cd m17-cxx-demod
+mkdir build
+cd build
+cmake ..
+make
+sudo make install
+cd ../..
 ```
 
 # Install optional dependencies for DRM:
