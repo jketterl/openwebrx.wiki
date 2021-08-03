@@ -88,7 +88,7 @@ sudo apt-get install sox libprotobuf-dev protobuf-compiler
 Install codecserver from source:
 
 ```
-git clone https://github.com/jketterl/codecserver.git
+git clone -b master https://github.com/jketterl/codecserver.git
 cd codecserver
 mkdir build
 cd build
