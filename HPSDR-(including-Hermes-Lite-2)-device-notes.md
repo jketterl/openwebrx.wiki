@@ -1,7 +1,7 @@
 Support for HPSDR receivers (including the [Hermes-Lite 2](https://github.com/softerhardware/Hermes-Lite2/wiki)) uses the HPSDR connector at https://github.com/jancona/hpsdrconnector
 
 ## Installation
-The HPSDR connector is packaged with OpenWebRX, so a separate installation isn't usually needed. For a manually installed OpenWebRX, see the [Manual Installation](https://github.com/jancona/hpsdrconnector#manual-installation).
+The HPSDR connector is packaged with OpenWebRX, so a separate installation isn't usually needed. For a manually installed OpenWebRX, see  [Manual Installation](https://github.com/jancona/hpsdrconnector#manual-installation) in the `hpsdrconnector` README.
 
 ## Usage
 Navigate to the OpenWebRX settings area, "SDR devices and profiles". Click "Add new device" and select the device type "HPSDR devices (Hermes / Hermes Lite 2 / Red Pitaya)" from the dropdown. Give it a name and click the "Apply and save" button.
