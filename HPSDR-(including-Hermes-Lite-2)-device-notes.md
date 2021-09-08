@@ -1,31 +1,21 @@
-# Setup
 Support for HPSDR receivers (including the [Hermes-Lite 2](https://github.com/softerhardware/Hermes-Lite2/wiki)) uses the HPSDR connector at https://github.com/jancona/hpsdrconnector
+
+## Installation
+The HPSDR connector is packaged with OpenWebRX, so a separate installation isn't usually needed. For a manually installed OpenWebRX, see the [Manual Installation](https://github.com/jancona/hpsdrconnector#manual-installation).
 
 ## Usage
 Navigate to the OpenWebRX settings area, "SDR devices and profiles". Click "Add new device" and select the device type "HPSDR devices (Hermes / Hermes Lite 2 / Red Pitaya)" from the dropdown. Give it a name and click the "Apply and save" button.
 
 Then create one or more profiles for the device. Be sure to specify a sample rate supported by the HPSDR device, i.e. one of 48000, 96000, 192000 or 384000.
 
-## Installing the connector
+The version of the connector installed with OpenWebRX 1.0 and 1.1 only supports a single receiver. The current version supports multiple receivers, up to the number the hardware is capable of, e.g. 4 for a Hermes-Lite 2 with standard gateware. Until this version is packaged in an OpenWebRX release, you can experiment with it by using the OpenWebRX experimental repositories or by following the [manual installation](https://github.com/jancona/hpsdrconnector#manual-installation) process and then defining additional devices and profiles in the OWRX settings. The same sample rate is used for all receivers, so starting a profile with a different sample rate will affect other running devices. To avoid problems, it may be best to use a single sample rate for all profiles.
 
-The HPSDR connector is now installed automatically with OpenWebRX packages, so a separate installation isn't needed. For a manually installed OpenWebRX, see the [Manual installation](#manual-installation) section below. 
+The OpenHPSDR discovery protocol won't work when running OpenWebRX in Docker with its default `bridge` network driver. You may work around this issue by either specifying the radio IP address in the OpenWebRX device profile, or by starting Docker using host networking:
+```
+docker run --network host -v openwebrx-settings:/var/lib/openwebrx [image name]
+```
 
-### Manual installation
- 
-There are now released binaries, so you no longer have to build from source. (If you wish to build from source see [the instructions](https://github.com/jancona/hpsdrconnector#building) in the Github README.)
-
-1. Download the proper binary for your OS and architecture from the list below.
-2. Rename the binary to `hpsdrconnector` and make it executable (`chmod +x hpsdrconnector`).
-3. Place it in a directory in your `PATH` (e.g. `/usr/local/bin`).
-4. Test your installation by running `hpsdrconnector -h`. You should see a usage message.
-
-| Operating System | Executable Name |
-| ---------------- | --------------- |
-| Desktop Linux | [hpsdrconnector_linux_amd64](https://github.com/jancona/hpsdrconnector/releases/latest/download/hpsdrconnector_linux_amd64) |
-| Raspberry Pi (and other Arm) Linux | [hpsdrconnector_linux_arm](https://github.com/jancona/hpsdrconnector/releases/latest/download/hpsdrconnector_linux_arm) |
-| MacOS amd64 | [hpsdrconnector_macos_amd64](https://github.com/jancona/hpsdrconnector/releases/latest/download/hpsdrconnector_macos_amd64) |
-
-# Limitations
+## Limitations
 * Only the original HPSDR Protocol 1 is supported.
 
 # Tested Hardware
