@@ -13,7 +13,7 @@ packaged installations (including the RPi images). Manual installations can run 
 `openwebrx.py` file that is in the root of the source tree. Docker installations can run the command, too, but it is
 somewhat cumbersome to get to, so a dedicated initialization method is available in the docker images.
 
-#Available commands
+# Available commands
 
 ```
 openwebrx admin adduser [username]            Add a new user
