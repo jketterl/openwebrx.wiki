@@ -13,6 +13,9 @@ LoadPlugin curl_json
     <Key "aprs/decodes/*/*/*/count">
       Type "counter"
     </Key>
+    <Key "digiham/decodes/*/*/count">
+      Type "counter"
+    </Key>
     <Key "js8call/decodes/*/*/count">
       Type "counter"
     </Key>
