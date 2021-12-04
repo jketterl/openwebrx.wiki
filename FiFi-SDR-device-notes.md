@@ -45,7 +45,7 @@ rockprog -l
 -----> serial number of FiFi-SDR
 ..E4651FF570..1D01000EFF.. (only partial serial number of FiFi shown here)
 
-Make sure openwebrx is allowed to open audio devices by adding the openwebrx user to the audio groups. This might not be needed or is done differently depending on installatin method and the distro used. This example work for Debian.
+Make sure openwebrx is allowed to open audio devices by adding the openwebrx user to the audio groups. This might not be needed or is done differently depending on installation method and the distro used. This example work for Debian.
 ```
 sudo adduser openwebrx audio
 ```
