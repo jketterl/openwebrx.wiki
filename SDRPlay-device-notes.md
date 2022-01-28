@@ -1,6 +1,6 @@
 # General
 
-The OpenWebRX Raspberry Pi images and the OpenWebRX docker images come with the driver preloaded. If you're installing from the Debian or Ubuntu repository, or are following the manual installation process, you will need to install both the driver and the SoapySDRPlay module manually.
+The OpenWebRX Raspberry Pi images and the OpenWebRX docker images come with the driver preloaded. If you're installing from the Debian or Ubuntu repository, or are following the manual installation process, you will need to install both the driver and the SoapySDRPlay3 module manually.
 
 SDRPlay currently provide their driver ("API") for Linux on their [website](https://www.sdrplay.com/) exclusively.
 
