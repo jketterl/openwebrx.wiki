@@ -1,8 +1,12 @@
-This is a quick rundown of the packages (including optional ones) that openwebrx works with. The base system used for these instructions was a Raspberry Pi running Raspbian, and the instructions should translate well to most Debian-based distributions.
+This is a quick rundown of the packages (including optional ones) that openwebrx works with. The base system used for
+these instructions was a system running a fresh Debian Bullseye installation. The instructions should translate to other
+versions of Debian as well as other Debian-based distributions, but you may need to adapt to minor differences in some
+places.
 
 # Prerequisites
 
-OpenWebRX requires Python version 3.5 at the least. Please make sure that either your distribution has a sufficiently up-to-date version available, or install one from a different source.
+OpenWebRX requires Python version 3.5 at the least. Please make sure that either your distribution has a sufficiently
+up-to-date version available, or install one from a different source.
 
 # Install required packages:
 
@@ -10,7 +14,7 @@ Distribution packages:
 
 ```
 sudo apt-get update &&\
-sudo apt-get install git build-essential cmake libfftw3-dev python3 python3-setuptools rtl-sdr netcat libsndfile-dev librtlsdr-dev automake autoconf libtool pkg-config
+sudo apt-get install git build-essential cmake libfftw3-dev python3 python3-setuptools rtl-sdr netcat libsndfile-dev librtlsdr-dev automake autoconf libtool pkg-config libsamplerate-dev libpython3-dev
 ```
 
 Install csdr from source:
@@ -18,12 +22,22 @@ Install csdr from source:
 ```
 git clone -b master https://github.com/jketterl/csdr.git
 cd csdr
-autoreconf -i
-./configure
+mkdir build
+cd build
+cmake ..
 make
 sudo make install
-cd ..
+cd ../..
 sudo ldconfig
+```
+
+Install pycsdr from source:
+
+```
+git clone -b master https://github.com/jketterl/pycsdr.git
+cd pycsdr
+sudo python3 setup.py install install_headers
+cd ..
 ```
 
 Install js8py library from source:
@@ -37,15 +51,17 @@ cd ..
 
 Optional: Install SoapySDR
 
-Depending on the SDR hardware you intend to use, you may need to install SoapySDR. If you are unsure: most SDRs except for RTL-SDR sticks will require SoapySDR to be installed. You can either use packages provided by your distribution...
+Depending on the SDR hardware you intend to use, you may need to install SoapySDR. If you are unsure please check the
+[Supported Hardware page](https://github.com/jketterl/openwebrx/wiki/Supported-Hardware) to see if your device requires
+it.
+
+You can either use packages provided by your distribution...
 
 ```
-sudo apt-get install libsoapysdr0.6 libsoapysdr-dev soapysdr-tools
+sudo apt-get install libsoapysdr0.7 libsoapysdr-dev soapysdr-tools
 # also install sdr-specific modules:
 sudo apt-get install soapysdr-module-all
 ```
-
-If installing on Ubuntu 20, you may need to replace "libsoapysdr0.6" with "libsoapysdr0.7".
 
 ... or compile it from source:
 
@@ -58,11 +74,17 @@ cmake ..
 make
 sudo make install
 cd ../..
+sudo ldconfig
 ```
 
-If you compile from source, or if the module you require is not available as a package, you will need to compile the SoapySDR module for your SDR hardware. Listing compilation instructions for all of them is beyond this guide, but there is documentation available on the the [SoapySDR wiki](https://github.com/pothosware/SoapySDR/wiki). The installation usually follows the same pattern as SoapySDR itself. You may need to install additional dependencies, they are usually also listed on the module pages.
+If you compile from source, or if the module you require is not available as a package, you will need to compile the
+SoapySDR module for your SDR hardware. Listing compilation instructions for all of them is beyond this guide, but there
+is documentation available on the the [SoapySDR wiki](https://github.com/pothosware/SoapySDR/wiki) and on some of the
+device specific notes pages on this wiki. The installation usually follows the same pattern as SoapySDR itself. You may
+need to install additional dependencies, they are usually also listed on the module pages.
 
-Note: if you wish to come back and install SoapySDR at a later point, please make sure you also recompile the owrx_connector.
+Note: if you wish to come back and install SoapySDR at a later point, please make sure you also recompile the
+owrx_connector.
 
 Install owrx_connector from source:
 ```
@@ -82,7 +104,7 @@ sudo ldconfig
 Distribution packages:
 
 ```
-sudo apt-get install sox libprotobuf-dev protobuf-compiler
+sudo apt-get install sox libprotobuf-dev protobuf-compiler libudev-dev libicu-dev
 ```
 
 Install codecserver from source:
@@ -106,7 +128,8 @@ sudo adduser --system --group --no-create-home --home /nonexistent --quiet codec
 sudo usermod -aG dialout codecserver
 ```
 
-The username "codecserver" is used for the systemd service unit, so if you want to chose another user to run codecserver as, please adapt accordingly.
+The username "codecserver" is used for the systemd service unit, so if you want to chose another user to run codecserver
+as, please adapt accordingly.
 
 If necessary, configure and make sure it's running:
 
@@ -127,6 +150,15 @@ cmake ..
 make
 sudo make install
 cd ../..
+```
+
+Install pydigiham from source:
+
+```
+git clone -b master https://github.com/jketterl/pydigiham.git
+cd pydigiham
+sudo python3 setup.py install
+cd ..
 ```
 
 Install codec2 from source:
@@ -160,14 +192,15 @@ cd ../..
 
 # Install optional dependencies for DRM:
 
-This snippet uses the older version 2.1.1 of dream on purpose. The latest version 2.2 unfortunately has some issues, and reportedly does not work properly with OpenWebRX. It's recommended to stick with 2.1.1.
+This snippet uses the older version 2.1.1 of dream on purpose. The latest version 2.2 unfortunately has some issues, and
+reportedly does not work properly with OpenWebRX. It's recommended to stick with 2.1.1.
 
 ```
-sudo apt-get install qt5-default libpulse0 libfaad2 libopus0 libpulse-dev libfaad-dev libopus-dev libfftw3-dev wget
+sudo apt-get install qt5-qmake libpulse0 libfaad2 libopus0 libpulse-dev libfaad-dev libopus-dev libfftw3-dev wget
 wget https://downloads.sourceforge.net/project/drm/dream/2.1.1/dream-2.1.1-svn808.tar.gz
 tar xvfz dream-2.1.1-svn808.tar.gz
 cd dream
-qmake CONFIG+=console
+qmake -qt=qt5 CONFIG+=console
 make
 sudo make install
 cd ..
@@ -196,9 +229,12 @@ sudo make install
 cd ../..
 ```
 
-Install the aprs-symbols to be able to display APRS positions on the map (you can change the destination, if you update the config accordingly):
+Install the aprs-symbols to be able to display APRS positions on the map (you can change the destination, if you update
+the config accordingly):
 
-Note: The default location has changed from `/opt/aprs-symbols` to `/usr/share/aprs-symbols` with version 1.0. If you want to continue using your existing copy, please either move it to the new location, or update your configuration accordingly.
+Note: The default location has changed from `/opt/aprs-symbols` to `/usr/share/aprs-symbols` with version 1.0. If you
+want to continue using your existing copy, please either move it to the new location, or update your configuration
+accordingly.
 
 ```
 sudo git clone https://github.com/hessu/aprs-symbols /usr/share/aprs-symbols
@@ -206,23 +242,20 @@ sudo git clone https://github.com/hessu/aprs-symbols /usr/share/aprs-symbols
 
 # Install optional packages for WSJT-X modes (FT8, FT4, WSPR, JT65, JT9)
 
-Please follow the installation instructions provided on the [WSJT-X homepage](https://physics.princeton.edu/pulsar/K1JT/wsjtx.html), using a provided package for your distribution is preferred.
-
-Distribution packages:
-
-```
-sudo apt-get install sox
-```
+Please follow the installation instructions provided on the
+[WSJT-X homepage](https://physics.princeton.edu/pulsar/K1JT/wsjtx.html), using a provided package for your distribution
+is preferred.
 
 ## Source compilation notes (for when there's no package available)
 
-This seems to be kind of a moving target, so the following is provided rather as a known-good procedure. If you notice it has been updated, please let me know.
+This seems to be kind of a moving target, so the following is provided rather as a known-good procedure. If you notice
+it has been updated, please let me know.
 
 ```
 sudo apt-get install asciidoc automake libtool texinfo gfortran libhamlib-dev qtbase5-dev qtmultimedia5-dev qttools5-dev asciidoctor libqt5serialport5-dev qttools5-dev-tools libudev-dev xsltproc libboost-dev libboost-log-dev libboost-regex-dev wget
-wget http://physics.princeton.edu/pulsar/k1jt/wsjtx-2.4.0.tgz
-tar xvfz wsjtx-2.4.0.tgz
-cd wsjtx-2.4.0
+wget http://physics.princeton.edu/pulsar/k1jt/wsjtx-2.5.4.tgz
+tar xvfz wsjtx-2.5.4.tgz
+cd wsjtx-2.5.4
 mkdir build
 cd build
 cmake ..
@@ -274,7 +307,9 @@ See the [user management documentation](https://github.com/jketterl/openwebrx/wi
 
 # Installing OpenWebRX as a systemd service
 
-If you want the receiver to start with your system, you can set it up as a systemd service unit. You can find a template unit file in the `systemd` folder. You will need to configure the `User`, `Group`, `ExecStart` and `Path` according to your environment. After installing the file into `/etc/systemd/system`, run `sudo systemctl daemon-reload`.
+If you want the receiver to start with your system, you can set it up as a systemd service unit. You can find a template
+unit file in the `systemd` folder. You will need to configure the `User`, `Group`, `ExecStart` and `Path` according to
+your environment. After installing the file into `/etc/systemd/system`, run `sudo systemctl daemon-reload`.
 
 The following commands are available:
 - `sudo systemctl enable openwebrx` enables automatic startup of the receiver at boot
@@ -285,7 +320,9 @@ The following commands are available:
 
 ## Providing a path to bands.json
 
-OpenWebRX searches for bands.json in the current working directory or from /etc/openwebrx/. If running OpenWebRX as a systemd service, the current working directory provided by systemd is different from the path from which openwebrx is executed. There are a few ways to ensure OpenWebRX finds bands.json:
+OpenWebRX searches for bands.json in the current working directory or from /etc/openwebrx/. If running OpenWebRX as a
+systemd service, the current working directory provided by systemd is different from the path from which openwebrx is
+executed. There are a few ways to ensure OpenWebRX finds bands.json:
 - Create an OpenWebRX directory: `sudo mkdir /etc/openwebrx/` 
    then copy bands.json: `sudo cp bands.json /etc/openwebrx/`
 
@@ -294,6 +331,9 @@ OR
    then create a link: `sudo ln --symbolic /path/to/openwebrx/dir/bands.json /etc/openwebrx/bands.json`
 
 OR
-- Add `WorkingDirectory=/path/to/openwebrx/dir/` to the [Service] section of the systemd unit file. [Please note](https://www.digitalocean.com/community/questions/trying-to-change-workingdirectory-of-systemd-service-unit), the ExecStart line still needs a full path to the executable even if specifying a working directory.
+- Add `WorkingDirectory=/path/to/openwebrx/dir/` to the [Service] section of the systemd unit file.
+  [Please note](https://www.digitalocean.com/community/questions/trying-to-change-workingdirectory-of-systemd-service-unit),
+  the ExecStart line still needs a full path to the executable even if specifying a working directory.
 
-... if bands.json is found in both the working directory and /etc/openwebrx/, the settings found in bands.json from the working directory override those from /etc/openwebrx/bands.json.
+... if bands.json is found in both the working directory and /etc/openwebrx/, the settings found in bands.json from the
+working directory override those from /etc/openwebrx/bands.json.

@@ -42,6 +42,7 @@ The table below lists all currently supported SDR hardware, along with some addi
 | HPSDR devices (Hermes / Hermes Lite 2 / Red Pitaya)    | [:page_facing_up:](https://github.com/jketterl/openwebrx/wiki/HPSDR-(including-Hermes-Lite-2)-device-notes) | no            | 1.0.0         | :pencil2: | :heavy_check_mark:  | :heavy_check_mark:      | [:heavy_check_mark:](https://hub.docker.com/r/jketterl/openwebrx-hpsdr)        |
 | BBRF103 / RX666 / RX888 devices (libsddc)              |                                                                                                             | no            | 1.0.0         | :pencil2: | :hammer_and_wrench: | :hammer_and_wrench:     | :x:                                                                            |
 | R&S devices using the EB200 or Ammos protocols         |                                                                                                             | no            | 1.0.0         | :pencil2: | :heavy_check_mark:  | :heavy_check_mark:      | [:heavy_check_mark:](https://hub.docker.com/r/jketterl/openwebrx-runds)        |
+| BladeRF devices                                        |                                                                                                             | yes           | 1.2.0         | :pencil2: | :heavy_check_mark:  | :heavy_check_mark:      | [:heavy_check_mark:](https://hub.docker.com/r/jketterl/openwebrx-bladerf)      |
 
 [1]: included but reported broken.
 
