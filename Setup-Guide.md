@@ -13,7 +13,7 @@ The most convenient way is to set up a Raspberry Pi based system, all you need i
 You can browse the available images [here](https://www.openwebrx.de/download/rpi.php).
 
 A few notes about the images (all those apply to Raspberry Pi OS, too):
-* The default user and password are user: pi, password: raspberry
+* The default user "pi" no longer exists. Please use the included agent, the Raspberry Pi imager or other available methods to create your own user and password combination.
 * The default keyboard layout is "gb", so keys might be in an unusual location (depending on what you're used to).
 * The ssh server is disabled by default. If you want to enable it, put a file named `ssh` (no content needed) on the "boot" volume after flashing the image.
 * You can use the official "raspi-config" tool to customize your system.
