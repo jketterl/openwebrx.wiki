@@ -15,11 +15,11 @@ Unfortunately, dream does not provide any options to disable its GUI when not re
 # Installation
 
 ```
-sudo apt-get install qt5-default libpulse0 libfaad2 libopus0 libpulse-dev libfaad-dev libopus-dev libfftw3-dev
+sudo apt-get install qt5-qmake libpulse0 libfaad2 libopus0 libpulse-dev libfaad-dev libopus-dev libfftw3-dev wget
 wget https://downloads.sourceforge.net/project/drm/dream/2.1.1/dream-2.1.1-svn808.tar.gz
 tar xvfz dream-2.1.1-svn808.tar.gz
 cd dream
-qmake CONFIG+=console
+qmake -qt=qt5 CONFIG+=console
 make
 sudo make install
 cd ..
