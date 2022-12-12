@@ -28,6 +28,7 @@
 [FiFi-SDR](https://github.com/jketterl/openwebrx/wiki/FiFi-SDR-device-notes)<br>
 
 ## Usage
+[Supported clients](https://github.com/jketterl/openwebrx/wiki/Client-Support)
 [Usage](https://github.com/jketterl/openwebrx/wiki/Usage)<br>
 [API](https://github.com/jketterl/openwebrx/wiki/API)<br>
 
