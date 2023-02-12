@@ -1,8 +1,11 @@
 *tbd - setup guide for using hw AMBE dongle *
 
-sample config fpr NWDR ThumbDV DV3000U
+sample config for NWDR ThumbDV DV3000U, edit Codecserver coniguration via 
 
-`
+`sudo nano /etc/codecserver/codecserver.conf`
+
+
+```
 # unix domain socket server for local use
 [server:unixdomainsockets]
 socket=/tmp/codecserver.sock
@@ -18,4 +21,4 @@ driver=ambe3k
 tty=/dev/ttyUSB1
 baudrate=460800
 
-`
+```
