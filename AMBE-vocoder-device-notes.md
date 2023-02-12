@@ -18,7 +18,7 @@ bind=::
 # example config for an USB-3000 or similar device
 [device:dv3k]
 driver=ambe3k
-tty=/dev/ttyUSB1
+tty=/dev/ttyUSB0
 baudrate=460800
 ```
 
