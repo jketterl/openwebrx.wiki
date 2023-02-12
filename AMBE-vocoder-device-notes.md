@@ -2,18 +2,17 @@
 
 sample config fpr NWDR ThumbDV DV3000U
 
-`# unix domain socket server for local use
-[server:unixdomainsockets]
-socket=/tmp/codecserver.sock
+`# unix domain socket server for local use`
+`[server:unixdomainsockets]`
+`socket=/tmp/codecserver.sock`
 
-# tcp server for use over network
-[server:tcp]
-port=1073
-bind=::
+`# tcp server for use over network`
+`[server:tcp]`
+`port=1073`
+`bind=::`
 
-# example config for an USB-3000 or similar device
-[device:dv3k]
-driver=ambe3k
-tty=/dev/ttyUSB1
-baudrate=460800
-`
+`# example config for an USB-3000 or similar device`
+`[device:dv3k]`
+`driver=ambe3k`
+`tty=/dev/ttyUSB1`
+`baudrate=460800`
