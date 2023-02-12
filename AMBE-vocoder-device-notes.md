@@ -26,4 +26,8 @@ systemctl status output of codecserver in sane state:
 
 ![image](https://user-images.githubusercontent.com/35285029/218303025-db7888dc-6176-4c4f-abe7-f39a8f714e1a.png)
 
+finding right USB device path
+
+![image](https://user-images.githubusercontent.com/35285029/218303108-efa498b4-6e04-43fa-928a-e7c165140c1d.png)
+
 
