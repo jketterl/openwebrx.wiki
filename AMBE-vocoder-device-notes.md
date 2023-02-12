@@ -1,6 +1,6 @@
 *tbd - setup guide for using hw AMBE dongle *
 
-sample config for NWDR ThumbDV DV3000U, edit Codecserver coniguration via 
+sample config for NWDR ThumbDV DV3000U, edit Codecserver configuration via 
 
 `sudo nano /etc/codecserver/codecserver.conf`
 
