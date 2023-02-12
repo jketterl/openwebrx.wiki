@@ -26,6 +26,7 @@
 [SDRPlay](https://github.com/jketterl/openwebrx/wiki/SDRPlay-device-notes)<br>
 [HPSDR / Hermes-Lite 2](https://github.com/jketterl/openwebrx/wiki/HPSDR-(including-Hermes-Lite-2)-device-notes)<br>
 [FiFi-SDR](https://github.com/jketterl/openwebrx/wiki/FiFi-SDR-device-notes)<br>
+[AMBE vocoder](https://github.com/jketterl/openwebrx/wiki/AMBE-vocoder-device-notes)<br>
 
 ## Usage
 [Supported clients](https://github.com/jketterl/openwebrx/wiki/Client-Support)<br>
