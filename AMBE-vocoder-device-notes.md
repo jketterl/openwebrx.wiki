@@ -1,5 +1,11 @@
 *tbd - setup guide for using hw AMBE dongle *
 
+Using AMBE vocoder USB stick to decode D*, YSF, DMR, NXDN. openwebrx RasPi image contains all required packages besides codecserver.
+
+Install codecserver via openwebrx package repo:
+
+`sudo apt install codecserver`
+
 sample config for NWDR ThumbDV DV3000U, edit Codecserver configuration via 
 
 `sudo nano /etc/codecserver/codecserver.conf`
@@ -28,6 +34,6 @@ systemctl status output of codecserver in sane state:
 
 finding right USB device path
 
-![image](https://user-images.githubusercontent.com/35285029/218303108-efa498b4-6e04-43fa-928a-e7c165140c1d.png)
+![image](https://user-images.githubusercontent.com/35285029/218303195-c5ed0897-aa13-451b-b563-8a164edb917a.png)
 
 
