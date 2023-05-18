@@ -31,7 +31,7 @@ There is some downsides to this:
 
 ### My E4000 rtlsdr doesn't work
 
-This is a common issue since the the E4000 only supports a limited set of values for the "Device gain" configuration. To make it work, simply set the gaikn to one of the values from the list of supported values for an E4000:
+This is a common issue since the the E4000 only supports a limited set of values for the "Device gain" configuration. To make it work, simply set the gain to one of the values from the list of supported values for an E4000:
 
 ```
 Supported gain values (14): -1.0 1.5 4.0 6.5 9.0 11.5 14.0 16.5 19.0 21.5 24.0 29.0 34.0 42.0
