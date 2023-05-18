@@ -27,6 +27,8 @@ openwebrx admin hasuser                       Test if a user exists
 
 Most commands require you to pass a `[username]` to be able to perform their respective tasks.
 
+Note: The square brackets `[]` denote a replacement syntax, they are not part of the actual command. Do not copy the square brackets (unless you want them to become part of the username).
+
 There is currently no additional authorization method in place, so all users that are currently active will be able to
 access the web configuration interface.
 
