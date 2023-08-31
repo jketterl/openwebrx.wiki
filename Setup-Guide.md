@@ -28,7 +28,7 @@ For Digital voice, the minimum requirement right now seems to be a Raspberry Pi 
 We are providing package repositories for the Debian and Ubuntu Linux distributions that contain packages for OpenWebRX and most of its dependencies. There's also an experimental repository available which gives you access to the latest development updates.
 
 Limitations:
-* Latest version is available for Debian Buster or Ubuntu Jammy Jellyfish. Packages are available for x86_64, armv7l and aarch64 architectures only (Yes, it will work on Raspberry Pi OS)
+* Latest version is available for Debian Bullseye or Ubuntu Jammy Jellyfish. Packages are available for x86_64, armv7l and aarch64 architectures only (Yes, it will work on Raspberry Pi OS)
 * Not all SDR drivers are available packaged in a repository, so device support is limited (see [this table](https://github.com/jketterl/openwebrx/wiki/Supported-Hardware#sdr-devices) for details). Drivers and modules can still be installed manually, of course.
 * The same applies to software, most notably WSJT-X, which is only available in version 2.0 on the Debian stable repository at this time. That means FT4 (which was added in 2.1) will not work until you replace it with a newer version [from the WSJT-X homepage](https://physics.princeton.edu/pulsar/K1JT/wsjtx.html).
 
