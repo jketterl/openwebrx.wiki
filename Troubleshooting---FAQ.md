@@ -39,6 +39,10 @@ This is a common issue since the the E4000 only supports a limited set of values
 Supported gain values (14): -1.0 1.5 4.0 6.5 9.0 11.5 14.0 16.5 19.0 21.5 24.0 29.0 34.0 42.0
 ```
 
+### Where are the backup directorys - How to backup and restore?
+The settings files reside in "/var/lib/openwebrx" unless otherwise configured. If you copy them to a different system, please make sure to restore the permissions along with the files themselves. You may also need to back up files in "/etc/openwebrx" if you made any changes there.
+
+
 # My error is not listed / I tried the suggestions and they didn't work
 
 Feel free to open an issue with a description of the problem you are having [right here](https://github.com/jketterl/openwebrx/issues/new/choose).
