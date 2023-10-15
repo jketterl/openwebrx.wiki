@@ -8,15 +8,14 @@ Navigate to the OpenWebRX settings area, "SDR devices and profiles". Click "Add 
 
 Then create one or more profiles for the device. Be sure to specify a sample rate supported by the HPSDR device, i.e. one of 48000, 96000, 192000 or 384000.
 
-The version of the connector installed with OpenWebRX 1.0 and 1.1 only supports a single receiver. The current version supports multiple receivers, up to the number the hardware is capable of, e.g. 4 for a Hermes-Lite 2 with standard gateware. Until this version is packaged in an OpenWebRX release, you can experiment with it by using the OpenWebRX experimental repositories or by following the [manual installation](https://github.com/jancona/hpsdrconnector#manual-installation) process and then defining additional devices and profiles in the OWRX settings. The same sample rate is used for all receivers, so starting a profile with a different sample rate will affect other running devices. To avoid problems, it may be best to use a single sample rate for all profiles.
+### Multiple receivers
 
-The OpenHPSDR discovery protocol won't work when running OpenWebRX in Docker with its default `bridge` network driver. You may work around this issue by either specifying the radio IP address in the OpenWebRX device profile, or by starting Docker using host networking:
-```
-docker run --network host -v openwebrx-settings:/var/lib/openwebrx [image name]
-```
+The version of the connector installed with OpenWebRX 1.0 and 1.1 only supports a single receiver. From OpenWebRX 1.2 forward it supports multiple receivers, up to the number the hardware is capable of, e.g. 4 for a Hermes-Lite 2 with standard gateware. Each receiver should be defined as a separate device in the OWRX settings. You can then setup profiles for each device. The connector will automatically start a receiver for each device. The same sample rate is used for all receivers, so starting a profile with a different sample rate will affect other running devices. To avoid problems, it's best to use a single sample rate for all profiles.
 
 ## Limitations
 * Only the original HPSDR Protocol 1 is supported.
+* The OpenHPSDR discovery protocol won't work when running OpenWebRX in Docker with its default `bridge` network driver. You may work around this issue by either specifying the radio IP address in the OpenWebRX device profile, or by starting Docker using host networking: 
+<br/>`docker run --network host -v openwebrx-settings:/var/lib/openwebrx [image name]`
 
 # Tested Hardware
 * [Hermes-Lite 2](https://github.com/softerhardware/Hermes-Lite2/wiki).
