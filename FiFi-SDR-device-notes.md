@@ -49,7 +49,7 @@ Make sure openwebrx is allowed to open audio devices by adding the openwebrx use
 ```
 sudo adduser openwebrx audio
 ```
-
+When setting up the new device in the /settings page make sure to add the device identifier. I used hw:FiFiSDR,DEV=0
 ```
 sudo reboot
 ```
