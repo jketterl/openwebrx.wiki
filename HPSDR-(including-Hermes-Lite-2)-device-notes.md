@@ -17,7 +17,9 @@ The version of the connector installed with OpenWebRX 1.0 and 1.1 only supports 
 
 ### Multiple HPSDR radios
 
-OpenWebRX versions through 1.2.x only support a single HPSDR radio, although that radio may be configured for multiple receivers (see above). Future versions may support multiple radios. 
+OpenWebRX versions through 1.2.x only support a single HPSDR radio, although that radio may be configured for multiple receivers (see above). The development version now supports multiple radios. In order to configure multiple radios you must:
+1. Specify the IP address for each HPSDR radio using `Remote IP` in Device Settings.
+2. Set a unique value for each HPSDR radio using `Server port` in Device Settings. If `Server port` isn't set, it defaults to port 7300. So you can use the default on one radio and 7301 for the second one.
 
 ## Limitations
 * Only the original HPSDR Protocol 1 is supported.
