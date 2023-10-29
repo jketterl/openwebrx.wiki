@@ -13,7 +13,7 @@ packaged installations (including the RPi images). Manual installations can run 
 `openwebrx.py` file that is in the root of the source tree. Docker installations can run the command, too, but it is
 somewhat cumbersome to get to, so a dedicated initialization method is available in the docker images.
 
-# Available commands
+# Available sudo commands
 
 ```
 openwebrx admin adduser [username]            Add a new user
@@ -25,7 +25,9 @@ openwebrx admin listusers                     List enabled users
 openwebrx admin hasuser                       Test if a user exists
 ```
 
-Most commands require you to pass a `[username]` to be able to perform their respective tasks.
+Most commands require you to pass a `[username]` to be able to perform their respective tasks. 
+
+To add a new user from the OPENWEBRX command line, you would enter 'sudo openwebrx admin adduser [username]'.
 
 Note: The square brackets `[]` denote a replacement syntax, they are not part of the actual command. Do not copy the square brackets (unless you want them to become part of the username).
 
