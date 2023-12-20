@@ -29,6 +29,8 @@ Most commands require you to pass a `[username]` to be able to perform their res
 
 Note: The square brackets `[]` denote a replacement syntax, they are not part of the actual command. Do not copy the square brackets (unless you want them to become part of the username).
 
+Note: Depending on your setup, you may need to run these commands with elevated permissions, otherwise you will receive errors about files not being writable. Please check your distribution's documentation on this topic. Most distributions use `sudo` for this purpose.
+
 There is currently no additional authorization method in place, so all users that are currently active will be able to
 access the web configuration interface.
 
