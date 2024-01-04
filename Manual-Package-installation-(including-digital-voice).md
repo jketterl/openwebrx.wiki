@@ -253,9 +253,9 @@ it has been updated, please let me know.
 
 ```
 sudo apt-get install asciidoc automake libtool texinfo gfortran libhamlib-dev qtbase5-dev qtmultimedia5-dev qttools5-dev asciidoctor libqt5serialport5-dev qttools5-dev-tools libudev-dev xsltproc libboost-dev libboost-log-dev libboost-regex-dev wget
-wget http://physics.princeton.edu/pulsar/k1jt/wsjtx-2.5.4.tgz
-tar xvfz wsjtx-2.5.4.tgz
-cd wsjtx-2.5.4
+wget https://wsjt.sourceforge.io/downloads/wsjtx-2.6.1.tgz
+tar xvfz wsjtx-2.6.1.tgz
+cd wsjtx-2.6.1
 mkdir build
 cd build
 cmake ..
