@@ -253,7 +253,7 @@ it has been updated, please let me know.
 
 ```
 sudo apt-get install asciidoc automake libtool texinfo gfortran libhamlib-dev qtbase5-dev qtmultimedia5-dev qttools5-dev asciidoctor libqt5serialport5-dev qttools5-dev-tools libudev-dev xsltproc libboost-dev libboost-log-dev libboost-regex-dev wget
-wget https://wsjt.sourceforge.io/downloads/wsjtx-2.6.1.tgz
+wget https://sourceforge.net/projects/wsjt/files/wsjtx-2.6.1/wsjtx-2.6.1.tgz
 tar xvfz wsjtx-2.6.1.tgz
 cd wsjtx-2.6.1
 mkdir build
