@@ -19,7 +19,7 @@ A few notes about the images (all those apply to Raspberry Pi OS, too):
 * You can use the official "raspi-config" tool to customize your system.
 * Wi-Fi is initially disabled until you set your Wi-Fi location in `raspi-config` under `Localisation Options > Change WLAN Country` 
 
-Once you have booted a Raspberry with the SD Card, it will appear in your network with the hostname "openwebrx", which should make it available as https://openwebrx/ on most networks. This may vary depending on your specific setup.
+Once you have booted a Raspberry with the SD Card, it will appear in your network with the hostname "openwebrx", which should make it available as https://openwebrx.de/ on most networks. This may vary depending on your specific setup.
 
 For Digital voice, the minimum requirement right now seems to be a Raspberry Pi 3B+. I would like to work on optimizing this for lower specs, but at this point I am not sure how much can be done. 
 
