@@ -14,8 +14,8 @@ sudo ldconfig
 perseustest
 ```
 
-# Known issues
+# Note
 
-* WSJT-X decoding does not return any results even if signals are clearly visible.
-  * This may be caused when the input level for the Perseus is pretty low (check the squelch level; anything < -100dB should be considered low). The SSB demodulator for the WSJT-X modes runs without any AGC, and the signal level is too low to be represented in the 16-bit wave files that are passed to the decoder (dynamic range for 16 bits should be about 98dB). The wave files do not contain any signals but only silence.
- 
+You must always add the attenuation option in the settings for the Perseus SDR as the device defaults to -30dB of attenuation if you do not add the option and disable the attenuation options.
+
+The ADC dithering and Preamp option should probably be added also, regardless of whether you have them activated or not (although I am not sure of the default state of these options).
