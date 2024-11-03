@@ -18,4 +18,4 @@ perseustest
 
 You must always add the attenuation option in the settings for the Perseus SDR as the device defaults to -30dB of attenuation if you do not add the option and disable the attenuation options.
 
-The ADC dithering and Preamp option should probably be added also, regardless of whether you have them activated or not (although I am not sure of the default state of these options).
+The ADC dithering, preamp and preselector options should probably be added as well, regardless of whether you have them activated or not (although I am not sure of the default state of these options).
