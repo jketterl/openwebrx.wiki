@@ -1,4 +1,4 @@
-This is a list of commonly occuring problems and questions, in no specific order.
+This is a list of commonly occurring problems and questions, in no specific order.
 
 ### My OpenWebRX installation is missing some / all of the digital demodulation buttons
 ... and ...
@@ -8,7 +8,7 @@ There's probably some dependency missing. Please navigate to the feature report 
 
 ### My OpenWebRX installation is still missing DMR / YSF / D-Star and NXDN
 ... and ...
-### My feature report says that `codecserver_ambe` is mssing. I have codecserver installed. What's wrong?
+### My feature report says that `codecserver_ambe` is missing. I have codecserver installed. What's wrong?
 
 The digital modes DMR, YSF, D-Star and NXDN use the proprietary voice codec "AMBE" by DVSI. This codec is patented, and the only licensed distribution channel is through chip sales. The chips are available in retail, the most common form they are sold in is USB sticks (also sometimes referred to as AMBE sticks). In order to decode these modes you need to acquire one of these devices and configure it accordingly in codecserver.
 
@@ -39,7 +39,7 @@ This is a common issue since the the E4000 only supports a limited set of values
 Supported gain values (14): -1.0 1.5 4.0 6.5 9.0 11.5 14.0 16.5 19.0 21.5 24.0 29.0 34.0 42.0
 ```
 
-### Where are the backup directorys - How to backup and restore?
+### Where are the backup directories - How to backup and restore?
 The settings files reside in "/var/lib/openwebrx" unless otherwise configured. If you copy them to a different system, please make sure to restore the permissions along with the files themselves. You may also need to back up files in "/etc/openwebrx" if you made any changes there.
 
 
