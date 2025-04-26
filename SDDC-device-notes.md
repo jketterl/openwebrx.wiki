@@ -1,6 +1,6 @@
 # General
 
-To use SDDC devices with OpenWebRX, you can either use libsddc (not recommended) or SoapySDDC (recommended). 
+To use SDDC devices (RX666, RX888, HF103, etc.) with OpenWebRX, you can either use libsddc (not recommended) or SoapySDDC (recommended). 
 
 # libsddc
 
