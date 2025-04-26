@@ -27,3 +27,5 @@ sudo make -C build install
 ```
 
 After the installation, you should be able to see your device using `SoapySDRUtil --probe`.
+
+Currently, SoapySDDC is still quite buggy on Linux, and occasional crashes are to be expected.
