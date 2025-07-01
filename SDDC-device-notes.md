@@ -26,6 +26,13 @@ cmake --build build --config Release
 sudo make -C build install
 ```
 
+You may also need to adjust the device permissions to ensure that the `openwebrx` user has access. 
+To do this, create a file named `/etc/udev/rules.d/99-sddc.rules` with the following content:
+```
+SUBSYSTEM=="usb",ENV{DEVTYPE}=="usb_device",ATTRS{idVendor}=="04b4",ATTRS{idProduct}=="00f1",MODE:="0666"
+SUBSYSTEM=="usb",ENV{DEVTYPE}=="usb_device",ATTRS{idVendor}=="04b4",ATTRS{idProduct}=="00f3",MODE:="0666"
+```
+
 After the installation, you should be able to see your device using `SoapySDRUtil --probe`.
 
 Currently, SoapySDDC is still quite buggy on Linux, and occasional crashes are to be expected.
