@@ -1,2 +1,2 @@
 DF1SI
-hackRF one
+hackRF One
